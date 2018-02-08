@@ -42,3 +42,28 @@ python run_C-ESM-EP.py standard_comparison url
 
 ### Update your C-ESM-EP
 To get the last version of the C-ESM-EP, simply
+
+### Run sets of atlases: LMDZ, NEMO, ORCHIDEE...
+But there are also some pre-defined sets of atlases that you can run with the following arguments:
+```
+python run_C-ESM-EP.py my_comparison OA
+```
+=> 'Atmosphere_Surface', 'Atmosphere_zonmean', 'NEMO_main', 'NEMO_zonmean', 
+'NEMO_depthlevels', 'Atlantic_Atmosphere_Surface', 'ENSO', 'PISCES’
+
+```
+python run_C-ESM-EP.py my_comparison LMDZ
+```
+=> 'Atmosphere_Surface', 'Atmosphere_zonmean', 'Atmosphere_StdPressLevs’
+
+```
+python run_C-ESM-EP.py my_comparison LMDZOR
+```
+=> 'Atmosphere_Surface', 'Atmosphere_zonmean', 'Atmosphere_StdPressLevs', 'ORCHIDEE’
+
+```
+python run_C-ESM-EP.py my_comparison NEMO
+```
+=> 'NEMO_main', 'NEMO_zonmean', 'NEMO_depthlevels’, ‘PISCES’
+
+Feel free to specify yours in run_C-ESM-EP.py (follow the examples in run_C-ESM-EP.py)
