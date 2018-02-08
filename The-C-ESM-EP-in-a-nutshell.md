@@ -47,6 +47,7 @@ To get the last version of the C-ESM-EP, simply do:
 git pull
 ```
 in your working directory.
+
 **Warning:** if there are modifications on the params_*.py files in standard_comparison, re-start a new comparison from standard_comparison and not from one of your existing comparisons to benefit from the new features (and potentially avoid errors).
 
 ### Run sets of atlases: LMDZ, NEMO, ORCHIDEE...
