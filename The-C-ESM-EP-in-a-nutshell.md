@@ -10,6 +10,11 @@ On Curie:
 ```
 git clone jservon@ciclad.ipsl.jussieu.fr:~/C-ESM-EP/git C-ESM-EP
 ```
+### Set your e-mail in run_C-ESM-EP.py
+In the script run_C-ESM-EP.py you will find a variable 'email' that you should set to:
+- your e-mail if you want to receive a notification at the end of each job
+- None if you want to deactivate it
+
 ### Run the standard_comparison
 Then run the standard_comparison comparison (provided as an example):
 ```
