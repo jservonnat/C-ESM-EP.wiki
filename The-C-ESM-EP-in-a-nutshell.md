@@ -16,7 +16,7 @@ Then run the standard_comparison comparison (provided as an example):
 python run_C-ESM-EP.py standard_comparison
 ```
 This will submit one job per available component/atlas in the standard_comparison directory.
-Note: standard_comparison contains a subset of the available atlases that is suitable for a coupled model. There are more atlases available in **share/optional_atlas**
+**Note:** standard_comparison contains a subset of the available atlases that is suitable for a coupled model. There are more atlases available in **share/optional_atlas**
 
 The script will return the url of the C-ESM-EP html frontpage:
 ```
