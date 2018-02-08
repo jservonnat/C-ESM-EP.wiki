@@ -19,6 +19,7 @@ This will submit one job per available component/atlas in the standard_compariso
 
 The script will return the url of the C-ESM-EP html frontpage:
 ```
+[...]
 component =  Monsoons
 2246587
 /home/fabric/users/jservon/C-ESM-EP
