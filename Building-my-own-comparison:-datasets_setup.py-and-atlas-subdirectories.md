@@ -51,4 +51,51 @@ models = [
 In datasets_setup.py, you will see a mechanism to specify common keys for the elements of models. This to avoid duplicating the keywords in the dictionaries of models that are the same among a set of datasets.
 The mechanism in standard_comparison/datasets_setup.py adds the key/values to the IGCM_OUT dataset dictionaries that are not already specified in models.
 
+Example with a set of simulations for an ORCHIDEE meeting:
+```
+models = [
+      # -- Coupled models
+      dict(project='IGCM_OUT', login='p86fair', simulation='CM6014-pd-splith-01', color='green' ),
+      dict(project='IGCM_OUT', login='p86maf', simulation='CM6014-pd-split-D-01', color='red'),
+      dict(project='IGCM_OUT', login='p86maf', simulation='CM6014-pd-ttop-01', color='blue'),
+
+      # -- LMDZOR
+      dict(project='IGCM_OUT', login='p86ghatt', model='LMDZOR', status='PROD',
+           experiment='ref4438', simulation='CL5.4438.L6010.ref'),
+      dict(project='IGCM_OUT', login='p86ghatt', model='LMDZOR', status='PROD',
+           experiment='ref4438', simulation='CL5.4438.L6010.alt1'),
+
+      # -- ORCHIDEE offline
+      dict(project='IGCM_OUT', login='p529bast', model='OL2', status='PROD',
+           experiment='ref4783', simulation='FG2.4783.v3'),
+      dict(project='IGCM_OUT', login='p529bast', model='OL2', status='PROD',
+           experiment='ref4783', simulation='FG2.4783.v4'),
+      dict(project='IGCM_OUT', login='p529bast', model='OL2', status='PROD',
+           experiment='ref4783', simulation='FG3.4783.v3'),
+      dict(project='IGCM_OUT', login='p529bast', model='OL2', status='PROD',
+           experiment='ref4783', simulation='FG3.4783.v4'),
+
+]
+
+# -- Provide a set of common keys to the elements of models
+# ---------------------------------------------------------------------------- >
+common_keys = dict(
+           root='/ccc/store/cont003/thredds', login='*',
+           model='IPSLCM6',
+           frequency='monthly',
+           clim_period='last_10Y',
+           ts_period='full',
+           )
+
+for model in models:
+  if model['project']=='IGCM_OUT':
+    if '-pi' in model['simulation']:
+        model.update(dict(experiment='piControl'))
+    if '-pd' in model['simulation']:
+        model.update(dict(experiment='pdControl'))
+    for key in common_keys:
+        if key not in model:
+           model.update({key:common_keys[key]})
+
+```
 ### ts_period and clim_period
