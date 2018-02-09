@@ -80,4 +80,4 @@ python run_C-ESM-EP.py my_comparison NEMO
 
 Feel free to specify yours in run_C-ESM-EP.py (follow the examples in run_C-ESM-EP.py)
 
-Move on to [Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories) if have successfully done all the steps!
+Move on to [Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories) if you have successfully done all the steps!
