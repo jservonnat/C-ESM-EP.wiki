@@ -29,12 +29,26 @@ Here is an example of a CMIP5 dataset definition in datasets_setup.py:
 ```
 models = [
    dict(
-			project = 'CMIP5',
-			model = 'IPSL-CM5A-LR',
-			experiment = 'historical',
-			simulation = 'r1i1p1',
-			frequency = 'monthly',
-			period = '1980-2005'
+	project = 'CMIP5',
+	model = 'IPSL-CM5A-LR',
+	experiment = 'historical',
+	simulation = 'r1i1p1',
+	frequency = 'monthly',
+	period = '1980-2005'
        )
 ]
+```
+and here is an example of a simulation with IPSLCM6:
+```
+models = [
+   dict(project = 'IGCM_OUT',
+        root = '/ccc/store/cont003/thredds',
+        login = 'p86caub',
+        model = 'IPSLCM6',
+        simulation = 'CM605-LR-pdCtrl01',
+        frequency = ’monthly',
+        clim_period = ‘last_20Y'
+       )
+]
+
 ```
