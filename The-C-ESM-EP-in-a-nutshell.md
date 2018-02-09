@@ -81,3 +81,5 @@ python run_C-ESM-EP.py my_comparison NEMO
 Feel free to specify yours in run_C-ESM-EP.py (follow the examples in run_C-ESM-EP.py)
 
 Move on to [Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories) if you have successfully done all the steps!
+
+And also have a look at how to use [set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards)) to take advantage of a faster C-ESM-EP.
