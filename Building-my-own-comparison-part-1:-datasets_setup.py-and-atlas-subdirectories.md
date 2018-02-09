@@ -99,3 +99,4 @@ for model in models:
 
 ```
 ### ts_period and clim_period
+The C-ESM-EP contains diagnostics 
