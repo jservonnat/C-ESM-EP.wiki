@@ -138,6 +138,20 @@ If you want to provide a custom name to identify your simulation in the plots, y
         customname  = ‘My favorite simulation'
        )
 ```
+### Control the reference used to compute the differences
+The C-ESM-EP performs a lot of comparisons with a reference.
+The reference can be either a reference product (observations, reanalysis...) or a simulation.
+
+The variable **reference** controls this in datasets_setup.py .
+By default, it is set to **'default'**. This means that the C-ESM-EP will use a set of pre-defined reference products for the different variables.
+
+If you want to use a simulation as reference, provide a dataset dictionary to **reference**:
+```
+reference = dict(project = 'CMIP5', model='CNRM-CM5', experiment='historical',
+                 frequency='monthly', period='1980-2005',
+                 customname='CMIP5 CNRM-CM5'
+                 )
+```
 
 ### One word on colors to identify your datasets in the C-ESM-EP
 The C-ESM-EP uses colors to identify your datasets for the time series (MainTimeSeries) and the metrics (ParallelCoordinates_Atmosphere, TuningMetrics, HotellingTest).
