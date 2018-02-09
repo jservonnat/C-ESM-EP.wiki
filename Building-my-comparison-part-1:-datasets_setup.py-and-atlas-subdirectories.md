@@ -144,7 +144,9 @@ The reference can be either a reference product (observations, reanalysis...) or
 
 The variable **reference** controls this in datasets_setup.py .
 By default, it is set to **'default'**. This means that the C-ESM-EP will use a set of pre-defined reference products for the different variables.
-
+```
+reference = 'default'
+```
 If you want to use a simulation as reference, provide a dataset dictionary to **reference**:
 ```
 reference = dict(project = 'CMIP5', model='CNRM-CM5', experiment='historical',
