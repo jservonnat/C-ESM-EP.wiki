@@ -108,12 +108,14 @@ Example:
         model = 'IPSLCM6',
         simulation = 'CM605-LR-pdCtrl01',
         frequency = ’monthly',
-        **clim_period = ‘last_20Y'**
-        **ts_period   = ‘full'**
+        clim_period = ‘last_20Y'
+        ts_period   = ‘full'
        )
 ```
-clim_period and ts_period can take either real dates, or **'instructions' like 'last_20Y', 'first_1Y' or 'full'** (explicit).
+clim_period and ts_period can take either real dates (ex: 1980-2000, 2100_2169...), or **'instructions' like 'last_20Y', 'first_1Y' or 'full'** (explicit).
+
 Those instructions are user-friendly ways to work on the XX last or first years of a simulation, without having to actually search for those dates by yourself.
+
 This task is devoted to the **period manager**. The period manager is a C-ESM-EP functionality.
 It works for **IGCM_OUT** (and other IGCM_OUT related projects), **CMIP5** and will work for the upcoming **CMIP6** project. If you want to add your project to the C-ESM-EP and use the period manager, contact jerome . servonnat at lsce . ipsl . fr
 
