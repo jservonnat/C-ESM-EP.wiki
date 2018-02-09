@@ -138,3 +138,21 @@ If you want to provide a custom name to identify your simulation in the plots, y
         customname  = ‘My favorite simulation'
        )
 ```
+
+### One word on colors to identify your datasets in the C-ESM-EP
+The C-ESM-EP uses colors to identify your datasets for the time series (MainTimeSeries) and the metrics (ParallelCoordinates_Atmosphere, TuningMetrics, HotellingTest).
+By default,  the C-ESM-EP will automatically attribute a color to each dataset if the user didn't specify one. The colors are taken in order from this list:
+```
+cesmep_python_colors = ['royalblue', 'red', 'green', 'mediumturquoise', 'orange',
+                        'navy', 'limegreen', 'steelblue', 'fuchsia',
+                        'blue', 'goldenrod', 'yellowgreen', 'blueviolet', 'darkgoldenrod', 'darkgreen',
+                        'mediumorchid', 'lightslategray', 'gold', 'chartreuse', 'saddlebrown', 'tan',
+                        'tomato', 'mediumvioletred', 'mediumspringgreen', 'firebrick',
+                        ]
+```
+The function that handles the colors in the C-ESM-EP is the colors_manager.
+It returns a list of colors (hashtag color names) that can be understood by both python and R scripts used in the C-ESM-EP.
+
+It gives priority to the user specified colors. Note that the user can specify the same color to multiple datasets.
+
+Note: the colors_manager will return 'royalblue' if the user specifies 'blue'.
