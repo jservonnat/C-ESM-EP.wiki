@@ -37,7 +37,7 @@ models = [
 	period = '1980-2005'
        ),
    dict(project = 'IGCM_OUT',
-        root = '/ccc/store/cont003/thredds',
+        root = '/path_to_thredds',
         login = 'p86caub',
         model = 'IPSLCM6',
         simulation = 'CM605-LR-pdCtrl01',
@@ -47,6 +47,8 @@ models = [
 ]
 
 ```
+Note: **/path_to_thredds** is the root path to the thredds until the login (well known on Ciclad and Curie)
+
 ### Using the common_keys
 In datasets_setup.py, you will see a mechanism to specify common keys for the elements of models. This to avoid duplicating the keywords in the dictionaries of models that are the same among a set of datasets.
 The mechanism in standard_comparison/datasets_setup.py adds the key/values to the IGCM_OUT dataset dictionaries that are not already specified in models.
@@ -80,7 +82,7 @@ models = [
 # -- Provide a set of common keys to the elements of models
 # ---------------------------------------------------------------------------- >
 common_keys = dict(
-           root='/ccc/store/cont003/thredds', login='*',
+           root='/path_to_thredds', login='*',
            model='IPSLCM6',
            frequency='monthly',
            clim_period='last_10Y',
@@ -103,7 +105,7 @@ The C-ESM-EP contains diagnostics on climatological averages, and other on time 
 Example:
 ```
    dict(project = 'IGCM_OUT',
-        root = '/ccc/store/cont003/thredds',
+        root = '/path_to_thredds',
         login = 'p86caub',
         model = 'IPSLCM6',
         simulation = 'CM605-LR-pdCtrl01',
