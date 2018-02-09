@@ -98,5 +98,23 @@ for model in models:
            model.update({key:common_keys[key]})
 
 ```
-### ts_period and clim_period
-The C-ESM-EP contains diagnostics 
+### ts_period, clim_period and the period manager
+The C-ESM-EP contains diagnostics on climatological averages, and other on time series. This way the user can specify a period for the climatologies, clim_period, and one for the time series, ts_period.
+Example:
+```
+   dict(project = 'IGCM_OUT',
+        root = '/ccc/store/cont003/thredds',
+        login = 'p86caub',
+        model = 'IPSLCM6',
+        simulation = 'CM605-LR-pdCtrl01',
+        frequency = ’monthly',
+        **clim_period = ‘last_20Y'**
+        **ts_period   = ‘full'**
+       )
+```
+clim_period and ts_period can take either real dates, or **'instructions' like 'last_20Y', 'first_1Y' or 'full'** (explicit).
+Those instructions are user-friendly ways to work on the XX last or first years of a simulation, without having to actually search for those dates by yourself.
+This task is devoted to the **period manager**. The period manager is a C-ESM-EP functionality.
+It works for **IGCM_OUT** (and other IGCM_OUT related projects), **CMIP5** and will work for the upcoming **CMIP6** project. If you want to add your project to the C-ESM-EP and use the period manager, contact jerome . servonnat at lsce . ipsl . fr
+
+The period manager works for monthly (CMIP5 and IGCM_OUT) and seasonal (IGCM_OUT only) frequencies. For this latter, use instructions like 'last_SE' or 'first_SE'.
