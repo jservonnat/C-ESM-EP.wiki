@@ -13,19 +13,19 @@ Do not hesitate to remove the subdirectories you don't need to avoid unnecessary
 The atlases subdirectories (with the parameter files) are available in standard_comparison (or a 'git pull' away) and share/optional_atlas if you need them.
 
 ### Adding my datasets to datasets_setup.py
-In datasets_setup.py, there is a python list 'models' which elements are python dictionaries describing the access to the datasets. We will see now how to add your own datasets.
+In datasets_setup.py, there is a python list 'models' which elements are python dictionaries describing the access to the datasets. They are basically the set of keywords/values that are provided to the CliMAF ds() function to access the data, without the keyword 'variable'. We will see now how to add your own datasets.
 
 In CLiMAF, the different data structures are described with **CliMAF 'projects'**. Each CliMAF project provides access to the datasets through keywords/values:
 ```
 - simulation
-- variable
+- frequency
 - period
 ```
 and other keywords that are specific to the projects.
 
 The most commonly used projects are **'CMIP5'** (CMIP5 archive on Ciclad) and **'IGCM_OUT'** (data tree produced by libIGCM = most of the model outputs produced at IPSL).
 
-Here is an example of a CMIP5 dataset definition in datasets_setup.py:
+Here is an example of a CMIP5 dataset definition and an IPSLCM6 coupled model simulation in datasets_setup.py:
 ```
 models = [
    dict(
@@ -35,12 +35,7 @@ models = [
 	simulation = 'r1i1p1',
 	frequency = 'monthly',
 	period = '1980-2005'
-       )
-]
-```
-and here is an example of a simulation with IPSLCM6:
-```
-models = [
+       ),
    dict(project = 'IGCM_OUT',
         root = '/ccc/store/cont003/thredds',
         login = 'p86caub',
@@ -52,3 +47,8 @@ models = [
 ]
 
 ```
+### Using the common_keys
+In datasets_setup.py, you will see a mechanism to specify common keys for the elements of models. This to avoid duplicating the keywords in the dictionaries of models that are the same among a set of datasets.
+The mechanism in standard_comparison/datasets_setup.py adds the key/values to the IGCM_OUT dataset dictionaries that are not already specified in models.
+
+### ts_period and clim_period
