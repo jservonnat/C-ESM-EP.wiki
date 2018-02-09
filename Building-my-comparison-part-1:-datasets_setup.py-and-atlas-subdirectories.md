@@ -122,3 +122,19 @@ This task is devoted to the **period manager**. The period manager is a C-ESM-EP
 It works for **IGCM_OUT** (and other IGCM_OUT related projects), **CMIP5** and will work for the upcoming **CMIP6** project. If you want to add your project to the C-ESM-EP and use the period manager, contact jerome . servonnat at lsce . ipsl . fr
 
 The period manager works for monthly (CMIP5 and IGCM_OUT) and seasonal (IGCM_OUT only) frequencies. For this latter, use instructions like 'last_SE' or 'first_SE'.
+
+### The customname: control the name in the plot
+By default, the C-ESM-EP will build a string based on the model name for CMIP5 datasets, and on the simulation name for the other projects (and the 'product' for the ref_ts and ref_climatos projects that give access to the reference products).
+If you want to provide a custom name to identify your simulation in the plots, you can use the keyword **customname** in the dictionary of the dataset:
+ ```
+   dict(project = 'IGCM_OUT',
+        root = '/path_to_thredds',
+        login = 'p86caub',
+        model = 'IPSLCM6',
+        simulation = 'CM605-LR-pdCtrl01',
+        frequency = ’monthly',
+        clim_period = ‘last_20Y'
+        ts_period   = ‘full'
+        customname  = ‘My favorite simulation'
+       )
+```
