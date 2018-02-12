@@ -12,6 +12,22 @@ The C-ESM-EP runs only the atlases available in the comparison directory. As wel
 Do not hesitate to remove the subdirectories you don't need to avoid unnecessary computation and storage of the results.
 The atlases subdirectories (with the parameter files) are available in standard_comparison (or a 'git pull' away) and share/optional_atlas if you need them.
 
+### Foreword 2: control the routine cache cleaning
+At the beginning of datasets_setup.py, you will find those two lines:
+```
+# -- Patterns to clean the cache at the end of the execution of the atlas
+routine_cache_cleaning = [dict(age='+20')]
+```
+This controls a routine cleaning of the cache at the end of the execution of the cache. The C-ESM-EP will loop over the elements of this list to clean the cache. This way you can combine keywords to target specific files with the cleaning.
+Example:
+```
+routine_cache_cleaning = [dict(age='+20'), dict(pattern='oneVar', age='+10')]
+```
+This instruction will first clean the files that have not been used for more than 20 days, and then clean the files containing the pattern 'oneVar' that have not been used for more than 10 days.
+
+Have a look at **[the CliMAF documentation on the crm function](http://climaf.readthedocs.io/en/latest/functions_results_cache.html?highlight=crm)** to know more about the keywords you can use for this routine cache cleaning.
+
+
 ### Adding my datasets to datasets_setup.py
 In datasets_setup.py, there is a python list 'models' which elements are python dictionaries describing the access to the datasets. They are basically the set of keywords/values that are provided to the CliMAF ds() function to access the data, without the keyword 'variable'. We will see now how to add your own datasets.
 
