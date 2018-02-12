@@ -1,4 +1,7 @@
 The C-ESM-EP works both on Ciclad and Curie.
+The C-ESM-EP uses a **setenv_C-ESM-EP.sh** script that sets your environment properly when running an atlas.
+
+However, you might need to check some other things (see below) to be sure that you can run the C-ESM-EP.
 
 ### Access to a dods server
 On Ciclad, you need to have a space on the dods server. If you encounter this error:
@@ -18,6 +21,23 @@ OSError: [Errno 13] Permission denied: '/prodigfs/ipslfs/dods/jmlod'
 this means that you do not have a space on dods. Please contact the support of the IPSL mesocentre to ask for a space on dods (see the e-mail address meso-support in the prompt when you connect to ciclad). 
 
 On Curie you will automatically have access to the thredds.
+
+### source setenv_C-ESM-EP.sh
+If you have this error when running **set_available_period_ts_clim.py**:
+```
+fabric@ciclad-ng:~/users/jmlod/C-ESM-EP> python set_available_period_ts_clim.py standard_comparison/
+Traceback (most recent call last):
+File "set_available_period_ts_clim.py", line 18, in 
+from CM_atlas import *
+ImportError: No module named CM_atlas
+```
+This means that you need to have CliMAF in your path.
+To fix this, simply do:
+```
+source setenv_C-ESM-EP.sh
+```
+And try again.
+
 
 ### R libraries for TuningMetrics, ParallelCoordinates
 You will need the 'optparse' library to run TuningMetrics and ParallelCoordinates.
