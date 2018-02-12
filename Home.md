@@ -3,7 +3,7 @@ You will find here everything you need to know to run the C-ESM-EP on **Ciclad a
 
 Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
 
-You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)**.
+You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
 
 Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
 
