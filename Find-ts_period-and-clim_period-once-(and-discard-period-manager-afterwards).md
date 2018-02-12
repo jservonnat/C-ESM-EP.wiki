@@ -19,6 +19,7 @@ ImportError: No module named CM_atlas
 ```
 And re-run the script.
 
+
 It creates a file **datasets_setup_available_period_set.py** in the comparison directory, containing the ‘true’ clim_period and ts_period (real dates). If this file exists, the C-ESM-EP will use it instead of datasets_setup.py to specify the datasets, and not apply the period manager.
 ```
 Atmosphere_Surface			       ENSO		    NEMO_main
