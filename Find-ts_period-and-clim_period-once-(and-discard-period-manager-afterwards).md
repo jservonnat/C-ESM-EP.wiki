@@ -48,3 +48,5 @@ python set_available_period_ts_clim.py comparison/ tas
 ```
 
 This way you can fix minor errors before running the big atlas.
+
+Have a look at **[this page on the File Not Found error](https://github.com/jservonnat/C-ESM-EP/wiki/Debug-the-File-Not-Found-error)** to debug this classical error.
