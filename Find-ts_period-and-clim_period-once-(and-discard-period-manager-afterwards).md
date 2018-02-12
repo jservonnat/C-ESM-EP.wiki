@@ -11,12 +11,13 @@ python set_available_period_ts_clim.py comparison/ [variable]
 
 => It will apply the period manager and find both the ts and clim periods when necessary (requested by the user)
 
-**Note:** have a look **[at this page](https://github.com/jservonnat/C-ESM-EP/issues/3)** if you have an **error** at the execution of the script:
+**Note:** do **source setenv_C-ESM-EP.sh** if you have this **error** at the execution of the script:
 ```
 File "set_available_period_ts_clim.py", line 18, in 
 from CM_atlas import *
 ImportError: No module named CM_atlas
 ```
+And re-run the script.
 
 It creates a file **datasets_setup_available_period_set.py** in the comparison directory, containing the ‘true’ clim_period and ts_period (real dates). If this file exists, the C-ESM-EP will use it instead of datasets_setup.py to specify the datasets, and not apply the period manager.
 ```
