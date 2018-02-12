@@ -1,6 +1,8 @@
 # Welcome to the C-ESM-EP wiki!
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
 
+Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
+
 Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
 
 You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
