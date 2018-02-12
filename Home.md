@@ -7,4 +7,4 @@ You can carry on with **[Building my comparison part 1](https://github.com/jserv
 
 Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
 
-Eventually, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
+Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
