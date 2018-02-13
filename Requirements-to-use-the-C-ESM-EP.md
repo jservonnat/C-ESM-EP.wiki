@@ -3,8 +3,8 @@ The C-ESM-EP uses a **setenv_C-ESM-EP.sh** script that sets your environment pro
 
 However, you might need to check some other things (see below) to be sure that you can run the C-ESM-EP.
 
-### Access to a dods server
-On Ciclad, you need to have a space on the dods server. If you encounter this error:
+### Access to a web server
+On Ciclad, you need to have a space on the web (often known/refered to as 'dods') server. If you encounter this error:
 ```
 [jmlod@ciclad-ng C-ESM-EP]$ python run_C-ESM-EP.py standard_comparison/
 Traceback (most recent call last):
