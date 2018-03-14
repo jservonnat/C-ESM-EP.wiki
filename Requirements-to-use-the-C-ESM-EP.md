@@ -69,3 +69,11 @@ Installation du package dans ‘/home/jservon/R/x86_64-redhat-linux-gnu-library/
 Select a CRAN mirror (any); it will install the package.
 
 This should get you going with R for TuningMetrics and ParallelCoordinates
+
+### Python libraries
+Running the C-ESM-EP requires the following python libraries:
+- uvcdat (cdms2)
+- netcdf4
+- numpy
+- matplotlib
+- windspharm (optional, for O. Torres diagnostics)
