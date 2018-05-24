@@ -1,5 +1,7 @@
 # Welcome to the C-ESM-EP wiki!
+--------------------------------------------------------------------------------------------
 --> If you are **CMIP6 simulation producer**, check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
+--------------------------------------------------------------------------------------------
 
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
 
