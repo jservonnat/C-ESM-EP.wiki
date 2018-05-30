@@ -15,7 +15,7 @@ Next, have a look at how to use **[set_available_period_ts_clim.py](https://gith
 
 Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
 
-FAQ:
+**FAQ**:
 - I want to use the C-ESM-EP on my own datasets, how can I do it?
 - How to add new variables to an existing atlas?
 - [How to add my own diagnostic?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
