@@ -3,7 +3,7 @@
 **CMIP6 simulation producers**: check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
 -
 
-You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
+You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**. Do not miss the **FAQ** at the bottom of the page!
 
 Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
 
@@ -14,3 +14,8 @@ You can carry on with **[Building my comparison part 1](https://github.com/jserv
 Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
 
 Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
+
+FAQ:
+- I want to use the C-ESM-EP on my own datasets, how can I do it?
+- How to add new variables to an existing atlas?
+- How can I add a new diagnostic?
