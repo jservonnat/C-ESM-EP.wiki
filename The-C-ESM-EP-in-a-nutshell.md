@@ -6,9 +6,10 @@ On Ciclad:
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
-On Curie:
+On Curie, you just copy the sources:
 ```
-git clone jservon@ciclad.ipsl.jussieu.fr:~/C-ESM-EP/git C-ESM-EP
+mkdir C-ESM-EP
+cp -r /ccc/cont003/home/dsm/p86jser/C-ESM-EP/src/* C-ESM-EP
 ```
 ### Set your e-mail in run_C-ESM-EP.py
 In the script run_C-ESM-EP.py you will find a variable 'email' that you should set to:
