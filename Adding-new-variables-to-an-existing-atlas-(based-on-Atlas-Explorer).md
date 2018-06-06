@@ -1,6 +1,6 @@
 (in progress)
 
-AtlasExplorer allows controlling the variables that you want in your atlas.
+**[Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** allows controlling the variables that you want in your atlas.
 This is also true for all the atlases based on the Atlas Explorer mechanism.
 
 To add a new variable to an existing atlas, you need to:
