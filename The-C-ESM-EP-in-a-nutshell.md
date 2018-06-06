@@ -87,6 +87,8 @@ python run_C-ESM-EP.py my_comparison NEMO
 
 Feel free to specify yours in run_C-ESM-EP.py (follow the examples in run_C-ESM-EP.py)
 
+### Debugging and handling errors
+You will find detailed documentation about errors and how to track and correct them **[on this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**
 
 ### clean_out_error.sh, a script to clean the outputs
 The C-ESM-EP can produce a large volume of output/error/log files. You can easily clean those files use the clean_out_error.sh script:
