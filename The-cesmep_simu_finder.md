@@ -48,3 +48,47 @@ it simply means that your environment does not point at the CliMAF install we us
 source setenv_C-ESM-EP.sh
 ```
 and re-try.
+
+The cesmep_simu_finder typically returns a message like this if successful:
+```
+ CliMAF found those files with your request  {'period': '0001_9998', 'simulation': '*', 'project': 'IGCM_OUT', 'experiment': 'historical', 'frequency': 'monthly', 'variable': 'tas', 'login': 'p86denv', 'root': '[...]', 'model': 'IPSLCM6'}
+-->
+[...]/p86denv/IPSLCM6/DEVT/historical/CM6014-historical-01/ATM/Analyse/TS_MO/CM6014-historical-01_18500101_20091231_1M_t2m.nc
+[...]/p86denv/IPSLCM6/PROD/historical/CM61-LR-hist-03.1990/ATM/Analyse/TS_MO/CM61-LR-hist-03.1990_18500101_19591231_1M_t2m.nc
+[...]/p86denv/IPSLCM6/PROD/historical/CM61-LR-hist-03.1990/SRF/Analyse/TS_MO/CM61-LR-hist-03.1990_18500101_19591231_1M_t2m.nc
+
+ -- Check that your request points to only one simulation, variable and frequency (and table for MIP simulations)
+
+```
+and this message if it didn't find any file (error on the login):
+```
+
+
+No File found for your request --  {'period': '0001_9998', 'simulation': '*', 'project': 'IGCM_OUT', 'experiment': 'historical', 'frequency': 'monthly', 'variable': 'tas', 'login': 'p86denvb', 'root': '[...]', 'model': 'IPSLCM6'}
+```
+
+If your request didn't find what you expected, you can check the patterns that CliMAF tried:
+```
+debug    : Globbing 0 files for varname on [...]/p86denvb/IGCM_OUT/IPSLCM6/*/historical/*/*/Analyse/*/*_????????_????????_1M_t2m.nc :
+debug    : Globbing 0 files for filenamevar on [...]/p86denvb/IGCM_OUT/IPSLCM6/*/historical/*/*/Analyse/*/*_????????_????????_1M_histmth.nc:
+debug    : Globbing 0 files for varname on [...]/p86denvb/IPSLCM6/*/historical/*/*/Analyse/*/*_????????_????????_1M_t2m.nc :
+debug    : Globbing 0 files for filenamevar on [...]/p86denvb/IPSLCM6/*/historical/*/*/Analyse/*/*_????????_????????_1M_histmth.nc:
+debug    : Globbing 0 files for varname on [...]/p86denvb/IGCM_OUT/IPSLCM6/*/historical/*/*/Analyse/1M*/*_1M_????_????_1M_t2m.nc :
+debug    : Globbing 0 files for filenamevar on [...]/p86denvb/IGCM_OUT/IPSLCM6/*/historical/*/*/Analyse/1M*/*_1M_????_????_1M_histmth.nc:
+debug    : Globbing 0 files for varname on [...]/p86denvb/IPSLCM6/*/historical/*/*/Analyse/1M*/*_1M_????_????_1M_t2m.nc :
+debug    : Globbing 0 files for filenamevar on [...]/p86denvb/IPSLCM6/*/historical/*/*/Analyse/1M*/*_1M_????_????_1M_histmth.nc:
+```
+
+Set clog('debug') in cesmep_simu_finder to output this information, or set it to 'critical' if you don't need such verbosity.
+
+You can then correct your request (or your CliMAF data project definition) accordingly.
+
+## Use the cesmep_simu_finder to check your data specification in the datasets_setup of a comparison
+Most of the errors encountered by the C-ESM-EP users are coming from a bad data specification.
+The cesmep_simu_finder can help you check that your data specifications in the datasets_setup.py of a given comparison is correct (i.e. that they actually point at existing files).
+
+You simply have to pass your comparison name as an argument to the cesmep_simu_finder:
+```
+python cesmep_simu_finder.py my_comparison [n]
+```
+You can pass an optional argument n to focus on the nth dataset in your models list (in datasets_setup) and not check all of them.
