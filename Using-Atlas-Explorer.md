@@ -9,7 +9,7 @@ Each line is a variable (potentially with custom analysis or plot specifications
 Note: most of the bias maps in the C-ESM-EP (Atmosphere_Surface, NEMO_main, PISCES, ORCHIDEE...) are generated using the Atlas Explorer mechanism. This page can be very helpful if you want to customize those atlases.
 
 
-General specifications in AtlasExplorer/params_AtlasExplorer.py
+### General specifications in AtlasExplorer/params_AtlasExplorer.py
 
 The first block of instructions in params_AtlasExplorer.py is the same in all the C-ESM-EP parameter files.
 ```
@@ -62,7 +62,7 @@ The variables season, proj and domain allow you to set respectively a season, pr
 Note that the potential season, proj and domain specified with a given variable (see below) will be used in place of those ones (only for the variable associated with them).
 
 
-Variable-dependant specifications in AtlasExplorer/params_AtlasExplorer.py
+### Variable-dependant specifications in AtlasExplorer/params_AtlasExplorer.py
 
 The user provides the list of variables, potentially with custom specifications, via the atlas_explorer_variables python list:
 ```
