@@ -19,5 +19,5 @@ Eventually, in case of an error that you can't fix with those pages, you can sen
 
 **FAQ**:
 - [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
-- [How to add new variables to an existing atlas?](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)
+- [How to add new variables to an existing atlas?](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))
 - [How to add my own diagnostic?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
