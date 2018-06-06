@@ -75,7 +75,7 @@ atlas_explorer_variables = ['tas','pr',
                             dict(variable='lai', season='MAM'),
                            ]
 ```
-Here is the list of arguments you can pass with a variable to customize your plot/diagnostic:
+Here is the list of arguments you can add with a variable in a dictionary to customize your plot/diagnostic:
 - **scale, offset**: a scale and offset to apply to the field before plotting (converting K to °C, kg.m-2.s-1 to mm/day...)
 - **table**: the MIP table for CMIP5/CMIP6 projects
 - **realm**: realm for MIP
