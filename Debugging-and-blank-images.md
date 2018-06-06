@@ -1,4 +1,3 @@
-### Debugging and blank images
 If an atlas failed, you have different options.
 
 First, check the value of the variable **safe_mode** in the associated parameter file (in comparison/component).
