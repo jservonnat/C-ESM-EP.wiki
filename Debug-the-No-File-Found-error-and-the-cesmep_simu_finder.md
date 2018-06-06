@@ -19,6 +19,12 @@ Traceback (most recent call last):
 climaf.driver.Climaf_Driver_Error: "No file found for ds('IGCM_OUT%CM607-LR-pdCtrl-01xx%tas%2000-2009%global%/ccc/store/cont003/thredds%p86caub%IPSLCM6%*%pdControl%*%Analyse%*%monthly%2000_2009%*')"
 ```
 
+### Use the cesmep_simu_finder.py to check that your request actually points at existing files
+The cesmep_simu_finder is a way to:
+- browse the existing files with a couple of keywords to see what is available
+- quickly check that your datasets in datasets_setup file are specified correctly (i.e. points at existing files)
+
+
 ### Use set_available_period_ts_clim.py to debug
 A convenient way to debug this kind of situation is with set_available_period_ts_clim.py .
 If you work on you comparison **standard_comparison**, run:
