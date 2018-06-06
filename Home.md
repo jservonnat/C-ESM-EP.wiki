@@ -18,6 +18,6 @@ See how you can customize the bias maps in your atlas using **[the Atlas Explore
 Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
 
 **FAQ**:
-- I want to use the C-ESM-EP on my own datasets, how can I do it?
+- [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 - How to add new variables to an existing atlas?
 - [How to add my own diagnostic?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
