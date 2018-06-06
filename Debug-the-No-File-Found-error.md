@@ -23,7 +23,7 @@ climaf.driver.Climaf_Driver_Error: "No file found for ds('IGCM_OUT%CM607-LR-pdCt
 The cesmep_simu_finder is a way to:
 - browse the existing files with a couple of keywords to see what is available
 - quickly check that your datasets in datasets_setup file are specified correctly (i.e. points at existing files)
-
+**[See this page for detailed explanations](https://github.com/jservonnat/C-ESM-EP/wiki/The-cesmep_simu_finder)**
 
 ### Use set_available_period_ts_clim.py to debug
 A convenient way to debug this kind of situation is with set_available_period_ts_clim.py .
