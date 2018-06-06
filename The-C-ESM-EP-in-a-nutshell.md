@@ -6,6 +6,12 @@ On Ciclad:
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
+If you have issues with the git repo, you can simply copy the src directory on Ciclad:
+```
+cd
+mkdir C-ESM-EP
+cp -r /home/jservon/C-ESM-EP/src/* C-ESM-EP
+```
 On Curie, you just copy the sources:
 ```
 mkdir C-ESM-EP
