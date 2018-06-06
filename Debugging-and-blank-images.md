@@ -8,7 +8,7 @@ As well, be sure that you set
 ```
 clog('debug')
 ```
-To maximize the volume of informations provided by the C-ESM-EP.
+to maximize the volume of informations provided by the C-ESM-EP.
 
 Then, you have two methods to track down the error:
 - in the .e (error) and .o (output) files in the associated directory comparison/component (with the params_[...].py file) if you submitted the jobs using run_C-ESM-EP.py
