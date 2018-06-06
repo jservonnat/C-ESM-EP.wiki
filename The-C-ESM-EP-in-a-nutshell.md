@@ -87,6 +87,11 @@ python run_C-ESM-EP.py my_comparison NEMO
 
 Feel free to specify yours in run_C-ESM-EP.py (follow the examples in run_C-ESM-EP.py)
 
+### Debugging
+If an atlas failed, you can 
+- if you submitted the jobs using run_C-ESM-EP.py, you will find the .e (error) and .o (output) files in the directory of the component of your comparison (with the params_[...].py file)
+- 
+
 ### clean_out_error.sh, a script to clean the outputs
 The C-ESM-EP can produce a large volume of output/error/log files. You can easily clean those files use the clean_out_error.sh script:
 ```
