@@ -37,3 +37,5 @@ with my_component being the name of the component you are interested (could be A
 
 The execution of the C-ESM-EP will stop at the error, that you will have to understand to solve it.
 If you don't understand it, send an e-mail to cesmep-users@lsce.ipsl.fr or **[post an issue.](https://github.com/jservonnat/C-ESM-EP/issues)**
+
+**Note**: the shell can have display issues when working on a submitted interactive session. If you want to edit a file (do a correction after finding an error for instance) it's more convenient to work on another shell in parallel.
