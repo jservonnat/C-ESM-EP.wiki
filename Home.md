@@ -15,7 +15,7 @@ Next, have a look at how to use **[set_available_period_ts_clim.py](https://gith
 
 See how you can customize the bias maps in your atlas using **[the Atlas Explorer mechanism](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** that provides a great number of possibilities!
 
-Really important!! if you have an error (yes, it can happen :) ) or blank images that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
+**Really important!!** In case of a highly unprobable error (yes, it can happen :) ) or blank images that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
 
 Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
 
