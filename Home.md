@@ -3,21 +3,25 @@
 **CMIP6 simulation producers**: check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
 -
 
-You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**. Do not miss the **FAQ** at the bottom of the page!
+You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
 
-Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
+**Simply follow the steps below to fully enjoy using the C-ESM-EP!**
 
-Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
+- Do not miss the **FAQ** at the bottom of the page
 
-You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
+- Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
 
-Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
+- Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
 
-See how you can customize the bias maps in your atlas using **[the Atlas Explorer mechanism](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** that provides a great number of possibilities!
+- You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
 
-**Really important!!** In case of a highly unprobable **error** (yes, it can happen :) ) or **blank images** that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
+- Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
 
-Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
+- See how you can customize the bias maps in your atlas using **[the Atlas Explorer mechanism](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** that provides a great number of possibilities!
+
+- **Really important!!** In case of a highly unprobable **error** (yes, it can happen :) ) or **blank images** that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
+
+- Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
 
 **FAQ**:
 - [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
