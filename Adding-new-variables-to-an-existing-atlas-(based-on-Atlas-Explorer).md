@@ -1,5 +1,3 @@
-(in progress)
-
 **[Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** allows controlling the variables that you want in your atlas.
 This is also true for all the atlases based on the Atlas Explorer mechanism.
 
@@ -123,5 +121,7 @@ You can add your plot parameters for you new variable tu customize your plots in
         },
 ```
 - or you can add them in the variable dictionary (see **[Variable-dependant specifications in AtlasExplorer/params_AtlasExplorer.py](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer#variable-dependant-specifications-in-atlasexplorerparams_atlasexplorerpy)**
+
+
 
 ### And if eventually you need something that you can't do from Atlas Explorer, consider **[adding your own diagnostic to the C-ESM-EP!](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)**
