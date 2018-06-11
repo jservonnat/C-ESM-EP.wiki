@@ -8,6 +8,7 @@ Each line is a variable (potentially with custom analysis or plot specifications
 
 **Most of the bias maps in the C-ESM-EP (Atmosphere_Surface, NEMO_main, PISCES, ORCHIDEE...) are generated using the Atlas Explorer mechanism. This page can be very helpful if you want to customize those atlases.**
 
+**Check [this page](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))** to see how you can add new variables to your atlas.
 
 ### General specifications in AtlasExplorer/params_AtlasExplorer.py
 
