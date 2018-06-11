@@ -30,6 +30,16 @@ atlas_explorer_variables = ['tas', 'tos',
                             'myvar',
                            ]
 ```
+**Specific note for ocean variables (irregular grid)**:
+Atlas Explorer has a special treatment with ocean variables on irregular grids (like the ORCA grid). We regrid the field before plotting (also for the climatology plots, the first one from the left), and by default add a grey mask on continents and center the plot on longitude 200°E.
+If you want to take advantage of this, add this to your parameter file (after the variables list):
+```
+from climaf.plot.ocean_plot_params import dict_plot_params as ocean_plot_params
+ocean_variables=[]
+for oceanvar in ocean_plot_params: ocean_variables.append(oceanvar)
+for tmpvar in my_list_of_ocean_2D_variables: ocean_variables.append(tmpvar)
+```
+with my_list_of_ocean_2D_variables being the list of **new ocean variables** (character string, no dictionary).
 
 ## 2. Add an alias for this variable
 **I now need to ensure access to myvar for the different projects I'm interested in.**
