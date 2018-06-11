@@ -37,5 +37,14 @@ The idea is that you test your project definition from a notebook to take advant
 ### Note on time_manager (or the use of last_XXY to get the last XX years available of your dataset)
 **This is important if you want to use, for instance, clim_period='last_10Y' and/or ts_period='full'.**
 At the moment, the time_manager mechanism to know the period covered by the simulation is based on the **period that appears in the filename**.
-If your files follow the same syntax as the IGCM_OUT filenames (Ex: CM61-LR-pd-01_1M_200001_21991231_histmth.nc), the time manager will automatically use this syntax to get the period **if your project name contains the string 'IGCM'**.
-Similarly, if the period covered by your files follows the CMIP DRS (with the dates at the end of the filename, like tas_Amon_CNRM-CM5_historical_r1i1p1_198001-200512.nc or tas_Amon_IPSL-CM6-LR_historical_r1i1p1f1_gr_198001-200512.nc, the time manager will automatically use this syntax to get the period **if your project name contains the string 'MIP'**.
+If your files follow the same syntax as the IGCM_OUT filenames, like:
+```
+CM61-LR-pd-01_1M_200001_21991231_histmth.nc
+```
+, the time manager will automatically use this syntax to get the period **if your project name contains the string 'IGCM'**.
+Similarly, if the period covered by your files follows the CMIP DRS (with the dates at the end of the filename, like:
+```
+tas_Amon_CNRM-CM5_historical_r1i1p1_198001-200512.nc
+tas_Amon_IPSL-CM6-LR_historical_r1i1p1f1_gr_198001-200512.nc
+```
+, the time manager will automatically use this syntax to get the period **if your project name contains the string 'MIP'**.
