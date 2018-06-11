@@ -1,6 +1,8 @@
 **[Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** allows controlling the variables that you want in your atlas.
 This is also true for all the atlases based on the Atlas Explorer mechanism.
 
+**Everything can be done from the parameter file**.
+
 To add a new variable to an existing atlas, you need to:
 - add it to the list of variables
 - add an alias for this variable for the different projects your are interested in (if needed, [see this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references))
@@ -9,7 +11,6 @@ To add a new variable to an existing atlas, you need to:
 - create a derived variable (combination of existing variables)
 - add plot parameters, either in custom_plot_params or with the dictionary of the variable
 
-**Everything can be done from the parameter file!**
 
 **In the following we use the Atlas Explorer parameter file as an example but it works the same way with the other atlases based on the Atlas Explorer mechanism (Atmosphere_Surface, the section controlled by do_ocean_2D_maps in NEMO_main...)**
 
