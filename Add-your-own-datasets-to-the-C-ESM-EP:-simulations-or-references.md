@@ -33,3 +33,9 @@ A good way to be sure that your project definition is correct is to test it from
 [Here is an example of how to do it](http://htmlpreview.github.io/?https://github.com/jservonnat/C-ESM-EP/blob/master/Documentation/Access_to_your_own_datasets_CESMEP.html) for two different projects.
 
 The idea is that you test your project definition from a notebook to take advantage of the interactivity of the notebooks. Then you simply copy the code to declare your project and copy it either in your datasets_setup.py file (if you want it to be available for all the atlas/components of the C-ESM-EP) or in the parameter file you work with (if, for instance, you work mainly with one atlas/component like ORCHIDEE, or AtlasExplorer).
+
+### Note on time_manager (or the use of last_XXY to get the last XX years available of your dataset)
+**This is important if you want to use, for instance, clim_period='last_10Y' and/or ts_period='full'.**
+At the moment, the time_manager mechanism to know the period covered by the simulation is based on the **period that appears in the filename**.
+If your files follow the same syntax as the IGCM_OUT filenames (Ex: CM61-LR-pd-01_1M_200001_21991231_histmth.nc), the time manager will automatically use this syntax to get the period **if your project name contains the string 'IGCM'**.
+Similarly, if the period covered by your files follows the CMIP DRS (with the dates at the end of the filename, like tas_Amon_CNRM-CM5_historical_r1i1p1_198001-200512.nc or tas_Amon_IPSL-CM6-LR_historical_r1i1p1f1_gr_198001-200512.nc, the time manager will automatically use this syntax to get the period **if your project name contains the string 'MIP'**.
