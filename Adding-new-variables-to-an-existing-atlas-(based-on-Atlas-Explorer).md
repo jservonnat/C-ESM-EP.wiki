@@ -110,3 +110,18 @@ custom_obs_dict = {
 ```
 
 ## 4. Add plot parameters
+Last step: the plot parameters.
+Atlas Explorer uses by default pre-defined plot parameters (if they exist) that you can see in $CLIMAF/climaf/plot/atmos_plot_params.py .
+You can add your plot parameters for you new variable tu customize your plots in two different ways:
+- either you add them in custom_plot_params.py (in your main C-ESM-EP working directory, ~/C-ESM-EP/) and this way you can control the plot parameters for three **plotting contexts**: the climatology ('full_field'), the bias maps ('bias') or model-model differences ('model_model'); example with 'pr' taken from custom_plot_params:
+```
+       'pr' : {
+              'default'  : { 'scale' : 86400. , 'color' : 'precip_11lev' , 'contours' : 1 },
+            'full_field'   : {'colors':'0.5 1 2 3 4 6 8 10 12 14'  },
+            'bias'        : {'color':'MPL_BrBG','colors': '-10 -8 -6 -4 -2 -1 -0.5 -0.2 0.2 0.5 1 2 4 6 8 10' },
+            'model_model' : {'color':'precip_diff_12lev','colors': '-5 -2 -1 -0.5 -0.2 -0.1 0.1 0.2 0.5 1 2 5'},
+        },
+```
+- or you can add them in the variable dictionary (see **[Variable-dependant specifications in AtlasExplorer/params_AtlasExplorer.py](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer#variable-dependant-specifications-in-atlasexplorerparams_atlasexplorerpy)**
+
+### And if eventually you need something that you can't do from Atlas Explorer, consider **[adding your own diagnostic to the C-ESM-EP!](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)**
