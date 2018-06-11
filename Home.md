@@ -15,21 +15,22 @@ You will find here everything you need to know to run the C-ESM-EP on **Ciclad a
 
 - You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
 
-- [See here](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references) how to add your files (your own data trees, results, that are stored in your directories)
+- **[See here](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)** how to add your files (your own data trees, results, that are stored in your directories)
 
 - Next, have a look at how to use **[set_available_period_ts_clim.py](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards))** to take advantage of a faster C-ESM-EP.
 
 - See how you can customize the bias maps in your atlas using **[the Atlas Explorer mechanism](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer)** that provides a great number of possibilities!
 
-- [You want to add new variables to your atlas](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))?
+- **[You want to add new variables to your atlas](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))?**
 
-- And in case that was not enough to fit your needs, you can always [add your own diagnostic/script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
+- And in case that was not enough to fit your needs, you can always **[add your own diagnostic/script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)**
 
 - **Really important!!** In case of a highly unprobable **error** (yes, it can happen :) ) or **blank images** that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
 
-- Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or [write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues). 
+- Eventually, in case of an error that you can't fix with those pages, you can send an e-mail to jerome . servonnat at lsce . ipsl . fr or **[write an issue on the C-ESM-EP github page](https://github.com/jservonnat/C-ESM-EP/issues)**. If you reach this point, do not hesitate to report your errors there to contribute to the documentation of the most common errors!
 
 **FAQ**:
 - [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 - [How to add new variables to an existing atlas?](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))
 - [How to add my own diagnostic?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
+
