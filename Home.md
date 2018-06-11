@@ -1,4 +1,5 @@
 # Welcome to the C-ESM-EP wiki!
+![](https://github.com/jservonnat/C-ESM-EP/blob/master/share/fp_template/CESMEP_bandeau.png)
 
 **CMIP6 simulation producers**: check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
 -
