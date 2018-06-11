@@ -110,6 +110,8 @@ custom_obs_dict = {
 ## 4. Add plot parameters
 Last step: the plot parameters.
 Atlas Explorer uses by default pre-defined plot parameters (if they exist) that you can see in $CLIMAF/climaf/plot/atmos_plot_params.py .
+These plot parameters are potentially a scale and/or offset you want to apply before plotting (for instance to convert kg/m2/s to mm/day), and any [argument taken by the CliMAF plot operator.](https://climaf.readthedocs.io/en/latest/scripts/plot.html)
+
 You can add your plot parameters for you new variable tu customize your plots in two different ways:
 - either you add them in custom_plot_params.py (in your main C-ESM-EP working directory, ~/C-ESM-EP/) and this way you can control the plot parameters for three **plotting contexts**: the climatology ('full_field'), the bias maps ('bias') or model-model differences ('model_model'); example with 'pr' taken from custom_plot_params:
 ```
