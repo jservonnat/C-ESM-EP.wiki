@@ -83,3 +83,30 @@ custom_obs_dict = {
 means that you will use the dataset **dict(project='ref_climatos', product='WOA09', frequency='yr', variable='NO3')** as a reference when working with variable **NO3** (and so on for the other variables).
 
 With this mechanism you can add any reference to your atlas. If your reference is in your own custom data trees (and has not been described by a CliMAF project yet), [see how to add your datasets to CliMAF with this page.](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
+
+## 3. Create a derived variable
+You might want to work on a variable that does not exists in your files explicitly, but which **is a combination of existing variables**.
+For instance, the cloud radiative effect on shortwave (cress) is estimated as the SW flux down at the surface (rsds) minus the SW flux down at the surface in clear-sky conditions (rsdscs).
+Only rsds and rsdscs are available. We can create cress on the fly using the CliMAF operator **[derive](https://climaf.readthedocs.io/en/latest/functions_data.html?highlight=derive)**:
+```
+# -- Cloud radiative effect SW at surface
+derive('IGCM_OUT','cress','minus','rsds','rsdscs')
+```
+You will find many examples of derived variables in **$CLIMAF/climaf/derived_variables/ipsl_derived_variables.py**.
+In this file you will see that most of the derived variables take '*' as first argument (instead of 'IGCM_OUT' in the example). It means that this definition of derived variable works for all the projects.
+
+Here are tow other interesting examples: using **[ccdo](https://climaf.readthedocs.io/en/latest/scripts/ccdo.html?highlight=ccdo)** to extract one vertical level from a 3D ocean variable:
+```
+derive('*','NO3_surf','ccdo','NO3_onevar',operator='sellevidx,1') # First vertical level
+derive('*','NO3_300m','ccdo','NO3_onevar',operator='intlevel,300') # Interpolate at 300m
+```
+
+### Don't forget the associated reference!
+Once you have created your derived variable, do not forget to add the variables it is based on to custom_obs_dict:
+```
+custom_obs_dict = {
+        'NO3':dict(project='ref_climatos', product='WOA09', frequency='yr'),
+}
+```
+
+## 4. Add plot parameters
