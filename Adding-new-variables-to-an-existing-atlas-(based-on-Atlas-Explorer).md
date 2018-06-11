@@ -11,6 +11,8 @@ To add a new variable to an existing atlas, you need to:
 - create a derived variable (combination of existing variables)
 - add plot parameters, either in custom_plot_params or with the dictionary of the variable
 
+**Everything can be done from the parameter file!**
+
 **In the following we use the Atlas Explorer parameter file as an example but it works the same way with the other atlases based on the Atlas Explorer mechanism (Atmosphere_Surface, the section controlled by do_ocean_2D_maps in NEMO_main...)**
 
 ## 1. Add your variable to the list
@@ -45,7 +47,39 @@ calias('IGCM_OUT', 'myvar', 'tos', filenameVar='grid_T')
 calias('CMIP5', 'myvar', 'tos')
 ```
 You can read this calias instruction (the first one) as: for the IGCM_OUT project, if you want to get the myvar variable, get the tos variable in the files; if you didn't find a path/filename containing tos, try to find a file containing grid_T **in place of the variable name** (check the [CliMAF documentation on calias](https://climaf.readthedocs.io/en/latest/functions_data.html?highlight=calias) for more details on calias, and/or have a look at $CLIMAF/climaf/projects/igcm_out.py).
-If you want 
 
-But if myvar is not contained 
-So, if I want to access **myvar** with those projects, 
+## 3. Specify a reference
+The principle of the Atlas Explorer mechanism is do difference maps of all your datasets with **a chosen reference**.
+You thus need to specify one.
+
+### Use a simulation as reference
+The simplest case is if you want to do model-model differences **for all the variables of the atlas**. You specify another simulation as reference in the parameter file, like this:
+```
+reference = dict(project='IGCM_OUT',
+                 root='path_to_store_thredds',
+                 login='p86caub',
+                 model='IPSLCM6',
+                 experiment='pdControl',
+                 simulation='CM607-LR-pdCtrl-01',
+                 clim_period='2000_2009',
+                 frequency='monthly',
+                 )
+```
+In this case, Atlas Explorer will just need to be able to get 'myvar' in the IGCM_OUT project.
+
+### Use an observational product or reanalysis as reference
+The C-ESM-EP relies on a (handmade) catalog or default references for each variable. We use a function called variable2reference (defined in $CLIMAF/reference/reference.py) that returns a dictionary with the arguments to access the dataset.
+You can add your own datasets (or update the existing default) from the parameter file using **custom_obs_dict**:
+For example, adding this to your parameter file:
+```
+custom_obs_dict = {
+        'NO3':dict(project='ref_climatos', product='WOA09', frequency='yr'),
+        'Si' :dict(project='ref_climatos', product='WOA09', frequency='yr'),
+        'O2' :dict(project='ref_climatos', product='WOA09', frequency='yr'),
+        'PO4':dict(project='ref_climatos', product='WOA09', frequency='yr'),
+        'alk':dict(project='MY_REFs', frequency='annual', product='GLODAPv2.1', resolution='r360x180xl31'),
+        }
+```
+means that you will use the dataset **dict(project='ref_climatos', product='WOA09', frequency='yr', variable='NO3')** as a reference when working with variable **NO3** (and so on for the other variables).
+
+With this mechanism you can add any reference to your atlas. If your reference is in your own custom data trees (and has not been described by a CliMAF project yet), [see how to add your datasets to CliMAF with this page.](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
