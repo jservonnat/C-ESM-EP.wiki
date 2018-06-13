@@ -5,6 +5,7 @@
 -
 
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
+And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
 
 **Simply follow the steps below to fully enjoy using the C-ESM-EP!**
 
