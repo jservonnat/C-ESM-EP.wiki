@@ -54,11 +54,16 @@ python run_C-ESM-EP.py standard_comparison url
 ```
 
 ### Update your C-ESM-EP
-To get the last version of the C-ESM-EP, simply do:
+If you got your C-ESM-EP code from github (or with a git clone of the Ciclad repo), get the last version of the C-ESM-EP doing:
 ```
 git pull
 ```
 in your working directory.
+If you copied your sources from the directory on Curie, do:
+```
+cp -r [path_to_home_drf]/p86jser/C-ESM-EP/src/* .
+```
+from your working directory.
 
 **Warning:** if there are modifications on the params_*.py files in standard_comparison, re-start a new comparison from standard_comparison and not from one of your existing comparisons to benefit from the new features (and potentially avoid errors).
 
