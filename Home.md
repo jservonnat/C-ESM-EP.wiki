@@ -7,12 +7,13 @@
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
 And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
 
-**Simply follow the steps below to fully enjoy using the C-ESM-EP!**
+For the scientific content (available atlases/diagnostics) of the C-ESM-EP, start with this page (in progress).
+
+**And to use it, simply follow the steps below to fully enjoy using the C-ESM-EP!**
 
 - Do not miss the **FAQ** at the bottom of the page
 
-- As as start, see the scientific content (available atlases/diagnostics) of the C-ESM-EP (in progress)
-
+- 
 - Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
 
 - Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
