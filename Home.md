@@ -11,6 +11,8 @@ And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https:/
 
 - Do not miss the **FAQ** at the bottom of the page
 
+- As as start, see the scientific content (available atlases/diagnostics) of the C-ESM-EP (in progress)
+
 - Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
 
 - Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
