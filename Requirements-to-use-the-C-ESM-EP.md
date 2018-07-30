@@ -72,7 +72,7 @@ This should get you going with R for TuningMetrics and ParallelCoordinates
 
 ### Python libraries
 Running the C-ESM-EP requires the following python libraries:
-- uvcdat (cdms2)
+- cdat (cdms2)
 - netcdf4
 - numpy
 - matplotlib
