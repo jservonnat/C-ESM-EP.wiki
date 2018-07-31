@@ -17,23 +17,9 @@ Then, you have two methods to track down the error:
 In both cases, the most common error comes from a bad dataset specification in datasets_setup (No File Found error).
 **[Check this page for more details](https://github.com/jservonnat/C-ESM-EP/wiki/Debug-the-No-File-Found-error)**
 
-## Running the C-ESM-EP interactively (only on Ciclad)
+## Running the C-ESM-EP interactively for debugging (only on Ciclad)
 Running the C-ESM-EP interactively can be more convenient to get the error more quickly.
-First, submit an interactive session like this:
-```
-qsub -IV -q std -l mem=10gb -l vmem=12gb
-```
-(set the memory according to your needs)
-
-Then, go back to your comparison directory:
-```
-cd C-ESM-EP/my_comparison
-```
-You can then run your component interactively like this:
-```
-./job_C-ESM-EP.sh my_component
-```
-with my_component being the name of the component you are interested (could be AtlasExplorer, Atmosphere_Surface, NEMO_main, ORCHIDEE...)
+Have a look at **[this page to see how to do it.](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#running-the-c-esm-ep-interactively-only-on-ciclad)**
 
 The execution of the C-ESM-EP will stop at the error, that you will have to understand to solve it.
 If you don't understand it, send an e-mail to cesmep-users@lsce.ipsl.fr or **[post an issue](https://github.com/jservonnat/C-ESM-EP/issues)** with the error message (at the end of the .e file or the end of the interactive execution) and **the path to your .e and .o files**. 
