@@ -57,11 +57,13 @@ python run_C-ESM-EP.py standard_comparison url
 Running the C-ESM-EP interactively is really interesting if you are debugging, or making tests.
 
 First, submit an interactive session like this:
+
 => On Ciclad:
 ```
 qsub -IV -q std -l mem=10gb -l vmem=12gb
 ```
 (set the memory according to your needs)
+
 => at TGCC:
 ```
 ccc_mprun -p standard -T 3600 -s
