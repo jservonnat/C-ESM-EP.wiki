@@ -55,6 +55,7 @@ python run_C-ESM-EP.py standard_comparison url
 
 ### Running the C-ESM-EP interactively (Ciclad / TGCC)
 Running the C-ESM-EP interactively is really interesting if you are debugging, or making tests.
+**We recommend to restrict interactive use of the C-ESM-EP only for tests and small atlases** (not convenient for long jobs anyway).
 
 First, submit an interactive session like this:
 
