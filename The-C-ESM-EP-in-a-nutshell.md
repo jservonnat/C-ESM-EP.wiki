@@ -53,7 +53,7 @@ Note: if you just want to get the url of a comparison without running the atlase
 python run_C-ESM-EP.py standard_comparison url
 ```
 
-## Running the C-ESM-EP interactively (only on Ciclad)
+### Running the C-ESM-EP interactively (only on Ciclad)
 Running the C-ESM-EP interactively is really interesting if you are debugging, or making tests.
 
 First, submit an interactive session like this:
