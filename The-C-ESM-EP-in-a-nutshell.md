@@ -53,14 +53,24 @@ Note: if you just want to get the url of a comparison without running the atlase
 python run_C-ESM-EP.py standard_comparison url
 ```
 
-### Running the C-ESM-EP interactively (only on Ciclad)
+### Running the C-ESM-EP interactively (Ciclad / TGCC)
 Running the C-ESM-EP interactively is really interesting if you are debugging, or making tests.
 
 First, submit an interactive session like this:
+=> On Ciclad:
 ```
 qsub -IV -q std -l mem=10gb -l vmem=12gb
 ```
 (set the memory according to your needs)
+=> at TGCC:
+```
+ccc_mprun -p standard -T 3600 -s
+```
+Check the online documentation of ccc_mprun at TGCC by passing the empty command:
+```
+ccc_mprun
+```
+to see all the available options (number of cores, memory limit).
 
 Then, go back to your comparison directory:
 ```
