@@ -53,6 +53,25 @@ Note: if you just want to get the url of a comparison without running the atlase
 python run_C-ESM-EP.py standard_comparison url
 ```
 
+## Running the C-ESM-EP interactively (only on Ciclad)
+Running the C-ESM-EP interactively is really interesting if you are debugging, or making tests.
+
+First, submit an interactive session like this:
+```
+qsub -IV -q std -l mem=10gb -l vmem=12gb
+```
+(set the memory according to your needs)
+
+Then, go back to your comparison directory:
+```
+cd C-ESM-EP/my_comparison
+```
+You can then run your component interactively like this:
+```
+./job_C-ESM-EP.sh my_component
+```
+with my_component being the name of the component you are interested (could be AtlasExplorer, Atmosphere_Surface, NEMO_main, ORCHIDEE...)
+
 ### Update your C-ESM-EP
 If you got your C-ESM-EP code from github (or with a git clone of the Ciclad repo), get the last version of the C-ESM-EP doing:
 ```
