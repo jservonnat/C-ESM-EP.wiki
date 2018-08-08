@@ -1,6 +1,6 @@
 As of August, 8th, 2018, C-ESM-EP runs at CNRM, out of the box, with few specifics :
 1. The git repository to clone is /cnrm/est/USERS/senesi/C-ESM-EP/C-ESM-EP
-1. It uses cluster aneto behind the curtain for computing atlas ; hence, you must first setup your environment for working with aneto – see http://webdav.cnrm.meteo.fr/public/cti/Documentation/Cluster/aneto_v2.2.pdf
+1. It uses cluster **aneto** behind the curtain for computing atlas ; hence, you must first setup your environment for working with aneto – see http://webdav.cnrm.meteo.fr/public/cti/Documentation/Cluster/aneto_v2.2.pdf
 1. This implies that all data must be available on the CNRM Lustre /cnrm
 1. Atlas can be displayed in browser using url such as ‘file:///’ ; this because there is no uniform way across teams to use a filesystem which would be accessible by an http server
 1. Locations for atlas and climaf cache are set in file locations.py (at C-ESM-EP root) ; see comments there ; default values are :
