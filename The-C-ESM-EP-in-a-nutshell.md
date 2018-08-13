@@ -1,4 +1,4 @@
-On this page you will find the basic steps to run the C-ESM-EP on Ciclad or Curie for the first time.
+On this page you will find the basic steps to run the C-ESM-EP on Ciclad or Curie for the first time. This also applies for running it at CNRM, excpet for a few specifics described at [[Running C-ESM-EP at CNRM | Specifics-for-using-C-ESM-EP-at-CNRM ]]
 
 ### Get the C-ESM-EP
 Start by cloning the sources on your /home:
