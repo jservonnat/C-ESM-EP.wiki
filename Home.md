@@ -4,7 +4,7 @@
 **CMIP6 simulation producers**: check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
 -
 
-You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie**.
+You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie and at CNRM**.
 And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
 
 **If you want to know the scientific content (available atlases/diagnostics) of the C-ESM-EP**, start with this page (in progress).
@@ -15,7 +15,7 @@ And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https:/
 
 - Have a look at **[the requirements](https://github.com/jservonnat/C-ESM-EP/wiki/Requirements-to-use-the-C-ESM-EP)** to set yourself properly.
 
-- Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
+- Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**. If runnign at CNRM, see also [ Specifics-for-using-C-ESM-EP-at-CNRM ]
 
 - You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
 
