@@ -4,8 +4,8 @@ As of August, 14th, 2018, C-ESM-EP runs at CNRM, out of the box, with few specif
 1. This implies that all data must be available on the CNRM Lustre /cnrm
 1. Atlas can be displayed in browser using url such as ‘file:///’ ; this because there is no uniform way across teams to use a filesystem which would be accessible by an http server
 1. Locations for atlas and climaf cache are set in file locations.py (at C-ESM-EP root) ; see comments there ; default values are :
-* All atlas : /cnrm/est/USERS/username/NO_SAVE/C-ESM-EP
-* Climaf cache : /cnrm/est/USERS/username/NO_SAVE/CESMEP_climaf_cache
+    * All atlas : /cnrm/est/USERS/username/NO_SAVE/C-ESM-EP
+    * Climaf cache : /cnrm/est/USERS/username/NO_SAVE/CESMEP_climaf_cache
 1. For now :
 * some components of 'standard_comparison' are not yet working : Monsoons, ORCHIDEE, ParallelCoordinates_Atmosphere, ENSO
 * C-ESM-EP is based on CliMAF version 1.0.3, which is a bit behind the version available at CNRM
