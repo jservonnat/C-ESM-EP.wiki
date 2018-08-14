@@ -6,7 +6,7 @@ As of August, 14th, 2018, C-ESM-EP runs at CNRM, out of the box, with few specif
 1. Locations for atlas and climaf cache are set in file locations.py (at C-ESM-EP root) ; see comments there ; default values are :
     * All atlas : /cnrm/est/USERS/username/NO_SAVE/C-ESM-EP
     * Climaf cache : /cnrm/est/USERS/username/NO_SAVE/CESMEP_climaf_cache
-1. For now :
-* some components of 'standard_comparison' are not yet working : Monsoons, ORCHIDEE, ParallelCoordinates_Atmosphere, ENSO
-* C-ESM-EP is based on CliMAF version 1.0.3, which is a bit behind the version available at CNRM
+1. For now :+1: 
+    * some components of 'standard_comparison' are not yet working : Monsoons, ORCHIDEE, ParallelCoordinates_Atmosphere, ENSO
+    * C-ESM-EP is based on CliMAF version 1.0.3, which is a bit behind the version available at CNRM
 * A few additional features are available in that C-ESM-EP version : you can de-activate a component by un-setting read permission on the corresponding directory or params.py file
