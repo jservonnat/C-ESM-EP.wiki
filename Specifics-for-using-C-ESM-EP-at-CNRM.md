@@ -14,7 +14,7 @@ As of August, 14th, 2018, C-ESM-EP runs at CNRM, out of the box, as described in
 1. For now :
     * some components of 'standard_comparison' are not yet working : Monsoons, ORCHIDEE, ParallelCoordinates_Atmosphere, ENSO
     * This C-ESM-EP copy uses a CliMAF version derived form version 1.0.3, which is a bit behind the version available at CNRM
-    * A few additional features are available in that C-ESM-EP version : 
+    * A few additional features are available in that C-ESM-EP version :
         ** you can de-activate a component by un-setting read permission on the corresponding directory or params.py file
         ** CMIP6 data are configured for most components; their location is pre-defined as `${root}/${model}/*/${model}_${experiment}_${simulation}/${variable}_${table}_${model}_${experiment}_${simulation}_${gr}_YYYYMM-YYYYMM.nc`, and default value for root is `/cnrm/cmip/CMIP6`. A CMIP6-DRS compliant data organization will soon be setup.
 `
