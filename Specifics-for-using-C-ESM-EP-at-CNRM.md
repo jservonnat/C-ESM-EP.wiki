@@ -6,7 +6,7 @@ As of August, 14th, 2018, C-ESM-EP runs at CNRM, out of the box, as described in
     * `git clone -b adapt_to_CNRM https://github.com/jservonnat/C-ESM-EP.git`
 1. It uses cluster **aneto** behind the curtain for computing atlas ; hence, you must first setup your environment for working with aneto – see page 20 of the [Aneto user manual](http://webdav.cnrm.meteo.fr/public/cti/Documentation/Cluster/aneto_v2.2.pdf)
 1. This implies that all data must be available on the CNRM Lustre /cnrm
-1. This also implies that, when cloning using git, the target directory is on /cnrm
+1. This also implies that, when cloning using git, the target directory must be on /cnrm
 1. Locations for atlas and climaf cache are set in file locations.py (at C-ESM-EP root) ; see comments there ; default values are :
     * All atlas : `/cnrm/est/USERS/username/NO_SAVE/C-ESM-EP`
     * Climaf cache : `/cnrm/est/USERS/username/NO_SAVE/CESMEP_climaf_cache`
