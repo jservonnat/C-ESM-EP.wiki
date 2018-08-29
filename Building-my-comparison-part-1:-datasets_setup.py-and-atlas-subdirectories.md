@@ -164,7 +164,10 @@ You can provide a (combination of) keyword(s) as customname rather than a fixed 
         #customname  = ‘${model} ${simulation}'
         #customname  = ‘${simulation}'
         #customname  = ‘${realization}_${period}'
-
+```
+The C-ESM-EP will replace the keywords that it gets from the dataset when they exist. For instance, if you want to have the realization as title rather than model and realization for CMIP members, set customname in the common_keys like this:
+```
+        customname  = ‘${realization}'
 ```
 
 
