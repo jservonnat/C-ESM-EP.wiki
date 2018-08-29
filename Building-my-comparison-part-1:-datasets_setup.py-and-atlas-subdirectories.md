@@ -154,6 +154,20 @@ If you want to provide a custom name to identify your simulation in the plots, y
         customname  = ‘My favorite simulation'
        )
 ```
+By default, the C-ESM-EP automatically gives a name in the plots to the datasets. It works as follows:
+- it takes the customname if provided by the user
+- for CMIP5 datasets, it uses the model name
+- for other datasets, it combines the model name and the simulation/realization
+
+You can provide a (combination of) keyword(s) as customname rather than a fixed string, like those examples:
+```
+        #customname  = ‘${model} ${simulation}'
+        #customname  = ‘${simulation}'
+        #customname  = ‘${realization}_${period}'
+
+```
+
+
 ### Control the reference used to compute the differences
 The C-ESM-EP performs a lot of comparisons with a reference.
 The reference can be either a reference product (observations, reanalysis...) or a simulation.
