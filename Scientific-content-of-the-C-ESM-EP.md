@@ -15,15 +15,15 @@ NEMO General Diagnostics:
 - Bias maps for tos, sos, zos and wfo(surface and at depth, physics and biogeochemistry)
 - for annual mean (ANM), summer (JJA) and winter (DJF)
 - Mixed Layer Depth:
-* climatology of De Boyer Montegut
-* full field of the simulations
-* on annual mean, DJF, JJA and annual Max for global and polar stereographic projections
+  * climatology of De Boyer Montegut
+  * full field of the simulations
+  * on annual mean, DJF, JJA and annual Max for global and polar stereographic projections
 - MOC Diagnostics:
-* Global, Atlantique, Pacific and Indian MOC
-* lat/depth sections
+  * Global, Atlantique, Pacific and Indian MOC
+  * lat/depth sections
 - Sea ice:
-* Sea ice concentration map (colors) of the simulation vs isocontour 15 of the reference (NSDIC by default)
-* sea ice thickness and sea ice volume, full field
+  * Sea ice concentration map (colors) of the simulation vs isocontour 15 of the reference (NSDIC by default)
+  * sea ice thickness and sea ice volume, full field
 - Zonal averages of thetao and so per basin
 
 **Land Surfaces: ORCHIDEE group**
