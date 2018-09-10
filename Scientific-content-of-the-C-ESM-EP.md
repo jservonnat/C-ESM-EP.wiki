@@ -112,3 +112,11 @@ Metrics used for the tuning of the IPSL-CM6 model:
 **Atlas Explorer:**
 
 The scientific content of Atlas Explorer consists of the climatology of a reference and difference maps with this reference. The variables, seasons, projections... are up to you!
+
+**Optional atlases:**
+- Hotelling Test
+- Atlantic Atmosphere Surface
+- Focus Atlantic AMOC Surface
+- Precip Annual Cycle
+- Tuning Metrics
+- Check data request ping
