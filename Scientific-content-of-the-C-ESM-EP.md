@@ -14,7 +14,7 @@ In those pages you will find:
 NEMO General Diagnostics:
 - Bias maps for tos, sos, zos and wfo(surface and at depth, physics and biogeochemistry)
 - for annual mean (ANM), summer (JJA) and winter (DJF)
-- Mixed Layer Depth:
+- Mixed Layer Depth (mlotst):
   * climatology of De Boyer Montegut
   * full field of the simulations
   * on annual mean, DJF, JJA and annual Max for global and polar stereographic projections
