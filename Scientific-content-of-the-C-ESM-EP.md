@@ -68,10 +68,34 @@ NEMO PISCES:
 - at surface (first model level), 300, 1000 and 2500m at depth
 
 **Land Surfaces: ORCHIDEE group**
-climatologies, bias maps and model-model differences
-Water, energy and carbon budget
+
+This atlas was born from consultations with the ORCHIDEE group.
+It consists in:
+- sections with climatologies, bias maps and model-model differences
+- sections with climatologies and bias maps
+- sections with climatology of first simulation and model-model differencies
+Three main thematics: Water, energy and carbon budget
+- Water budget:
+  *
+- Energy budget:
+- Carbon budget:
 
 **ENSO: CLIVAR diagnostics**
+
+This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO:
+- SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
+- map of the standard deviations of SSTA (monthly SST anomalies against annual cycle)
+- climatology of the precipitations (pr) and zonal wind stress (tauu)
+- map of regression coefficients between zonal wind stress (tauu, by grid point) and the Nino3.4 index: d(tauu)/d(SSTA Nino3.4)
+- map of regression coefficients between Shortwave (rsut, by grid point) and the Nino3.4 index: d(rsut)/d(SSTA Nino3.4)
+- annual cycles of:
+  * SST Nino3.4 (raw value)
+  * SSTA Nino3.4 (anomalies)
+  * Standard deviation of SSTA month by month
+  * one plot with all simulations together and plots with one simulations vs reference
+- profile of the annual mean climatology of zonal wind stress (-5/5N):
+  * one plot with all simulations together and plots with one simulations vs reference
+
 
 **Turbulent Air-Sea Fluxes:** 2 atlases Gainusa-Bogdan et al 2016, Hotelling Test
 
@@ -79,4 +103,12 @@ Water, energy and carbon budget
 
 **Tuning Metrics:** metrics on SST 50°S/50°N
 
-**Atlas Explorer**
+Metrics used for the tuning of the IPSL-CM6 model:
+- raw value of the SST averaged over the 50°S/50°N area (mean state / bias)
+- Root Mean Square (RMS) and de-biased RMS (RMSC) on the annual mean map
+- results shown additionnally for all available CMIP5 models
+
+
+**Atlas Explorer:**
+
+The scientific content of Atlas Explorer consists of the climatology of a reference and difference maps with this reference. The variables, seasons, projections... are up to you!
