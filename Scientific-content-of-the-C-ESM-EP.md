@@ -2,12 +2,13 @@ The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) t
 
 ### Start with frontpage
 See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
+
 -- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
 
 The comparison directory **standard_comparison** is located in ${my_cesmep_workdir}/standard_comparison ([see here how to run it](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)).
 
 The atlas modules are located in this directory. The atlas modules are directories and they contain:
-- a parameter file ${atlas_module}/params_${atlas_module}.py; the user controls the content of the atlas from this parameter file (see the page on [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) for a general review of the functionalities accessible from the parameter file)
+- a parameter file ${atlas_module}/params_${atlas_module}.py; the user controls the content of the atlas from this parameter file (see the page on [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) for a general review of the functionalities accessible from the parameter file; have a look, there are many things you can do!)
 - error, output and log files (also the last.out and climaf.log files produced by CliMAF)
 
 If you don't need an atlas in your comparison (as well as on the frontpage), simply remove the directory.
@@ -24,7 +25,8 @@ Here is the description of the atmosphere atlases.
 
 ***[Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 
-User control from: Atmosphere_Surface/params_Atmosphere_Surface.py
+Atlas directory: Atmosphere_Surface
+Instruction _do_atmos_maps = True_:
 - Surface ("Surface"-labeled pages) variables:
   * 2m air temperature: tas
   * Precipitation: pr
