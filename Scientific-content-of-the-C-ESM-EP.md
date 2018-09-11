@@ -5,7 +5,7 @@ The C-ESM-EP comprises a collection of atlases/diagnostics for:
 - the **[oceans: blue, white and green](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#ocean-4-atlases-with-the-nemo-group)**
 - the **[land surfaces](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#land-surfaces-orchidee-group)**
 - **[ENSO](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#enso-clivar-diagnostics)**
-- the **air-sea fluxes**
+- the **[air-sea fluxes](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#turbulent-air-sea-fluxes-gainusa-bogdan-et-al-2016-and-hotelling-test-as-an-optional-atlas)**
 - the **monsoons**
 - and **evaluation/tuning metrics**
 
