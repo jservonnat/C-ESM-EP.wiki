@@ -151,32 +151,64 @@ The NEMO atlases are the result of a working group that specified the essential 
 
 ### Land Surfaces: ORCHIDEE group
 This atlas was born from consultations with the ORCHIDEE group.
-It consists in:
-- sections with climatologies, bias maps and model-model differences
-- sections with climatologies and bias maps
-- sections with climatology of first simulation and model-model differencies
-Three main thematics: Water, energy and carbon budget
-- Water budget:
-- Energy budget:
-- Carbon budget:
+**[ORCHIDEE](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ORCHIDEE/atlas_ORCHIDEE_standard_comparison.html)**
+- Atlas directory: **ORCHIDEE**
+- Three main thematics: **Water, energy and carbon budget**
+- Section on **Energy Budget**:
+  - variables (python list **variables_energy_budget**):
+    * Latent Heat Flux: fluxlat
+    * Sensible Heat Flux: fluxsens
+    * Surface Albedo 'Visible': albis
+    * Surface Albedo 'Near Infra Red': albnir
+    * 2m air temperature: tair
+    * SW down at surface: swdown
+    * LW down at surface: lwdown
+  - instruction **do_ORCHIDEE_Energy_Budget_climobs_bias_modelmodeldiff_maps**: section with climatologies, bias maps and model-model differences
+  - instruction **do_ORCHIDEE_Energy_Budget_climobs_bias_maps**: section with climatology of the reference and bias maps
+  - instruction **do_ORCHIDEE_Energy_Budget_climrefmodel_modelmodeldiff_maps**: section with climatology of first simulation and model-model differencies
+- Section on **Water Budget**:
+  - variables (python list **variables_water_budget**):
+    * Evaporation Bare soil: evapnu
+    * Sublimation: subli
+    * Total evaporation: evap
+    * Runoff: runoff
+    * Drainage: drainage
+    * Snow fall: snow
+  - instruction **do_ORCHIDEE_Water_Budget_climobs_bias_modelmodeldiff_maps**: section with climatologies, bias maps and model-model differences
+  - instruction **do_ORCHIDEE_Water_Budget_climobs_bias_maps**: section with climatology of the reference and bias maps
+  - instruction **do_ORCHIDEE_Water_Budget_climrefmodel_modelmodeldiff_maps**: section with climatology of first simulation and model-model differencies
+- Section on **Carbon Budget**:
+  - variables (python list **variables_carbon_budget**):
+    * Global Primary Productivity: gpptot
+    * Leaf Area Index: lai
+    * GPP treeFracPrimDec
+    * GPP treeFracPrimEver
+    * GPP c3PftFrac
+    * GPP c4PftFrac
+    * Total soil carbon: total_soil_carbon_PFT_tot
+  - instruction **do_ORCHIDEE_Carbon_Budget_climobs_bias_modelmodeldiff_maps**: section with climatologies, bias maps and model-model differences
+  - instruction **do_ORCHIDEE_Carbon_Budget_climobs_bias_maps**: section with climatology of the reference and bias maps
+  - instruction **do_ORCHIDEE_Carbon_Budget_climrefmodel_modelmodeldiff_maps**: section with climatology of first simulation and model-model differencies
 
-### ENSO: CLIVAR diagnostics
-This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO:
-- SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
-- map of the standard deviations of SSTA (monthly SST anomalies against annual cycle)
-- climatology of the precipitations (pr) and zonal wind stress (tauu)
-- map of regression coefficients between zonal wind stress (tauu, by grid point) and the Nino3.4 index: d(tauu)/d(SSTA Nino3.4)
-- map of regression coefficients between Shortwave (rsut, by grid point) and the Nino3.4 index: d(rsut)/d(SSTA Nino3.4)
-- annual cycles of:
-  * SST Nino3.4 (raw value)
-  * SSTA Nino3.4 (anomalies)
-  * Standard deviation of SSTA month by month
-  * one plot with all simulations together and plots with one simulations vs reference
-- profile of the annual mean climatology of zonal wind stress (-5/5N):
-  * one plot with all simulations together and plots with one simulations vs reference
+### [ENSO](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html): CLIVAR diagnostics
+This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO.
+- Atlas directory: **ENSO**
+- instruction **do_ENSO_CLIVAR**
+  - SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
+  - map of the standard deviations of SSTA (monthly SST anomalies against annual cycle)
+  - climatology of the precipitations (pr) and zonal wind stress (tauu)
+  - map of regression coefficients between zonal wind stress (tauu, by grid point) and the Nino3.4 index: d(tauu)/d(SSTA Nino3.4)
+  - map of regression coefficients between Shortwave (rsut, by grid point) and the Nino3.4 index: d(rsut)/d(SSTA Nino3.4)
+  - annual cycles of:
+    * SST Nino3.4 (raw value)
+    * SSTA Nino3.4 (anomalies)
+    * Standard deviation of SSTA month by month
+    * one plot with all simulations together and plots with one simulations vs reference
+  - profile of the annual mean climatology of zonal wind stress (-5/5N):
+    * one plot with all simulations together and plots with one simulations vs reference
 
 
-### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al 2016 (and Hotelling Test as an optional atlas)
+### [Turbulent Air-Sea Fluxes (GB2015)](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html) (and Hotelling Test as an optional atlas):
 This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the paper for more details).
 We use an ensemble or reference observational datasets as the reference.
 The maps show where the model is out of the range of the observational ensemble (dots on the maps). The differences are calculated against the ensemble mean of the observational ensemble. Note that we do not consider the ensemble mean of the observational ensemble as the best estimate of the fluxes climatologies, but it gives us an indication on the sign and magnitude of the difference.
