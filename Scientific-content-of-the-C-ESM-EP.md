@@ -1,5 +1,16 @@
 The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
 
+The C-ESM-EP comprises a collection of atlases/diagnostics for:
+- the **atmosphere**
+- the **ocean**
+- the **land surfaces**
+- the **air-sea fluxes**
+- **ENSO**
+- the **monsoons**
+- and **evaluation/tuning metrics**
+
+The content of the atlases is detailed in this page.
+
 ### Start with frontpage
 See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
 
