@@ -114,33 +114,40 @@ The NEMO atlases are the result of a working group that specified the essential 
   * method: uses the zomsf[basin] variables if they exist, or compute the Meridional Overturning Circulation using msft
 - Sea ice:
   * instruction **do_seaice_maps**
-    * Sea ice concentration (sic) map (colors) of the simulation vs isocontour 15 of the reference (NSDIC by default)
+    * Sea ice concentration (sic) map (colors) of the simulation vs isocontour 15 of the reference (NSIDC by default)
     * sea ice thickness (sit) and sea ice volume (sic*sit), full field
   * instruction **do_seaice_annual_cycle**
     * annual cycle of the total volume of sea ice
     * Northern and Southern Hemisphere separately
-- Zonal averages of 3D potential temperature (thetao) and salinity (so) per basin
-  * instruction **do_ATLAS_ZONALMEAN_SLICES**
-  * method: uses the zo[var][basin] variables when available; if not, regrid the model both horizontally and vertically on WOA13 and uses the WOA13 land-sea mask and basins masks to compute the zonal averages ('cdo zonmean' on the model regridded on the regular grid of WOA13)
 
-**NEMO T - S @depth (runs in parallel!):**
+**[NEMO T - S @depth](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_depthlevels/atlas_NEMO_depthlevels_standard_comparison.html) :**
+- Atlas directory: **NEMO_depthlevels**
+- instruction **do_ocean_2D_maps**
 - Bias maps for:
   * potential temperature (thetao) and salinity (so)
-  * at 200m, 1000m and 2000m
+  * at 200m and 1000m
+  * method: 'cdo intlevel' on thetao and so
+- **runs in parallel** with **do_parallel=True**
 
-**NEMO zonal means:**
+
+**[NEMO zonal means](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_zonmean/atlas_NEMO_zonmean_standard_comparison.html)**
+- Atlas directory: **NEMO_zonmean**
+- instruction **do_ATLAS_ZONALMEAN_SLICES**
 - lat/depth sections of zonal averages
-- Global, Atlantic, Pacific and Indian oceans
-- potential temperature and salinity
-- regridded both horizontally and vertically on the reference (WOA13_v2) 
+- Zonal averages of 3D potential temperature (thetao) and salinity (so) per basin
+- method: uses the zo[var][basin] variables when available; if not, regrid the model both horizontally and vertically on WOA13 and uses the WOA13 land-sea mask and basins masks to compute the zonal averages ('cdo zonmean' on the model regridded on the regular grid of WOA13)
 
-**NEMO PISCES:**
+**[NEMO PISCES](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_PISCES/atlas_NEMO_PISCES_standard_comparison.html):**
+- Atlas directory: **NEMO_PISCES**
+- instruction **do_biogeochemistry_2D_maps**
 - bias maps against WOA09
-- Nitrates: NO3
-- phosphate: PO4
-- Silicate: Si
-- Oxygen: O2
-- at surface (first model level), 300, 1000 and 2500m at depth
+- Variables (python list **ocebio_2D_variables**):
+  - Nitrates: NO3
+  - phosphate: PO4
+  - Silicate: Si
+  - Oxygen: O2
+  - at surface (first model level), 300, 1000 and 2500m at depth
+  - method: 'cdo sellevidx,1' on the 3D variables to get the first level and 'cdo intlevel,${depth}' to get the 300, 1000 and 2500m levels
 
 ### Land Surfaces: ORCHIDEE group
 This atlas was born from consultations with the ORCHIDEE group.
