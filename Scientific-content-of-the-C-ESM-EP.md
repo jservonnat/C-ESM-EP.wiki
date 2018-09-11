@@ -1,7 +1,6 @@
 The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
 
 ### Atmosphere: 6 atlases/pages (LMD)
-
 The atlases are the same pages as the bias maps of the "LMDZ-patchwork" evaluation atlas.
 First column is the climatology of the reference, and the other columns are the differences between the simulations and the reference (bias maps if the reference is an observational reference). It is based on the mechanism of the Atlas Explorer.
 In those pages you will find:
@@ -29,7 +28,6 @@ In those pages you will find:
 - for annual mean (ANM), summer (JJA) and winter (DJF)
 
 ### Ocean: 4 atlases with the NEMO group
-
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
 
 **NEMO General Diagnostics:**
@@ -71,7 +69,6 @@ The NEMO atlases are the result of a working group that specified the essential 
 - at surface (first model level), 300, 1000 and 2500m at depth
 
 ### Land Surfaces: ORCHIDEE group
-
 This atlas was born from consultations with the ORCHIDEE group.
 It consists in:
 - sections with climatologies, bias maps and model-model differences
@@ -83,7 +80,6 @@ Three main thematics: Water, energy and carbon budget
 - Carbon budget:
 
 ### ENSO: CLIVAR diagnostics
-
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO:
 - SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
 - map of the standard deviations of SSTA (monthly SST anomalies against annual cycle)
@@ -124,6 +120,9 @@ Syntax:
 - ann: annual mean if associated with xy, the annual cycle if associated with xyt 
 - djf, mam, jja, son: the season of the map (there is no xyt for the seasons)
 - GLB, NHEX, TROPICS, SHEX: the geographical domain: global, Extratropical Northern Hemisphere (20/90N), Tropical band (-20/20N), Extratropical Southern Hemisphere (20/90S)
+- variables:
+* atmosphere only -> tas, pr, prw, psl, rltcre, rstcre, [ua,va,ta][850,200], zg500
+* depending on the availability of the data (missing variables listed under the legend)
 
 The first section shows metrics on the annual cycle (rms_xyt) and the annual mean map (rmsc_xy, bias_xy and cor_xy) over the globe. These are the results that are mostly used as first check for model evaluation of the mean state.
 The second section consists in seasonal/regional metrics to go in further details.
