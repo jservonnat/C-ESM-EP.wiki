@@ -208,7 +208,8 @@ This collection of diagnostics correspond to the recommandations of the CLIVAR g
     * one plot with all simulations together and plots with one simulations vs reference
 
 
-### [Turbulent Air-Sea Fluxes (GB2015)](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html) (and Hotelling Test as an optional atlas):
+### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al (2016) and Hotelling Test optional atlas:
+**[Turbulent Air-Sea Fluxes (GB2015)](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html)**
 This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the paper for more details).
 We use an ensemble or reference observational datasets as the reference.
 The maps show where the model is out of the range of the observational ensemble (dots on the maps). The differences are calculated against the ensemble mean of the observational ensemble. Note that we do not consider the ensemble mean of the observational ensemble as the best estimate of the fluxes climatologies, but it gives us an indication on the sign and magnitude of the difference.
