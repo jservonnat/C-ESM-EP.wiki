@@ -25,9 +25,9 @@ Here is the description of the atmosphere atlases.
 
 ***[Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 
-Atlas directory: Atmosphere_Surface
-Instruction _do_atmos_maps = True_:
-- Surface ("Surface"-labeled pages) variables:
+- Atlas directory: Atmosphere_Surface
+- Global, annual mean, DJF and JJA
+- Surface variables (instruction => _do_atmos_maps = True_):
   * 2m air temperature: tas
   * Precipitation: pr
   * Latent and Sensible Heat Fluxes: hfls and hfss
