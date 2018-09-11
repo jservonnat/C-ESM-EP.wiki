@@ -27,7 +27,12 @@ Here is the description of the atmosphere atlases.
 
 - Atlas directory: Atmosphere_Surface
 - Global, annual mean, DJF and JJA
-- Surface variables (instruction => _do_atmos_maps = True_):
+- Instructions in the parameter file:
+  * activate: **_do_atmos_maps = True_**
+  * my_seasons: python list with the seasons
+  * atmos_variables_list: python list of variables
+  * atmos_variables: final python list used by the atlas; the loop creates dictionaries with one variable, one season from my_season, and adds additionnal project-dependant specifications to access the datasets
+- Surface variables (instruction => **_do_atmos_maps = True_**):
   * 2m air temperature: tas
   * Precipitation: pr
   * Latent and Sensible Heat Fluxes: hfls and hfss
@@ -40,6 +45,8 @@ Here is the description of the atmosphere atlases.
   * Total Cloud Radiative Effect at TOA: crett
   * Cloud Radiative Effect on LongWave and ShortWave at TOA: crest, crelt
   * Cloud Radiative Effect on SW at Surafce: cress
+***[NH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
+
 - Standard pressure levels ("Std Press. Lev") variables:
   * zonal and meridional wind speed (ua, va) and temperature (ta)  on the column, at 850 and 200mb
   * Geopotential Height (zg) at 500mb
