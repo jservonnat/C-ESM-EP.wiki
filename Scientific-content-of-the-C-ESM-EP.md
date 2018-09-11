@@ -1,10 +1,11 @@
 The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
 
-### Start
+### Start with frontpage
 See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
 
 -- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
 
+We will now detail the content of the pages in the following.
 
 
 ### Atmosphere: 6 atlases/pages (LMD)
@@ -13,7 +14,7 @@ First column is the climatology of the reference, and the other columns are the 
 
 Here is the description of the atmosphere atlases.
 
-***Atmosphere Surface - seasonal***
+***[Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 Control from: Atmosphere_Surface/params_Atmosphere_Surface.py
 - Surface ("Surface"-labeled pages) variables:
   * 2m air temperature: tas
