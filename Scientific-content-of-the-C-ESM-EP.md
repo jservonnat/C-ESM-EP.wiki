@@ -3,7 +3,11 @@ The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) t
 ### Atmosphere: 6 atlases/pages (LMD)
 The atlases are the same pages as the bias maps of the "LMDZ-patchwork" evaluation atlas.
 First column is the climatology of the reference, and the other columns are the differences between the simulations and the reference (bias maps if the reference is an observational reference). It is based on the mechanism of the Atlas Explorer.
-In those pages you will find:
+
+Here is the description of the atmosphere atlases.
+
+***Atmosphere Surface - seasonal***
+Control from: Atmosphere_Surface/params_Atmosphere_Surface.py
 - Surface ("Surface"-labeled pages) variables:
   * 2m air temperature: tas
   * Precipitation: pr
