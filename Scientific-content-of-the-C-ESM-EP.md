@@ -7,7 +7,7 @@ The C-ESM-EP comprises a collection of atlases/diagnostics for:
 - **[ENSO](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#enso-clivar-diagnostics)**
 - the **[air-sea fluxes](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#turbulent-air-sea-fluxes-gainusa-bogdan-et-al-2016-and-hotelling-test-as-an-optional-atlas)**
 - the **monsoons**
-- **[evaluation](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#large-scale-metrics-parallel-coordinates-with-pcmdi-metrics-package) and [tuning metrics]()**
+- **[evaluation](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#large-scale-metrics-parallel-coordinates-with-pcmdi-metrics-package) and [tuning metrics](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#tuning-metrics-metrics-on-sst-50s50n)**
 
 The content of the atlases is detailed in this page.
 
