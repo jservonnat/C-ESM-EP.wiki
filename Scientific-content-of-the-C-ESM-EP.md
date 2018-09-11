@@ -28,11 +28,11 @@ In those pages you will find:
   * specific and relative humidity: hus, hur
 - for annual mean (ANM), summer (JJA) and winter (DJF)
 
-**Ocean: 4 atlases with the NEMO group**
+### Ocean: 4 atlases with the NEMO group**
 
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
 
-***NEMO General Diagnostics:***
+**NEMO General Diagnostics:**
 - Bias maps for:
   * Sea Surface Temperture (SST): tos
   * Sea Surface Salinity (SSS): sos
@@ -51,18 +51,18 @@ The NEMO atlases are the result of a working group that specified the essential 
   * sea ice thickness (sit) and sea ice volume (sic*sit), full field
 - Zonal averages of 3D potential temperature (thetao) and salinity (so) per basin
 
-NEMO T - S @depth (runs in parallel!):
+**NEMO T - S @depth (runs in parallel!):**
 - Bias maps for:
   * potential temperature (thetao) and salinity (so)
   * at 200m, 1000m and 2000m
 
-NEMO zonal means:
+**NEMO zonal means:**
 - lat/depth sections of zonal averages
 - Global, Atlantic, Pacific and Indian oceans
 - potential temperature and salinity
 - regridded both horizontally and vertically on the reference (WOA13_v2) 
 
-NEMO PISCES:
+**NEMO PISCES:**
 - bias maps against WOA09
 - Nitrates: NO3
 - phosphate: PO4
@@ -70,7 +70,7 @@ NEMO PISCES:
 - Oxygen: O2
 - at surface (first model level), 300, 1000 and 2500m at depth
 
-**Land Surfaces: ORCHIDEE group**
+### Land Surfaces: ORCHIDEE group
 
 This atlas was born from consultations with the ORCHIDEE group.
 It consists in:
@@ -79,11 +79,10 @@ It consists in:
 - sections with climatology of first simulation and model-model differencies
 Three main thematics: Water, energy and carbon budget
 - Water budget:
-  *
 - Energy budget:
 - Carbon budget:
 
-**ENSO: CLIVAR diagnostics**
+### ENSO: CLIVAR diagnostics
 
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO:
 - SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
@@ -100,11 +99,12 @@ This collection of diagnostics correspond to the recommandations of the CLIVAR g
   * one plot with all simulations together and plots with one simulations vs reference
 
 
-**Turbulent Air-Sea Fluxes:** 2 atlases Gainusa-Bogdan et al 2016, Hotelling Test
+### Turbulent Air-Sea Fluxes:
+Gainusa-Bogdan et al 2016 (and Hotelling Test as an optional atlas)
 
-**Large scale Metrics:** parallel coordinates with PCMDI metrics package
+### Large scale Metrics: parallel coordinates with PCMDI metrics package
 
-**Tuning Metrics:** metrics on SST 50°S/50°N
+### Tuning Metrics: metrics on SST 50°S/50°N
 
 Metrics used for the tuning of the IPSL-CM6 model:
 - raw value of the SST averaged over the 50°S/50°N area (mean state / bias)
@@ -112,11 +112,11 @@ Metrics used for the tuning of the IPSL-CM6 model:
 - results shown additionnally for all available CMIP5 models
 
 
-**Atlas Explorer:**
+### Atlas Explorer:
 
-The scientific content of Atlas Explorer consists of the climatology of a reference and difference maps with this reference. The variables, seasons, projections... are up to you!
+The scientific content of [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) consists of the climatology of a reference and difference maps with this reference. **The variables, seasons, projections... are up to you!**
 
-**Optional atlases:**
+### Optional atlases:
 - Hotelling Test
 - Atlantic Atmosphere Surface
 - Focus Atlantic AMOC Surface
