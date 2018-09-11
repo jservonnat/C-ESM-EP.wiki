@@ -100,8 +100,8 @@ This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the pape
 We use an ensemble or reference observational datasets as the reference.
 The maps show where the model is out of the range of the observational ensemble (dots on the maps). The differences are calculated against the ensemble mean of the observational ensemble. Note that we do not consider the ensemble mean of the observational ensemble as the best estimate of the fluxes climatologies, but it gives us an indication on the sign and magnitude of the difference.
 - Variables:
-* Latent and Sensible Heat Fluxes (hfls and hfss)
-* Zonal and Meridional Wind stress (tauu and tauv)
+  * Latent and Sensible Heat Fluxes (hfls and hfss)
+  * Zonal and Meridional Wind stress (tauu and tauv)
 - Global / annual mean (fewer observational products in the ensemble)
 - Tropical band (-30/30N), annual mean and seasonal
 
