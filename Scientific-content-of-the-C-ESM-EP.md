@@ -210,16 +210,20 @@ This collection of diagnostics correspond to the recommandations of the CLIVAR g
 
 ### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al (2016) and Hotelling Test optional atlas:
 **[Turbulent Air-Sea Fluxes (GB2015)](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html)**
+
 This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the paper for more details).
 We use an ensemble or reference observational datasets as the reference.
 The maps show where the model is out of the range of the observational ensemble (dots on the maps). The differences are calculated against the ensemble mean of the observational ensemble. Note that we do not consider the ensemble mean of the observational ensemble as the best estimate of the fluxes climatologies, but it gives us an indication on the sign and magnitude of the difference.
-- Variables:
+- Atlas directory: **TurbulentAirSeaFluxes**
+- Variables (python list **TurbFluxes_variables**):
   * Latent and Sensible Heat Fluxes (hfls and hfss)
   * Zonal and Meridional Wind stress (tauu and tauv)
-- Global / annual mean (fewer observational products in the ensemble)
-- Tropical band (-30/30N), annual mean and seasonal
+- instruction **do_GLB_SFlux_maps**: Global / annual mean (fewer observational products in the ensemble)
+- instruction **do_Tropics_SFlux_maps**: Tropical band (-30/30N), annual mean and seasonal
 
 ### Large scale Metrics: parallel coordinates with PCMDI metrics package
+**[Parallel Coordinates - PMP PCMDI](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ParallelCoordinates_Atmosphere/ParallelCoordinates_Atmosphere_standard_comparison.html)**
+- Atlas directory: **ParallelCoordinates_Atmosphere**
 We use the PMP (PCMDI Metrics Package) to compute a set of evaluation/performance metrics.
 The page shows the results using the plotting method called parallel coordinates: the vertical axes display the results of the metrics of the models in raw values and the range of values covered by the axes corresponds to the range of values covered by the available results. The models are identified by lines connecting the scores obtained by each model on each metric.
 The CMIP5 ensemble (grey lines) gives us a background for a range of values.
@@ -240,7 +244,11 @@ Syntax:
 
 The first section shows metrics on the annual cycle (rms_xyt) and the annual mean map (rmsc_xy, bias_xy and cor_xy) over the globe. These are the results that are mostly used as first check for model evaluation of the mean state.
 The second section consists in seasonal/regional metrics to go in further details.
-
+The user can control the content of those sections using the **metrics_sections** python list. Each element of this list is a dictionary describing for the section:
+- the statistics
+- the region
+- season
+- and the title of the section 
 
 ### Tuning Metrics: metrics on SST 50°S/50°N
 
@@ -250,8 +258,8 @@ Metrics used for the tuning of the IPSL-CM6 model:
 - results shown additionnally for all available CMIP5 models
 
 
-### Atlas Explorer:
-
+### [Atlas Explorer](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/AtlasExplorer/atlas_AtlasExplorer_standard_comparison.html):
+- atlas directory: **AtlasExplorer**
 The scientific content of [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) consists of the climatology of a reference and difference maps with this reference. **The variables, seasons, projections... are up to you!**
 
 ### Optional atlases:
