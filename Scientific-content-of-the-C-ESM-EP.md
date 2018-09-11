@@ -1,5 +1,9 @@
 The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
 
+See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
+-- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
+
+
 ### Atmosphere: 6 atlases/pages (LMD)
 The atlases are the same pages as the bias maps of the "LMDZ-patchwork" evaluation atlas.
 First column is the climatology of the reference, and the other columns are the differences between the simulations and the reference (bias maps if the reference is an observational reference). It is based on the mechanism of the Atlas Explorer.
