@@ -3,7 +3,7 @@ The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) t
 The C-ESM-EP comprises a collection of atlases/diagnostics for:
 - the **atmosphere**
 - the **ocean**
-- the **land surfaces**
+- the **[land surfaces](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#land-surfaces-orchidee-group)**
 - the **air-sea fluxes**
 - **ENSO**
 - the **monsoons**
