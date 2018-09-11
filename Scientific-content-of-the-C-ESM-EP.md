@@ -25,7 +25,7 @@ Here is the description of the atmosphere atlases.
 
 ***[Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 
-- Atlas directory: Atmosphere_Surface
+- Atlas directory: **Atmosphere_Surface**
 - Global, annual mean, DJF and JJA
 - Instructions in the parameter file:
   * activate: **_do_atmos_maps = True_**
@@ -45,17 +45,33 @@ Here is the description of the atmosphere atlases.
   * Total Cloud Radiative Effect at TOA: crett
   * Cloud Radiative Effect on LongWave and ShortWave at TOA: crest, crelt
   * Cloud Radiative Effect on SW at Surafce: cress
-***[NH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
 
-- Standard pressure levels ("Std Press. Lev") variables:
+***[NH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
+- Atlas directory: **NH_Polar_Atmosphere_Surface** and **SH_Polar_Atmosphere_Surface**
+- Northern Hemisphere Polar Stereographic projection, annual mean, DJF and JJA
+- Instructions and variables are the same as **Atmosphere_Surface**
+
+***[Atmosphere Standard press. lev. - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_StdPressLev/atlas_Atmosphere_StdPressLev_standard_comparison.html)***
+- Atlas directories: **Atmosphere_StdPressLev**
+- Global Robinson projection, annual mean, DJF and JJA
+- Instructions are the same as **Atmosphere_Surface**
+- Variables:
   * zonal and meridional wind speed (ua, va) and temperature (ta)  on the column, at 850 and 200mb
   * Geopotential Height (zg) at 500mb
-- Global (Atmosphere Surface and Atmosphere Std Press. Lev.) or polar stereographic projections ("Polar"-titled atlases, both Surface and Std Press. Lev )
-- Zonal means ("Atmosphere Zonal Means") lat/pressure sections:
+
+***[NH Polar St. Atmosphere Standard press. lev.](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_StdPressLev/atlas_NH_Polar_Atmosphere_StdPressLev_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Standard press. lev.](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_StdPressLev/atlas_SH_Polar_Atmosphere_StdPressLev_standard_comparison.html)***
+- Atlas directory: **NH_Polar_Atmosphere_StdPressLev** and **SH_Polar_Atmosphere_StdPressLev**
+- Northern Hemisphere Polar Stereographic projection, annual mean, DJF and JJA
+- Instructions and variables are the same as **Atmosphere_StdPressLev**
+
+***[Atmosphere Zonal mean - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_zonmean/atlas_Atmosphere_zonmean_standard_comparison.html)***
+- Atlas directory: **Atmosphere_zonmean**
+- Zonal averages lat/pressure sections, annual mean, DJF and JJA
+- Instructions are the same as **Atmosphere_Surface**
+- Variables (**atmos_variables_list**):
   * zonal and meridional wind speed: ua, va
-  * temperaure: ta
+  * temperature: ta
   * specific and relative humidity: hus, hur
-- for annual mean (ANM), summer (JJA) and winter (DJF)
 
 ### Ocean: 4 atlases with the NEMO group
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
