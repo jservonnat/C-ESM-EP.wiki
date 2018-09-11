@@ -6,8 +6,8 @@ See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.
 
 The comparison directory **standard_comparison** is located in ${my_cesmep_workdir}/standard_comparison ([see here how to run it](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)).
 
-The atlas modules are located in this directory. The atlas modules are directories containing:
-- a parameter file: ${atlas_module}/params_${atlas_module}.py
+The atlas modules are located in this directory. The atlas modules are directories and they contain:
+- a parameter file ${atlas_module}/params_${atlas_module}.py; the user controls the content of the atlas from this parameter file (see the page on [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) for a general review of the functionalities accessible from the parameter file)
 - error, output and log files (also the last.out and climaf.log files produced by CliMAF)
 
 If you don't need an atlas in your comparison (as well as on the frontpage), simply remove the directory.
