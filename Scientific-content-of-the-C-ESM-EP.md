@@ -19,18 +19,20 @@ In those pages you will find:
   * Cloud Radiative Effect on LongWave and ShortWave at TOA: crest, crelt
   * Cloud Radiative Effect on SW at Surafce: cress
 - Standard pressure levels ("Std Press. Lev") variables:
-  * ua, va, ta: zonal and meridional wind speed, and temperature on the column at 850 and 200mb
+  * zonal and meridional wind speed (ua, va) and temperature (ta)  on the column, at 850 and 200mb
   * Geopotential Height (zg) at 500mb
 - Global (Atmosphere Surface and Atmosphere Std Press. Lev.) or polar stereographic projections ("Polar"-titled atlases, both Surface and Std Press. Lev )
 - Zonal means ("Atmosphere Zonal Means") lat/pressure sections:
-  * ua, va: zonal and meridional wind speed
-  * ta: temperaure
+  * zonal and meridional wind speed: ua, va
+  * temperaure: ta
   * specific and relative humidity: hus, hur
 - for annual mean (ANM), summer (JJA) and winter (DJF)
 
 **Ocean: 4 atlases with the NEMO group**
 
-NEMO General Diagnostics:
+The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
+
+***NEMO General Diagnostics:***
 - Bias maps for:
   * Sea Surface Temperture (SST): tos
   * Sea Surface Salinity (SSS): sos
