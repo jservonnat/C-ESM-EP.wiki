@@ -28,7 +28,7 @@ In those pages you will find:
   * specific and relative humidity: hus, hur
 - for annual mean (ANM), summer (JJA) and winter (DJF)
 
-### Ocean: 4 atlases with the NEMO group**
+### Ocean: 4 atlases with the NEMO group
 
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
 
@@ -99,10 +99,35 @@ This collection of diagnostics correspond to the recommandations of the CLIVAR g
   * one plot with all simulations together and plots with one simulations vs reference
 
 
-### Turbulent Air-Sea Fluxes:
-Gainusa-Bogdan et al 2016 (and Hotelling Test as an optional atlas)
+### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al 2016 (and Hotelling Test as an optional atlas)
+This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the paper for more details).
+We use an ensemble or reference observational datasets as the reference.
+The maps show where the model is out of the range of the observational ensemble (dots on the maps). The differences are calculated against the ensemble mean of the observational ensemble. Note that we do not consider the ensemble mean of the observational ensemble as the best estimate of the fluxes climatologies, but it gives us an indication on the sign and magnitude of the difference.
+- Variables:
+* Latent and Sensible Heat Fluxes (hfls and hfss)
+* Zonal and Meridional Wind stress (tauu and tauv)
+- Global / annual mean (fewer observational products in the ensemble)
+- Tropical band (-30/30N), annual mean and seasonal
 
 ### Large scale Metrics: parallel coordinates with PCMDI metrics package
+We use the PMP (PCMDI Metrics Package) to compute a set of evaluation/performance metrics.
+The page shows the results using the plotting method called parallel coordinates: the vertical axes display the results of the metrics of the models in raw values and the range of values covered by the axes corresponds to the range of values covered by the available results. The models are identified by lines connecting the scores obtained by each model on each metric.
+The CMIP5 ensemble (grey lines) gives us a background for a range of values.
+The columns are sorted so that the reference simulation appears as an ascending line from the left to the right to ease the visualization of the results. It helps highlighting whether the simulations are 'better' or 'worse' on the metrics against the 'model version to beat'.
+Syntax:
+- rms: Root Mean Square Error
+- rms: Centered (de-biased) Root Mean Square Error
+- bias: explicit
+- cor: spatial (pattern) correlation
+- xyt: spatio temporal (the 12 maps of the climatological months)
+- xy: spatial only (the metric is computed on a map)
+- ann: annual mean if associated with xy, the annual cycle if associated with xyt 
+- djf, mam, jja, son: the season of the map (there is no xyt for the seasons)
+- GLB, NHEX, TROPICS, SHEX: the geographical domain: global, Extratropical Northern Hemisphere (20/90N), Tropical band (-20/20N), Extratropical Southern Hemisphere (20/90S)
+
+The first section shows metrics on the annual cycle (rms_xyt) and the annual mean map (rmsc_xy, bias_xy and cor_xy) over the globe. These are the results that are mostly used as first check for model evaluation of the mean state.
+The second section consists in seasonal/regional metrics to go in further details.
+
 
 ### Tuning Metrics: metrics on SST 50°S/50°N
 
