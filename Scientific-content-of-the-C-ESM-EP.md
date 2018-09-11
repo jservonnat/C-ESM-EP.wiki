@@ -1,7 +1,8 @@
-The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
+# The C-ESM-EP provides a set of pre-defined atlases (collection of diagnostics) to evaluate a climate model. Those atlases are the results of working groups on different scientific thematics.
 
 **Atmosphere: 6 atlases/pages (LMD)**
-Those atlases are the same pages as the bias maps of the "LMDZ-patchwork" evaluation atlas.
+
+The atlases are the same pages as the bias maps of the "LMDZ-patchwork" evaluation atlas.
 First column is the climatology of the reference, and the other columns are the differences between the simulations and the reference (bias maps if the reference is an observational reference). It is based on the mechanism of the Atlas Explorer.
 In those pages you will find:
 - Surface ("Surface"-labeled pages) variables:
