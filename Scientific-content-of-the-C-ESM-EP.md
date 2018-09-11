@@ -11,7 +11,7 @@ The C-ESM-EP comprises a collection of atlases/diagnostics for:
 
 The content of the atlases is detailed in this page.
 
-### Start with frontpage
+### Start with the frontpage
 See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
 
 -- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
@@ -87,24 +87,41 @@ Here is the description of the atmosphere atlases.
 ### Ocean: 4 atlases with the NEMO group
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
 
-**NEMO General Diagnostics:**
-- Bias maps for:
-  * Sea Surface Temperture (SST): tos
-  * Sea Surface Salinity (SSS): sos
-  * Sea Surface Height (SSH): zos
-  * Precipitation - Evaporation: wfo
-- for annual mean (ANM), summer (JJA) and winter (DJF)
+**[NEMO General Diagnostics](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_main/atlas_NEMO_main_standard_comparison.html):**
+- Atlas directory: **NEMO_main**
+- Bias maps of surface variables:
+  * instruction **do_ocean_2D_maps**:
+  * Global, annual mean, DJF and JJA
+  * for the variables in **ocean_2D_variables**:
+    * Sea Surface Temperture (SST): tos
+    * Sea Surface Salinity (SSS): sos
+    * Sea Surface Height (SSH): zos
+    * Precipitation - Evaporation: wfo
 - Mixed Layer Depth (mlotst):
+  * instruction **do_MLD_maps**
   * climatology of De Boyer Montegut
   * full field of the simulations
   * on annual mean, DJF, JJA and annual Max for global and polar stereographic projections
+- Wind Stress Curl (socurl):
+  * instruction **do_curl_maps**
+  * method: cdfcurl (cdftools); **only for ORCA grid**
+  * full field of the simulations
+  * on annual mean, DJF, JJA for global, North Atlantic and Southern ocean (polar stereographic)
 - MOC Diagnostics:
-  * Global, Atlantique, Pacific and Indian MOC
+  * instruction **do_ATLAS_MOC_DIAGS**
+  * Global, Atlantique, Pacific and Indian MOC (python list **MOC_basins**)
   * lat/depth sections
+  * method: uses the zomsf[basin] variables if they exist, or compute the Meridional Overturning Circulation using msft
 - Sea ice:
-  * Sea ice concentration (sic) map (colors) of the simulation vs isocontour 15 of the reference (NSDIC by default)
-  * sea ice thickness (sit) and sea ice volume (sic*sit), full field
+  * instruction **do_seaice_maps**
+    * Sea ice concentration (sic) map (colors) of the simulation vs isocontour 15 of the reference (NSDIC by default)
+    * sea ice thickness (sit) and sea ice volume (sic*sit), full field
+  * instruction **do_seaice_annual_cycle**
+    * annual cycle of the total volume of sea ice
+    * Northern and Southern Hemisphere separately
 - Zonal averages of 3D potential temperature (thetao) and salinity (so) per basin
+  * instruction **do_ATLAS_ZONALMEAN_SLICES**
+  * method: uses the zo[var][basin] variables when available; if not, regrid the model both horizontally and vertically on WOA13 and uses the WOA13 land-sea mask and basins masks to compute the zonal averages ('cdo zonmean' on the model regridded on the regular grid of WOA13)
 
 **NEMO T - S @depth (runs in parallel!):**
 - Bias maps for:
