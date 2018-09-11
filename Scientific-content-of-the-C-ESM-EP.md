@@ -121,8 +121,8 @@ Syntax:
 - djf, mam, jja, son: the season of the map (there is no xyt for the seasons)
 - GLB, NHEX, TROPICS, SHEX: the geographical domain: global, Extratropical Northern Hemisphere (20/90N), Tropical band (-20/20N), Extratropical Southern Hemisphere (20/90S)
 - variables:
-* atmosphere only -> tas, pr, prw, psl, rltcre, rstcre, [ua,va,ta][850,200], zg500
-* depending on the availability of the data (missing variables listed under the legend)
+  * atmosphere only -> tas, pr, prw, psl, rltcre, rstcre, [ua,va,ta][850,200], zg500
+  * depending on the availability of the data (missing variables listed under the legend)
 
 The first section shows metrics on the annual cycle (rms_xyt) and the annual mean map (rmsc_xy, bias_xy and cor_xy) over the globe. These are the results that are mostly used as first check for model evaluation of the mean state.
 The second section consists in seasonal/regional metrics to go in further details.
