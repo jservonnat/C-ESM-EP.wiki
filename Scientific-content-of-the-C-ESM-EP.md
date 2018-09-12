@@ -14,7 +14,7 @@ The content of the atlases is detailed in this page.
 ### Start with the frontpage
 See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
 
--- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
+_Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki)) if the page is not accessible._
 
 ------
 ***Reminders on the directory structure (where the atlas directories actually are):***
