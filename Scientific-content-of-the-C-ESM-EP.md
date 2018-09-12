@@ -16,6 +16,9 @@ See [here the front page of the **standard comparison**](https://vesg.ipsl.upmc.
 
 -- Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki) if the page is not accessible. --
 
+------
+***Reminders on the directory structure:***
+
 The comparison directory **standard_comparison** is located in ${my_cesmep_workdir}/standard_comparison ([see here how to run it](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)).
 
 The atlas modules are located in this directory. The atlas modules are directories and they contain:
@@ -24,6 +27,8 @@ The atlas modules are located in this directory. The atlas modules are directori
 
 If you don't need an atlas in your comparison (as well as on the frontpage), simply remove the directory.
 Inversely, you can add an atlas to your comparison by copying the atlas directory in your comparison directory ([see here how to add your own atlas directory](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)).
+------
+
 
 We will now detail the content of the pages in the following.
 
@@ -34,36 +39,37 @@ First column is the climatology of the reference, and the other columns are the 
 
 Here is the description of the atmosphere atlases.
 
-***[Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
+***Atlas name on frontpage: [Atmosphere Surface - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 
 - Atlas directory: **Atmosphere_Surface**
-- Global, annual mean, DJF and JJA
-- Instructions in the parameter file:
-  * activate: **_do_atmos_maps = True_**
+- the instruction **_do_atmos_maps = True_** activates:
+  - bias maps against a reference (first column: climatology of the reference)
+  - for Global, annual mean, DJF and JJA
+  - surface variables:
+    * 2m air temperature: tas
+    * Precipitation: pr
+    * Latent and Sensible Heat Fluxes: hfls and hfss
+    * Zonal and Meridional Wind Speed at 10m: uas and vas
+    * Zonal and Meridional Wind stress: tauu and tauv
+    * Relative Humidity at 2m: hurs
+    * albedo at TOA and surface: albt and albs
+    * Upward ShortWave (total and clear-sky): rsut, rsutcs
+    * Upward LongWave (total and clear-sky): rlut, rlutcs,
+    * Total Cloud Radiative Effect at TOA: crett
+    * Cloud Radiative Effect on LongWave and ShortWave at TOA: crest, crelt
+    * Cloud Radiative Effect on SW at Surafce: cress
+- additional instructions in the parameter file:
   * my_seasons: python list with the seasons
   * atmos_variables_list: python list of variables
   * atmos_variables: final python list used by the atlas; the loop creates dictionaries with one variable, one season from my_season, and adds additionnal project-dependant specifications to access the datasets
-- Surface variables (instruction => **_do_atmos_maps = True_**):
-  * 2m air temperature: tas
-  * Precipitation: pr
-  * Latent and Sensible Heat Fluxes: hfls and hfss
-  * Zonal and Meridional Wind Speed at 10m: uas and vas
-  * Zonal and Meridional Wind stress: tauu and tauv
-  * Relative Humidity at 2m: hurs
-  * albedo at TOA and surface: albt and albs
-  * Upward ShortWave (total and clear-sky): rsut, rsutcs
-  * Upward LongWave (total and clear-sky): rlut, rlutcs,
-  * Total Cloud Radiative Effect at TOA: crett
-  * Cloud Radiative Effect on LongWave and ShortWave at TOA: crest, crelt
-  * Cloud Radiative Effect on SW at Surafce: cress
 
 ***[NH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
-- Atlas directory: **NH_Polar_Atmosphere_Surface** and **SH_Polar_Atmosphere_Surface**
+- Atlas directories: **NH_Polar_Atmosphere_Surface** and **SH_Polar_Atmosphere_Surface**
 - Northern Hemisphere Polar Stereographic projection, annual mean, DJF and JJA
 - Instructions and variables are the same as **Atmosphere_Surface**
 
 ***[Atmosphere Standard press. lev. - seasonal](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_StdPressLev/atlas_Atmosphere_StdPressLev_standard_comparison.html)***
-- Atlas directories: **Atmosphere_StdPressLev**
+- Atlas directory: **Atmosphere_StdPressLev**
 - Global Robinson projection, annual mean, DJF and JJA
 - Instructions are the same as **Atmosphere_Surface**
 - Variables:
