@@ -199,7 +199,8 @@ This atlas was born from consultations with the ORCHIDEE group.
   - instruction **_do_ORCHIDEE_Carbon_Budget_climobs_bias_maps=True_**: section with climatology of the reference and bias maps
   - instruction **_do_ORCHIDEE_Carbon_Budget_climrefmodel_modelmodeldiff_maps=True_**: section with climatology of first simulation and model-model differencies
 
-###Atlas name on frontpage: [ENSO CLIVAR diagnostics](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)
+### ENSO CLIVAR diagnostics
+**Atlas name on frontpage: [ENSO CLIVAR diagnostics]**(https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO.
 - Atlas directory: **ENSO**
 - only one instruction **_do_ENSO_CLIVAR=True_** activates:
@@ -233,6 +234,7 @@ The maps show where the model is out of the range of the observational ensemble 
 ### Large scale Metrics: parallel coordinates with PCMDI metrics package
 **Atlas name on frontpage: [Parallel Coordinates - PMP PCMDI](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ParallelCoordinates_Atmosphere/ParallelCoordinates_Atmosphere_standard_comparison.html)**
 - Atlas directory: **ParallelCoordinates_Atmosphere**
+
 We use the PMP (PCMDI Metrics Package) to compute a set of evaluation/performance metrics.
 The page shows the results using the plotting method called parallel coordinates: the vertical axes display the results of the metrics of the models in raw values and the range of values covered by the axes corresponds to the range of values covered by the available results. The models are identified by lines connecting the scores obtained by each model on each metric.
 The CMIP5 ensemble (grey lines) gives us a background for a range of values.
