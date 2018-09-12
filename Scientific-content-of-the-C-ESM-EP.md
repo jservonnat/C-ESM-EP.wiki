@@ -200,7 +200,8 @@ This atlas was born from consultations with the ORCHIDEE group.
   - instruction **_do_ORCHIDEE_Carbon_Budget_climrefmodel_modelmodeldiff_maps=True_**: section with climatology of first simulation and model-model differencies
 
 ### ENSO CLIVAR diagnostics
-**Atlas name on frontpage: [ENSO CLIVAR diagnostics]**(https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)
+**Atlas name on frontpage: [ENSO CLIVAR diagnostics](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)**
+
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO.
 - Atlas directory: **ENSO**
 - only one instruction **_do_ENSO_CLIVAR=True_** activates:
@@ -269,7 +270,7 @@ Metrics used for the tuning of the IPSL-CM6 model:
 - results shown additionnally for all available CMIP5 models
 
 
-###Atlas name on frontpage:  [Atlas Explorer](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/AtlasExplorer/atlas_AtlasExplorer_standard_comparison.html):
+### Atlas name on frontpage:  [Atlas Explorer](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/AtlasExplorer/atlas_AtlasExplorer_standard_comparison.html):
 - atlas directory: **AtlasExplorer**
 The scientific content of [Atlas Explorer](https://github.com/jservonnat/C-ESM-EP/wiki/Using-Atlas-Explorer) consists of the climatology of a reference and difference maps with this reference. **The variables, seasons, projections... are up to you!**
 
