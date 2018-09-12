@@ -27,6 +27,7 @@ The atlas modules are located in this directory. The atlas modules are directori
 
 If you don't need an atlas in your comparison (as well as on the frontpage), simply remove the directory.
 Inversely, you can add an atlas to your comparison by copying the atlas directory in your comparison directory ([see here how to add your own atlas directory](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)).
+
 ------
 
 
