@@ -16,7 +16,7 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
      - datasets_setup.py
      - job_C-ESM-EP.sh
      - job_PMP_C-ESM-EP.sh
-     - and a set of atlas directories (see here the details on those atlas directories)
+     - and the standard atlas directories (see here the details on those atlas directories)
    - set_available_period_ts_clim.py
    - cesmep_simu_finder.py
    - custom_plot_params.py
