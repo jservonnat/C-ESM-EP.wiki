@@ -4,6 +4,13 @@
 **CMIP6 simulation producers**: check **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/CMIP6-@IPSL:-use-the-C-ESM-EP-to-check-my-MIP-runs)** first.
 -
 
+-----
+The [**C-ESM-EP** consists of a set of predefined – community validated (IPSL-CNRM-CERFACS) set of evaluation diagnostics by component/thematic](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) that can be run typically on a set of climate model simulations during the development phase of an ESM. It provides an efficient way to systematically compare results of different simulations while benefiting from the mechanisms of Atlas Explorer to finess the analysis (choosing the periods for a set of diagnostics, controlling the plot parameters…). The result is a front html page with links to the html pages of the atlases of the different components/thematics.
+
+Atlas Explorer is an easy and flexible way to produce an html page showing climatologies and difference maps (with a reference) on a set of datasets (simulations, models, different periods…). The main goal of the Atlas Explorer is to provide the user with a set of predefined features to assess a variable (plotting parameters, default observational reference) while keeping a lot of control on the diagnostics from only one parameter file.
+
+The C-ESM-EP works on Ciclad and Curie (soon on Irene), and at CNRM.
+-----
 
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie and at CNRM**.
 And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
