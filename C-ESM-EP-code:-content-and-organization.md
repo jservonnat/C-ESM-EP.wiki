@@ -22,7 +22,7 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - custom_plot_params.py
    - clean_out_error.sh
    - share/
-     - cesmep_modules/
+     - cesmep_modules/ (branch new_structure_1.1)
        - CM_atlas/
          - time_manager.py
          - colors_manager.py
