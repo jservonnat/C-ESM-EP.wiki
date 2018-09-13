@@ -16,8 +16,8 @@ The C-ESM-EP works on Ciclad and Curie (soon on Irene), and at CNRM.
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie and at CNRM**.
 And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
 
-### [Scientific content of the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP)
-All you need to know about the scientific content (available atlases/diagnostics) of the C-ESM-EP.
+### Scientific content of the C-ESM-EP
+[All you need to know about the scientific content (available atlases/diagnostics) of the C-ESM-EP: follow this link.](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP)
 
 ### How to use the C-ESM-EP
 **Follow the steps below to fully enjoy using the C-ESM-EP!**
