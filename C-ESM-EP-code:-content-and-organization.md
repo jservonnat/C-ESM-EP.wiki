@@ -22,11 +22,51 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - custom_plot_params.py
    - clean_out_error.sh
    - share/
-     - cesmep_modules
-     - default
-     - fp_template
-     - optional_atlas
-     - scientific_packages
+     - cesmep_modules/
+       - CM_atlas/
+         - time_manager.py
+         - colors_manager.py
+         - plot_CM_atlas.py
+         - parallel_CM_atlas.py
+         - plot_ENSO_atlas.py
+         - plot_WaterBudget_IPSL.py
+         - ORCHIDEE_function.py
+         - __init__.py
+       - LMDZ_SE_atlas/
+         - atlas_LMDZ_SE.py
+         - plot_LMDZ_SE_atlas.py
+         - lmdz_SE.py
+         - __init__.py
+       - NEMO_atlas_v2/
+         - plot_NEMO_CERFACS.py
+         - SurfaceFluxes_GB2015.py
+         - plot_NEMO_atlas.py
+         - __init__.py
+       - PMP_MG/
+         - MetricsGardenv2.py
+         - PMP_MG_time_manager.py
+         - __init__.py
+       - reference/
+         - reference.py
+         - __init__.py
+     - default/
+         - default_atlas_settings.py
+     - fp_template/
+         - cesmep_atlas_style_css
+         - C-ESM-EP_template.html
+         - edit_error_html.py
+         - Running_template.html
+         - CESMEP_bandeau.png
+         - copy_html_error_page.sh
+         - error_template.html
+     - optional_atlas/
+         - see details here
+     - scientific_packages/
+         - Hotelling_Test/
+         - parallel_coordinates/
+         - TuningMetrics/
+         - UEVE_otorres/
+         - WaterBudgetSketch
    - Documentation
    - README.md
  
