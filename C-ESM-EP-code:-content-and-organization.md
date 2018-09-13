@@ -36,7 +36,7 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
          - atlas_LMDZ_SE.py
          - plot_LMDZ_SE_atlas.py
          - lmdz_SE.py
-         - "__init__.py"
+         - __init__.py
        - NEMO_atlas_v2/
          - plot_NEMO_CERFACS.py
          - SurfaceFluxes_GB2015.py
