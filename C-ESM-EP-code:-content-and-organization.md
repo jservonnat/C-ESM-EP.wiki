@@ -7,7 +7,8 @@ This is what you get when you clone the C-ESM-EP (following 'The C-ESM-EP in a n
 
 ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - run_C-ESM-EP.py
-     _The job launcher of the C-ESM-EP. No need to edit (only for advanced users/developers)
+
+     _The job launcher of the C-ESM-EP. No need to edit (only for advanced users/developers)_
    - main_C-ESM-EP.py
    - lite_main_C-ESM-EP.py
    - PMP_C-ESM-EP.py
