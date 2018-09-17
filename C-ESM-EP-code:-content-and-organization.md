@@ -36,14 +36,34 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - **clean_out_error.sh**
      _A script to clean your jobs executions outputs and errors files, and the climaf.log and last.out files. [Documentation here](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#clean_out_errorsh-a-script-to-clean-the-outputs)_
    - **share/**
-     _Contains the code of the diagnostics that are not directly written in main_C-ESM-EP.py (**cesmep_modules**), optional atlases (**optional_atlas**) and additional scripts used for certain diagnostics (**scientific_packages**), default settings (**default**), some html templates (**fp_template**),
+     _Contains the code of the diagnostics that are not directly written in main_C-ESM-EP.py (**cesmep_modules**), optional atlases (**optional_atlas**) and additional scripts used for certain diagnostics (**scientific_packages**), default settings (**default**), and some html templates (**fp_template**)_
      - **cesmep_modules/** (branch new_structure_1.1)
-       - **CM_atlas/**
-         - **time_manager.py**
-         - **colors_manager.py**
-         - **plot_CM_atlas.py**
+       - **CM_atlas/** _The 'Coupled Model Atlas'. Contains generic functions like the Atlas Explorer functions, the Time and Color Mangers, and other Coupled Model specific functions (ENSO, ORCHIDEE, WaterBudegt)_
+         - **time_manager.py** _you find here the functions used to translate clim_period='last_10Y' and ts_period='full' in actual real dates available for the simulation: get_period_manager, period_for_diag_manager, frequency_manager_for_diag, find_common_period, and base_variable_of_derived_variable_
+         - **colors_manager.py** _colors_manager is a common function to allocate colors to a set of datasets, taking into account the potential colors specified by the user manually; it returns standard hash colors, understood by any software (python, R...)_ 
+         - **plot_CM_atlas.py** The basic functions of Atlas Explorer are in this file:
+           - **build_period_str** _returns the period of a dataset, after analyzing whether it should use period or clim_period_
+           - **start_line** _starts a line of plot_
+           - **replace_keywords_with_values** 
+           - **get_realization_simulation_kw**
+           - **build_plot_title**
+           - **safe_mode_cfile_plot**
+           - **plot_climato**, **plot_diff**, **plot_zonal_profile**
+           - **section_2D_maps** and **section_climato_2D_maps**
+           - **section_zonal_profiles**
+           - **section_2D_maps_climobs_bias_modelmodeldiff**
          - **parallel_CM_atlas.py**
+           - **parallel_section_2D_maps**
          - **plot_ENSO_atlas.py**
+           - **ENSO_ts_ssta**
+           - **ENSO_std_ssta**
+           - **ENSO_pr_clim**
+           - **ENSO_tauu_clim**
+           - **ENSO_linreg_tauuA_on_SSTANino3**
+           - **ENSO_linreg_rsds_on_SSTANino3**
+           - **find_common_period**
+           - **plot_ENSO_annual_cycles**
+           - **plot_ZonalWindStress_long_profile**
          - **plot_WaterBudget_IPSL.py**
          - **ORCHIDEE_function.py**
          - **__init__.py**
