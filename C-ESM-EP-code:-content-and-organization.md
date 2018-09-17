@@ -11,16 +11,12 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - **main_C-ESM-EP.py**
      _The core script of the C-ESM-EP. This is where we run the diagnostics and build the html page of each atlas. If you want to see how to add your own diagnostic, [check this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)._
    - **lite_main_C-ESM-EP.py**
-
      _This is a lite version of main_C-ESM-EP.py for a lighter development framework for new developers. It has not been really tested yet._
    - **PMP_C-ESM-EP.py**
-
      _The equivalent of main_C-ESM-EP.py to run the PMP (PCMDI Metrics Package) and do the plots._
    - **setenv_C-ESM-EP.sh**
-
      _Source this script to setup your environment properly to use the C-ESM-EP (automatically sourced before submission of a cesmep job)._
    - **locations.py**
-
      _This is where you set up the paths to the output directories for the atlases, the url of the web servers, depending on where you work._
    - **standard_comparison/**
      _standard_comparison is a typical example of a comparison of simulations/models that we do with the C-ESM-EP. It also serves as testing when you install the C-ESM-EP for the first time. [See here how to run it](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)._
@@ -30,12 +26,17 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
        _Job script used by run_C-ESM-EP.py to submit the C-ESM-EP jobs (one per atlas)_
      - **job_PMP_C-ESM-EP.sh**
        _Same for the PMP jobs_
-     - **and the standard atlas directories ([see here the details on those atlas directories](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP))
+     - **and the standard atlas directories** ([see here the details on those atlas directories](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP))
    - **set_available_period_ts_clim.py**
+     _Finds the available time periods for clim_period and ts_period once, which discards the automatic period manager for all the diagnostics that can be time consuming ([documentation here](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards)))_
    - **cesmep_simu_finder.py**
+     _A tool to explore your existing datasets and check if your dataset specification (in datasets_setup.py) is correct._
    - **custom_plot_params.py**
+     _An interface to specify your own plot parameters per variable. Documentation TBD._
    - **clean_out_error.sh**
+     _A script to clean your jobs executions outputs and errors files, and the climaf.log and last.out files. [Documentation here](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#clean_out_errorsh-a-script-to-clean-the-outputs)_
    - **share/**
+     _Contains the code of the diagnostics that are not directly written in main_C-ESM-EP.py (**cesmep_modules**), optional atlases (**optional_atlas**) and additional scripts used for certain diagnostics (**scientific_packages**), default settings (**default**), some html templates (**fp_template**),
      - **cesmep_modules/** (branch new_structure_1.1)
        - **CM_atlas/**
          - **time_manager.py**
