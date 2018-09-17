@@ -204,19 +204,22 @@ This atlas was born from consultations with the ORCHIDEE group.
 
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO.
 - Atlas directory: **ENSO**
-- only one instruction **_do_ENSO_CLIVAR=True_** activates:
-  - SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed
-  - map of the standard deviations of SSTA (monthly SST anomalies against annual cycle)
-  - climatology of the precipitations (pr) and zonal wind stress (tauu)
-  - map of regression coefficients between zonal wind stress (tauu, by grid point) and the Nino3.4 index: d(tauu)/d(SSTA Nino3.4)
-  - map of regression coefficients between Shortwave (rsut, by grid point) and the Nino3.4 index: d(rsut)/d(SSTA Nino3.4)
+- one global instruction **_do_ENSO_CLIVAR=True_** to activate the whole section; additional instructions activate:
+  - SSTA Nino3.4 index: monthly SST averaged over 210-270W / -5/5N, annual cycle removed => **_do_ENSO_CLIVAR_sstanino3_timeseries=True_**
+  - map of the standard deviations of SSTA (monthly SST anomalies against annual cycle) => **_do_ENSO_CLIVAR_SSTA_std_maps=True_**
+  - climatology of the precipitations (pr) => **_do_ENSO_CLIVAR_pr_climatology_maps=True_**
+  - climatology of the zonal wind stress (tauu) => **_do_ENSO_CLIVAR_tauu_climatology_maps=True_**
+  - map of regression coefficients between zonal wind stress (tauu, by grid point) and the Nino3.4 index: d(tauu)/d(SSTA Nino3.4) => **_do_ENSO_CLIVAR_linearRegression_dtauu_dsstanino3_maps=True_**
+  - map of regression coefficients between Shortwave (rsut, by grid point) and the Nino3.4 index: d(rsut)/d(SSTA Nino3.4) => **_do_ENSO_CLIVAR_linearRegression_drsds_dsstanino3_maps=True_**
   - annual cycles of:
     * SST Nino3.4 (raw value)
     * SSTA Nino3.4 (anomalies)
     * Standard deviation of SSTA month by month
     * one plot with all simulations together and plots with one simulations vs reference
+    * **_do_ENSO_CLIVAR_SSTA_annualcycles=True_**
   - profile of the annual mean climatology of zonal wind stress (-5/5N):
     * one plot with all simulations together and plots with one simulations vs reference
+    * **_do_ENSO_CLIVAR_longitudinal_profile_tauu=True_**
 
 
 ### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al (2016) and Hotelling Test optional atlas:
