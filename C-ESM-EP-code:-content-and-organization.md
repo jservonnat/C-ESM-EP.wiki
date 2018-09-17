@@ -41,8 +41,7 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
        - **CM_atlas/** _The 'Coupled Model Atlas'. Contains generic functions like the Atlas Explorer functions, the Time and Color Mangers, and other Coupled Model specific functions (ENSO, ORCHIDEE, WaterBudegt)_
          - **time_manager.py** _you find here the functions used to translate clim_period='last_10Y' and ts_period='full' in actual real dates available for the simulation: get_period_manager, period_for_diag_manager, frequency_manager_for_diag, find_common_period, and base_variable_of_derived_variable_
          - **colors_manager.py** _colors_manager is a common function to allocate colors to a set of datasets, taking into account the potential colors specified by the user manually; it returns standard hash colors, understood by any software (python, R...)_ 
-         - **plot_CM_atlas.py** The basic functions of Atlas Explorer are in this file:
-           - 
+         - **plot_CM_atlas.py** _The basic functions of Atlas Explorer are in this file:_
            - **section_2D_maps**, **section_climato_2D_maps**, **section_zonal_profiles** and **section_2D_maps_climobs_bias_modelmodeldiff** _return an html section of plots; each line is a variable (season, projection...) and each column is a dataset (reference, simulation, model)_
            - **plot_climato**, **plot_diff**, **plot_zonal_profile** _these are the basic functions used in the **section** functions
            - **safe_mode_cfile_plot** _returns the plot if successful, and a blank image if the plot failed_
