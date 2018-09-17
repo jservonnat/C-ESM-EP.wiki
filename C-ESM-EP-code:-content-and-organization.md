@@ -42,19 +42,18 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
          - **time_manager.py** _you find here the functions used to translate clim_period='last_10Y' and ts_period='full' in actual real dates available for the simulation: get_period_manager, period_for_diag_manager, frequency_manager_for_diag, find_common_period, and base_variable_of_derived_variable_
          - **colors_manager.py** _colors_manager is a common function to allocate colors to a set of datasets, taking into account the potential colors specified by the user manually; it returns standard hash colors, understood by any software (python, R...)_ 
          - **plot_CM_atlas.py** The basic functions of Atlas Explorer are in this file:
-           - **build_period_str** _returns the period of a dataset, after analyzing whether it should use period or clim_period_
+           - 
+           - **section_2D_maps**, **section_climato_2D_maps**, **section_zonal_profiles** and **section_2D_maps_climobs_bias_modelmodeldiff** _return an html section of plots; each line is a variable (season, projection...) and each column is a dataset (reference, simulation, model)_
+           - **plot_climato**, **plot_diff**, **plot_zonal_profile** _these are the basic functions used in the **section** functions
+           - **safe_mode_cfile_plot** _returns the plot if successful, and a blank image if the plot failed_
            - **start_line** _starts a line of plot_
-           - **replace_keywords_with_values** 
-           - **get_realization_simulation_kw**
-           - **build_plot_title**
-           - **safe_mode_cfile_plot**
-           - **plot_climato**, **plot_diff**, **plot_zonal_profile**
-           - **section_2D_maps** and **section_climato_2D_maps**
-           - **section_zonal_profiles**
-           - **section_2D_maps_climobs_bias_modelmodeldiff**
+           - **build_plot_title** _is used for the plots; it returns the customname, or the model name for the CMIP5 project, or the simulation name for the other projects, and adds the reference in the string if you provide one (second argument)_
+           - **replace_keywords_with_values** _typically useful for customname: if the user sets customname='${model} ${simulation}' it will return a string with the model and simulation values_
+           - **get_realization_simulation_kw** _returns the realization keyword if it exists, or the simulation otherwise_
+           - **build_period_str** _returns the period of a dataset, after analyzing whether it should use period or clim_period_
          - **parallel_CM_atlas.py**
-           - **parallel_section_2D_maps**
-         - **plot_ENSO_atlas.py**
+           - **parallel_section_2D_maps** _is based on section_2D_maps and uses the **joblib** and **multiprocessing** python libraries to execute the code in parallel; it uses section_2D_maps(..., do_cfile=False) first to return a python list with the CRS of all the plots; then, it executes the plots in parallel by providing this list to joblib; and finally, it re-uses section_2D_maps(..., do_cfile=True) to actually build the html section (taking advantage of the smart cache)_
+         - **plot_ENSO_atlas.py** _contains all the functions needed by the ENSO atlas; [see the documentation on the scientific content of the ENSO CLIVAR atlas for the details of what these functions do](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP#enso-clivar-diagnostics)_
            - **ENSO_ts_ssta**
            - **ENSO_std_ssta**
            - **ENSO_pr_clim**
@@ -64,24 +63,18 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
            - **find_common_period**
            - **plot_ENSO_annual_cycles**
            - **plot_ZonalWindStress_long_profile**
-         - **plot_WaterBudget_IPSL.py**
+         - **plot_WaterBudget_IPSL.py** _in progress_
            - **section_WaterBudget**
-         - **ORCHIDEE_function.py**
-           - **derive_var_PFT**
+         - **ORCHIDEE_function.py** _only contains:_
+           - **derive_var_PFT** _that is used to automatically create a derived variable from a variable that has the PFT dimension_
          - **__init__.py**
-       - **LMDZ_SE_atlas/**
+       - **LMDZ_SE_atlas/** _is the set of functions for the LMDZ SE atlas; we do not use them directly in the C-ESM-EP_
          - **plot_LMDZ_SE_atlas.py**
            - **plot_atmos_climato**
            - **plot_atmos_bias**
          - **__init__.py**
        - **NEMO_atlas_v2/**
          - **plot_NEMO_CERFACS.py**
-           - **whichORCAGrid**
-           - **nav_lat_zovarbasin_file**
-           - **build_coordinates_zovarbasin**
-           - **title_region**
-           - **region2basin**
-           - **set_fixed_fields**
            - **vertical_profile**
            - **moc_slice**
            - **moc_profile_vs_obs**
@@ -89,6 +82,12 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
            - **hovmoller_drift_profile**
            - **index_timeserie**
            - **zonal_mean_slice2** and **zonal_mean_slice**
+           - **whichORCAGrid**
+           - **nav_lat_zovarbasin_file**
+           - **build_coordinates_zovarbasin**
+           - **title_region**
+           - **region2basin**
+           - **set_fixed_fields**
          - **SurfaceFluxes_GB2015.py**
            - **get_product**
            - **ref_ensemble_GB2015**
