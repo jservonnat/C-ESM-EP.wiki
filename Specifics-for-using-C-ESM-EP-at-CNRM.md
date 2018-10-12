@@ -1,7 +1,7 @@
 See [[ C-ESM-EP doc home page | https://github.com/jservonnat/C-ESM-EP/wiki#welcome-to-the-c-esm-ep-wiki]] first.
 
 
-As of August, 21, 2018, C-ESM-EP runs at CNRM, out of the box, as described in [[The-C-ESM-EP-in-a-nutshell]], with few specifics :
+Since August, 2018, C-ESM-EP runs at CNRM, out of the box, as described in [[The-C-ESM-EP-in-a-nutshell]], with few specifics :
 1. You should install branch **adapt_to_CNRM** by 
     * `cd /cnrm/<my_team>/USERS/<my_account>/<some subdir>` 
     * `git clone -b adapt_to_CNRM https://github.com/jservonnat/C-ESM-EP.git`
