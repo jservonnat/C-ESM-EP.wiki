@@ -3,6 +3,7 @@ See [[ C-ESM-EP doc home page | https://github.com/jservonnat/C-ESM-EP/wiki#welc
 
 As of August, 21, 2018, C-ESM-EP runs at CNRM, out of the box, as described in [[The-C-ESM-EP-in-a-nutshell]], with few specifics :
 1. You should install branch **adapt_to_CNRM** by 
+    * `cd /cnrm/<my_team>/USERS/<my_account>/<some subdir>` 
     * `git clone -b adapt_to_CNRM https://github.com/jservonnat/C-ESM-EP.git`
 1. It uses cluster **aneto** behind the curtain for computing atlas ; hence, you must first setup your environment for working with aneto – see page 20 of the [Aneto user manual](http://webdav.cnrm.meteo.fr/public/cti/Documentation/Cluster/aneto_v2.2.pdf)
     * this implies that all data must be available on the CNRM Lustre /cnrm
