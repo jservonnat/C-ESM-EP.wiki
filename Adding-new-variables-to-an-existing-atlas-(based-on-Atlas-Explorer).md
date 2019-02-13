@@ -74,6 +74,7 @@ reference = dict(project='IGCM_OUT',
                  )
 ```
 In this case, Atlas Explorer will just need to be able to get 'myvar' in the IGCM_OUT project.
+
 Note: if you use your own CliMAF project (that gives access to your own simulations) as reference, **be sure that your project makes use of the attribute 'model'**. The C-ESM-EP will need it to identify that the reference is a model simulation and not an observational product.
 
 ### Use an observational product or reanalysis as reference
