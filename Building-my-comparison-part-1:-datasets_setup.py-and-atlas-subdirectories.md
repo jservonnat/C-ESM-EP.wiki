@@ -28,7 +28,7 @@ This instruction will first clean the files that have not been used for more tha
 Have a look at **[the CliMAF documentation on the crm function](http://climaf.readthedocs.io/en/latest/functions_results_cache.html?highlight=crm)** to know more about the keywords you can use for this routine cache cleaning.
 
 
-### Adding my datasets to datasets_setup.py
+### 1. Adding my datasets to datasets_setup.py
 In datasets_setup.py, there is a python list 'models' which elements are python dictionaries describing the access to the datasets. They are basically the set of keywords/values that are provided to the CliMAF ds() function to access the data, without the keyword 'variable'. We will see now how to add your own datasets.
 
 In CLiMAF, the different data structures are described with **CliMAF 'projects'**. Each CliMAF project provides access to the datasets through keywords/values:
@@ -65,7 +65,7 @@ models = [
 ```
 Note: **/path_to_thredds** is the root path to the thredds until the login (well known on Ciclad and Curie)
 
-### Using the common_keys
+### 2. Using the common_keys
 In datasets_setup.py, you will see a mechanism to specify common keys for the elements of models. This to avoid duplicating the keywords in the dictionaries of models that are the same among a set of datasets.
 The mechanism in standard_comparison/datasets_setup.py adds the key/values to the IGCM_OUT dataset dictionaries that are not already specified in models.
 
@@ -116,7 +116,7 @@ for model in models:
            model.update({key:common_keys[key]})
 
 ```
-### ts_period, clim_period and the period manager
+### 3. ts_period, clim_period and the period manager
 The C-ESM-EP contains diagnostics on climatological averages, and other on time series. This way the user can specify a period for the climatologies, clim_period, and one for the time series, ts_period.
 Example:
 ```
@@ -139,7 +139,7 @@ It works for **IGCM_OUT** (and other IGCM_OUT related projects), **CMIP5** and w
 
 The period manager works for monthly (CMIP5 and IGCM_OUT) and seasonal (IGCM_OUT only) frequencies. For this latter, use instructions like 'last_SE' or 'first_SE'.
 
-### The customname: control the name in the plot
+### 4. The customname: control the name in the plot
 By default, the C-ESM-EP will build a string based on the model name for CMIP5 datasets, and on the simulation name for the other projects (and the 'product' for the ref_ts and ref_climatos projects that give access to the reference products).
 If you want to provide a custom name to identify your simulation in the plots, you can use the keyword **customname** in the dictionary of the dataset:
  ```
@@ -171,7 +171,7 @@ The C-ESM-EP will replace the keywords that it gets from the dataset when they e
 ```
 
 
-### Control the reference used to compute the differences
+### 5. Control the reference used to compute the differences
 The C-ESM-EP performs a lot of comparisons with a reference.
 The reference can be either a reference product (observations, reanalysis...) or a simulation.
 
@@ -187,6 +187,11 @@ reference = dict(project = 'CMIP5', model='CNRM-CM5', experiment='historical',
                  customname='CMIP5 CNRM-CM5'
                  )
 ```
+**Important note:** if you want to use [**your own simulations**](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references) or [**obs/references**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#two-simple-examples-of-how-to-specify-your-own-obsreference-for-your-variable) as reference for your atlas, your CliMAF project must contain the attribute:
+- **product** if these are observations/reanalyses
+- **model** if you point to model simulations
+This way the C-ESM-EP will be able to identify that the reference is model or an obs, and use the appropriate plot parameters ('model_model' if the reference is a model, 'bias' if the reference is an obs/reanalysis).
+If your CliMAF project does not include one of those keywords, you will encounter errors (the C-ESM-EP will need either one or the other when searching for the name that defines the dataset).
 
 ### One word on colors to identify your datasets in the C-ESM-EP
 The C-ESM-EP uses colors to identify your datasets for the time series (MainTimeSeries) and the metrics (ParallelCoordinates_Atmosphere, TuningMetrics, HotellingTest).
