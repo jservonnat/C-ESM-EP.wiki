@@ -104,7 +104,7 @@ cproject('my_obs',('period','fx'),('frequency','seasonal'), separator='%')
 # we set period to fx and frequency to seasonal for the climatologies
 dataloc(project='my_obs', url=pattern) 
 
-# -- Add you obs to the custom_obs_dict
+# -- Add your obs to the custom_obs_dict
 custom_obs_dict = {
         'tas':dict(project='my_obs', product='Name_of_my_obs_product'),
 }
@@ -120,7 +120,7 @@ pattern = '/data/jservon/Evaluation/ReferenceDatasets/example_my_obs/${variable}
 cproject('my_ts_obs', 'product', separator='%') # we set period to fx and frequency to seasonal for the climatologies
 dataloc(project='my_ts_obs', url=pattern) 
 
-# -- Add you obs to the custom_obs_dict
+# -- Add your obs to the custom_obs_dict
 custom_obs_dict = {
         'tas':dict(project='my_ts_obs', product='ERAInterim', period='1979-2005'),
         # Note that you can choose your period here and benefit from the automatic period selection of CliMAF
