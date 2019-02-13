@@ -30,7 +30,9 @@ dataloc(project='CMIP5_bis', organization='generic', url=pattern)
 
 A good way to be sure that your project definition is correct is to test it from a Notebook.
 
-[Here is an example of how to do it](http://htmlpreview.github.io/?https://github.com/jservonnat/C-ESM-EP/blob/master/Documentation/Access_to_your_own_datasets_CESMEP.html) for two different projects.
+You can find some examples on how to it:
+- [for two different obs/reanalysis projects](http://htmlpreview.github.io/?https://github.com/jservonnat/C-ESM-EP/blob/master/Documentation/Access_to_your_own_datasets_CESMEP.html)-
+- [and in the CliMAF documentation](https://climaf.readthedocs.io/en/master/_downloads/Adding_access_to_my_own_data.html)
 
 The idea is that you test your project definition from a notebook to take advantage of the interactivity of the notebooks. Then you simply copy the code to declare your project and copy it either in your datasets_setup.py file (if you want it to be available for all the atlas/components of the C-ESM-EP) or in the parameter file you work with (if, for instance, you work mainly with one atlas/component like ORCHIDEE, or AtlasExplorer).
 
