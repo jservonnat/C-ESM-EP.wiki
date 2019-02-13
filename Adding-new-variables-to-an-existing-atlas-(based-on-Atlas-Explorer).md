@@ -93,13 +93,15 @@ means that you will use the dataset **dict(project='ref_climatos', product='WOA0
 With this mechanism you can add any reference to your atlas. If your reference is in your own custom data trees (and has not been described by a CliMAF project yet), [see how to add your datasets to CliMAF with this page.](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 
 **Tow simple examples of how to specify your own obs/reference for your variable**:
-- Access to my own pre-calculated climatologies (example with the LMDZ obs archive on Ciclad):
+- Access to my own pre-calculated climatologies: example with the LMDZ obs archive on Ciclad
+In this example, each obs/reference file in the archive is simply identified by the variable. If you know the name of the obs/reference, you can pass it to 'product' (product='Name_of_my_obs_product').
 ```
 # -- add this in your parameter file
 
 # -- Create project my_obs -> access to the archive
 pattern = '/prodigfs/ipslfs/dods/fabric/lmdz/SE/CMOR/OBS/${variable}.nc'
-cproject('my_obs',('period','fx'),('frequency','seasonal'), separator='%') # we set period to fx and frequency to seasonal for the climatologies
+cproject('my_obs',('period','fx'),('frequency','seasonal'), separator='%')
+# we set period to fx and frequency to seasonal for the climatologies
 dataloc(project='my_obs', url=pattern) 
 
 # -- Add you obs to the custom_obs_dict
@@ -109,7 +111,7 @@ custom_obs_dict = {
 
 ```
 
-- Access to a reference with time dimension: **create your own obs directory** and store your obs/reference files **following a simple syntax** (you can choose another one but this one is simple and allows having multiple variables and products in the same directory): ${variable}_${product}_${PERIOD}.nc -> tas_ERAInterim_197901-201112.nc
+- Access to a reference with time dimension: **create your own obs directory** and store your obs/reference files **following a simple syntax** ; since we include ${PERIOD} in the syntax of the file, **CliMAF can extract the period you specify with the attribute 'period' in the custom_obs_dict** ; you can choose another syntax but this one is simple and allows having multiple variables and products in the same directory): ${variable}_${product}_${PERIOD}.nc -> tas_ERAInterim_197901-201112.nc
 ```
 # -- add this in your parameter file
 
@@ -120,7 +122,8 @@ dataloc(project='my_ts_obs', url=pattern)
 
 # -- Add you obs to the custom_obs_dict
 custom_obs_dict = {
-        'tas':dict(project='my_ts_obs', product='ERAInterim', period='1979-2005'), # Note that you can choose your period here and benefit from the automatic period selection of CliMAF
+        'tas':dict(project='my_ts_obs', product='ERAInterim', period='1979-2005'),
+        # Note that you can choose your period here and benefit from the automatic period selection of CliMAF
 }
 
 ```
