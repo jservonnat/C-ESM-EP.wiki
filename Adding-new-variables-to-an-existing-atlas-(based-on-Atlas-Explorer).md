@@ -4,9 +4,9 @@ This is also true for all the atlases based on the Atlas Explorer mechanism.
 **Everything can be done from the parameter file**.
 
 To add a new variable to an existing atlas, you need to:
-- [1. add it to the list of variables](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#1-add-your-variable-to-the-list)
-- 2. add an alias for this variable for the different projects your are interested in (if needed, [see this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references))
-- 3. specify a reference (potentially add [a data access to your own reference files)
+- [**1. Add it to the list of variables**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#1-add-your-variable-to-the-list)
+- [**2. Add an alias for this variable**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#2-add-an-alias-for-this-variable) for the different projects your are interested in (if needed, [see this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references))
+- [**3. specify a reference**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#3-specify-a-reference)
 ](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 - 4. create a derived variable (combination of existing variables)
 - 5. add plot parameters, either in custom_plot_params or with the dictionary of the variable
@@ -93,7 +93,7 @@ means that you will use the dataset **dict(project='ref_climatos', product='WOA0
 
 With this mechanism you can add any reference to your atlas. If your reference is in your own custom data trees (and has not been described by a CliMAF project yet), [see how to add your datasets to CliMAF with this page.](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 
-## 3. Create a derived variable
+## 4. Create a derived variable
 You might want to work on a variable that does not exists in your files explicitly, but which **is a combination of existing variables**.
 For instance, the cloud radiative effect on shortwave (cress) is estimated as the SW flux down at the surface (rsds) minus the SW flux down at the surface in clear-sky conditions (rsdscs).
 Only rsds and rsdscs are available. We can create cress on the fly using the CliMAF operator **[derive](https://climaf.readthedocs.io/en/latest/functions_data.html?highlight=derive)**:
@@ -118,7 +118,7 @@ custom_obs_dict = {
 }
 ```
 
-## 4. Add plot parameters
+## 5. Add plot parameters
 Last step: the plot parameters.
 Atlas Explorer uses by default pre-defined plot parameters (if they exist) that you can see in $CLIMAF/climaf/plot/atmos_plot_params.py .
 These plot parameters are potentially a scale and/or offset you want to apply before plotting (for instance to convert kg/m2/s to mm/day), and any [argument taken by the CliMAF plot operator.](https://climaf.readthedocs.io/en/latest/scripts/plot.html)
