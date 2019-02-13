@@ -5,11 +5,11 @@ This is also true for all the atlases based on the Atlas Explorer mechanism.
 
 To add a new variable to an existing atlas, you need to:
 - [**1. Add it to the list of variables**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#1-add-your-variable-to-the-list)
-- [**2. Add an alias for this variable**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#2-add-an-alias-for-this-variable) for the different projects your are interested in (if needed, [see this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references))
-- [**3. specify a reference**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#3-specify-a-reference)
+- [**2. Add an alias for this variable**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#2-add-an-alias-for-this-variable)
+- [**3. Specify a reference**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#3-specify-a-reference)
 ](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
-- 4. create a derived variable (combination of existing variables)
-- 5. add plot parameters, either in custom_plot_params or with the dictionary of the variable
+- [**4. Create a derived variable - combination of existing variables**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#4-create-a-derived-variable)
+- [**5. Add plot parameters for your variable, either in custom_plot_params or with the dictionary of the variable**](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer)#5-add-plot-parameters)
 
 
 **In the following we use the Atlas Explorer parameter file as an example but it works the same way with the other atlases based on the Atlas Explorer mechanism (Atmosphere_Surface, the section controlled by do_ocean_2D_maps in NEMO_main...)**
