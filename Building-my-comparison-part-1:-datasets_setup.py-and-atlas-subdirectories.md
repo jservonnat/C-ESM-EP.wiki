@@ -6,6 +6,14 @@ In the C-ESM-EP vocabulary, **a comparison is a directory** containing:
 - **subdirectories for the atlases** (collections of diagnostics); each one contains a parameter file that controls the execution of the diagnostics in main_C-ESM-EP.py
 - a python file **datasets_setup.py**: this is where the user specifies the datasets that will be taken as inputs of the C-ESM-EP
 
+In this page you will find:
+- [**1. Adding my datasets to datasets_setup.py**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#1-adding-my-datasets-to-datasets_setuppy)
+- [**2. Using the common_keys**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#2-using-the-common_keys)
+- [**3. ts_period, clim_period and the period manager**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#3-ts_period-clim_period-and-the-period-manager)
+- [**4. The customname: control the name in the plot**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#4-the-customname-control-the-name-in-the-plot)
+- [**5. Control the reference used to compute the differences**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#5-control-the-reference-used-to-compute-the-differences)
+- [**6. One word on colors to identify your datasets in the C-ESM-EP**]()
+
 ### Foreword: keep only the atlases you need for your comparison
 It is advised to keep in your comparison directory only the atlases subdirectories you need.
 The C-ESM-EP runs only the atlases available in the comparison directory. As well, the C-ESM-EP frontpage contains only the links to the atlases available for the comparison.
@@ -193,7 +201,7 @@ reference = dict(project = 'CMIP5', model='CNRM-CM5', experiment='historical',
 This way the C-ESM-EP will be able to identify that the reference is model or an obs, and use the appropriate plot parameters ('model_model' if the reference is a model, 'bias' if the reference is an obs/reanalysis).
 If your CliMAF project does not include one of those keywords, you will encounter errors (the C-ESM-EP will need either one or the other when searching for the name that defines the dataset).
 
-### One word on colors to identify your datasets in the C-ESM-EP
+### 6. One word on colors to identify your datasets in the C-ESM-EP
 The C-ESM-EP uses colors to identify your datasets for the time series (MainTimeSeries) and the metrics (ParallelCoordinates_Atmosphere, TuningMetrics, HotellingTest).
 By default,  the C-ESM-EP will automatically attribute a color to each dataset if the user didn't specify one. The colors are taken in order from this list:
 ```
