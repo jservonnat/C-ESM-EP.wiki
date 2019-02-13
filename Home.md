@@ -29,7 +29,15 @@ And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https:/
 
 - Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**. If running at CNRM, [[ some specific directives | Specifics-for-using-C-ESM-EP-at-CNRM ]] do apply.
 
-- You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**.
+- You can carry on with **[Building my comparison part 1](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories)** and **[part 2](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py)**
+In this page you will find:
+  - [**1. Adding my datasets to datasets_setup.py**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#1-adding-my-datasets-to-datasets_setuppy)
+  - [**2. Using the common_keys**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#2-using-the-common_keys)
+  - [**3. ts_period, clim_period and the period manager**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#3-ts_period-clim_period-and-the-period-manager)
+  - [**4. The customname: control the name in the plot**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#4-the-customname-control-the-name-in-the-plot)
+  - [**5. Control the reference used to compute the differences**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#5-control-the-reference-used-to-compute-the-differences)
+  - [**6. One word on colors to identify your datasets in the C-ESM-EP**](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories#6-one-word-on-colors-to-identify-your-datasets-in-the-c-esm-ep)
+
 
 - **[See here](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)** how to add your files (your own data trees, results, that are stored in your directories)
 
