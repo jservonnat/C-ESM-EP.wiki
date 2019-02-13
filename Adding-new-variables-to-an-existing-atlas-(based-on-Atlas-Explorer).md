@@ -74,6 +74,7 @@ reference = dict(project='IGCM_OUT',
                  )
 ```
 In this case, Atlas Explorer will just need to be able to get 'myvar' in the IGCM_OUT project.
+Note: if you use your own CliMAF project (that gives access to your own simulations) as reference, **be sure that your project makes use of the attribute 'model'**. The C-ESM-EP will need it to identify that the reference is a model simulation and not an observational product.
 
 ### Use an observational product or reanalysis as reference
 The C-ESM-EP relies on a (handmade) catalog or default references for each variable. We use a function called variable2reference (defined in $CLIMAF/reference/reference.py) that returns a dictionary with the arguments to access the dataset.
@@ -161,7 +162,7 @@ Atlas Explorer uses by default pre-defined plot parameters (if they exist) that 
 These plot parameters are potentially a scale and/or offset you want to apply before plotting (for instance to convert kg/m2/s to mm/day), and any [argument taken by the CliMAF plot operator.](https://climaf.readthedocs.io/en/latest/scripts/plot.html)
 
 You can add your plot parameters for you new variable tu customize your plots in two different ways:
-- either you add them in custom_plot_params.py (in your main C-ESM-EP working directory, ~/C-ESM-EP/) and this way you can control the plot parameters for three **plotting contexts**: the climatology ('full_field'), the bias maps ('bias') or model-model differences ('model_model'); example with 'pr' taken from custom_plot_params:
+- either you add them in custom_plot_params.py (in your main C-ESM-EP working directory, ~/C-ESM-EP/) and this way you can control the plot parameters for three **plotting contexts**: the climatology ('full_field'), the bias maps ('bias', if the reference contains the attribute 'product') or model-model differences ('model_model', if the reference contains the attribute 'model'); example with 'pr' taken from custom_plot_params:
 ```
        'pr' : {
               'default'  : { 'scale' : 86400. , 'color' : 'precip_11lev' , 'contours' : 1 },
