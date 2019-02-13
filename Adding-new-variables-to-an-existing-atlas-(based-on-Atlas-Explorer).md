@@ -92,7 +92,7 @@ means that you will use the dataset **dict(project='ref_climatos', product='WOA0
 
 With this mechanism you can add any reference to your atlas. If your reference is in your own custom data trees (and has not been described by a CliMAF project yet), [see how to add your datasets to CliMAF with this page.](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 
-### Tow simple examples of how to specify your own obs/reference for your variable:
+### Two simple examples of how to specify your own obs/reference for your variable:
 - Access to my own pre-calculated climatologies: example with the LMDZ obs archive on Ciclad
 In this example, each obs/reference file in the archive is simply identified by the variable. If you know the name of the obs/reference, you can pass it to 'product' (product='Name_of_my_obs_product').
 ```
