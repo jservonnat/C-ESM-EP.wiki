@@ -27,11 +27,9 @@ cp –r MyOwnDiag my_own_atlas
 ```
 
 The name of the parameter and diagnostic files have to follow the name of the directory:
-${my_own_atlas}/params_${my_own_atlas}.py
-
-${my_own_atlas}/diagnostics_${my_own_atlas}.py
-
 ```
+# ${my_own_atlas}/params_${my_own_atlas}.py
+# ${my_own_atlas}/diagnostics_${my_own_atlas}.py
 mv my_own_atlas/params_MyOwnDiag.py my_own_atlas/params_my_own_atlas.py
 mv my_own_atlas/diagnostics_MyOwnDiag.py my_own_atlas/diagnostics_my_own_atlas.py
 ```
