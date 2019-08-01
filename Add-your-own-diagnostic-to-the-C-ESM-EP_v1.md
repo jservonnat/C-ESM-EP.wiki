@@ -5,9 +5,8 @@ This way you can create your own html atlas that fits your personal needs, takin
 ### The minimum you need to do to add your own diagnostic
 To build a new atlas (new html page), you need to go through the following steps:
 
-- In your comparison directory (say, toy_comparison), create a new directory for your atlas (ex: **MyOwnDiag** in standard_comparison in C-ESM-EP_v2) so that you have a parameter file for your atlas. Name your parameter file after the name used for your atlas (component) : toy_comparison/MyOwnDiag/params_MyOwnDiag.py
-- Develop the code of your diagnostic:
-  - **in C-ESM-EP_v1**: in main_C-ESM-EP.py
+- In your comparison directory (say, toy_comparison), create a new directory for your atlas (ex: **AtlasEx** in standard_comparison in C-ESM-EP_v2) so that you have a parameter file for your atlas. Name your parameter file after the name used for your atlas (component) : toy_comparison/MyOwnDiag/params_MyOwnDiag.py
+- Develop the code of your diagnostic in main_C-ESM-EP.py
   - **in C-ESM-EP_v2**: in a diagnostic file: follow the example in standard_comparison/MyOwnDiag/diagnostics_MyOwnDiag.py ; eventually your can move your diagnostic file in share/cesmep_diagnostics if you want to use only one version for different comparisons (not having to maintain multiple copies in different comparison directories) 
 
 Run it interactively to correct what needs to be corrected
