@@ -53,7 +53,7 @@ And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https:/
 
 - **[You want to add new variables to your atlas](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))?**
 
-- And in case that was not enough to fit your needs, you can always **[add your own diagnostic/script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)**
+- And in case that was not enough to fit your needs, you can always **[add your own diagnostic/script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v2)** (see [here for v1](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v1))
 
 - **Really important!!** In case of a highly unprobable **error** (yes, it can happen :) ) or **blank images** that you do not expect to be missing, go to **[this page](https://github.com/jservonnat/C-ESM-EP/wiki/Debugging-and-blank-images)**.
 
