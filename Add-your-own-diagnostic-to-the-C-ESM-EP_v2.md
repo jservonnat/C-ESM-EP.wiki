@@ -6,20 +6,23 @@ This way you can create your own html atlas that fits your personal needs, takin
 In C-ESM-EP_v2, you have an example of a simple diagnostic (using CliMAF) in standard_comparison/MyOwnDiag. **We will use MyOwnDiag as an illustration**.
 
 To build a new atlas (new html page), you need to go through the following steps:
-- In your comparison directory (say, toy_comparison), create a new subdirectory for your atlas (ex: **AtlasEx** in standard_comparison in C-ESM-EP_v2) using standard_comparison/MyOwnDiag as a basis. Copy MyOwnDiag to create your own atlas with an explicit name (i.e. NorthAtlanticConvection, SST_SSS_MLD...) or you use MyOwnDiag as it is (as we will do here).
+- In your comparison directory (say, toy_comparison), create a new subdirectory for your atlas (ex: **AtlasEx** in standard_comparison in C-ESM-EP_v2) using standard_comparison/MyOwnDiag as a basis. Copy MyOwnDiag to create your own atlas with an explicit name (i.e. NorthAtlanticConvection, SST_SSS_MLD...) or you use MyOwnDiag as it is (as we will do here). The role of the atlas directory is two-fold:
+  - It contains the parameter and diagnostic files of the atlas (mandatory to run an atlas)
+  - It will receive the output files of the execution of your atlas when you submit a job with run_C-ESM-EP.py
+
 - in the atlas subdirectory, you need to have:
   - a diagnostic file named like: MyOwnDiag/diagnostics_MyOwnDiag.py ; this diagnostic file contains the code of your diagnostics and builds the html page (using CliMAF functions like start_line(), cell()...)
   - a parameter file named like: MyOwnDiag/params_MyOwnDiag.py that can contain external instructions for the diagnostics ; **it is mandatory to have a parameter file in the directory even if it is empty (and it can be empty if you control everything from the diagnostics file)**
 - Develop the code of your diagnostic in the diagnostic file: follow the example in standard_comparison/MyOwnDiag/diagnostics_MyOwnDiag.py
-
-Eventually your can move your diagnostic file in share/cesmep_diagnostics if you want to use only one version for different comparisons as for the standard atlases like Atmosphere_Surface, AtlasExplorer, etc. The C-ESM-EP_v2 will first try to get the diagnostic file from the atlas directory (highest priority). If there is no diagnostic file in the atlas directory, it will get the shared diagnostic file that is (should be) in share/cesmep_diagnostics. **The C-ESM-EP will return an error if no diagnostic file exist either in the atlas subdirectory nor in share/cesmep_diagnostic.** Having your diagnostic file in share/cesmep_diagnostics avoids maintaining multiple copies of the same diagnostics in different comparison directories. 
-
-Run the C-ESM-EP interactively to correct what needs to be corrected
+- Run the C-ESM-EP (interactively or with run_C-ESM-EP.py) to correct what needs to be corrected
 
 And lastly, enjoy using it routinely!
 
+Eventually your can move your diagnostic file in share/cesmep_diagnostics if you want to use only one version for different comparisons as for the standard atlases like Atmosphere_Surface, AtlasExplorer, etc. The C-ESM-EP_v2 will first try to get the diagnostic file from the atlas directory (highest priority). If there is no diagnostic file in the atlas directory, it will get the shared diagnostic file that is (should be) in share/cesmep_diagnostics. **The C-ESM-EP will return an error if no diagnostic file exist either in the atlas subdirectory nor in share/cesmep_diagnostic.** Having your diagnostic file in share/cesmep_diagnostics avoids maintaining multiple copies of the same diagnostics in different comparison directories. 
+
+
 The role of the atlas directory is two-fold:
-- It contains the parameter file of the atlas (mandatory to run an atlas)
+- It contains the parameter and diagnostic files of the atlas (mandatory to run an atlas)
 - It will receive the output files of the execution of your atlas when you submit a job with run_C-ESM-EP.py
 
 We create a new atlas directory like this:
