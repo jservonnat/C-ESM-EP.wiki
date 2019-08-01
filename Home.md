@@ -21,7 +21,7 @@ The C-ESM-EP works on Ciclad and Curie (soon on Irene), and at CNRM.
 [All you need to know about the scientific content (available atlases/diagnostics) of the C-ESM-EP: follow this link.](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP)
 
 ### Structure and content of the code of the C-ESM-EP
-[Everything you need to know is here.](https://github.com/jservonnat/C-ESM-EP/wiki/C-ESM-EP-code:-content-and-organization)
+[Everything you need to know about the default (v2) is here.](https://github.com/jservonnat/C-ESM-EP/wiki/C-ESM-EP-code v2:-content-and-organization). For v1 (previous version), [it's here.](https://github.com/jservonnat/C-ESM-EP/wiki/C-ESM-EP-code v1:-content-and-organization)
 
 -----
 You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie and at CNRM**.
