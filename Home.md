@@ -2,7 +2,8 @@
 ![](https://github.com/jservonnat/C-ESM-EP/blob/master/share/fp_template/CESMEP_bandeau.png)
 
 -----
-NEWS: the C-ESM-EP v2 is now the default branch. The new features of v2 compared with v1 is mainly a new structure of the main driver main_C-ESM-EP.py, for better readability and maintenance of the code. The user will also find a more user-friendly code to write personal diagnostics.
+NEWS:
+the C-ESM-EP v2 is now the default branch. The new features of v2 compared with v1 is mainly a new structure of the main driver main_C-ESM-EP.py, for better readability and maintenance of the code. The user will also find a more user-friendly code to write personal diagnostics.
 The C-ESM-EP v2 now works on Ciclad, at CNRM, CERFACS and on Irene at TGCC.
 -----
 The **C-ESM-EP consists of a set of predefined – community validated (IPSL-CNRM-CERFACS) set of evaluation diagnostics by component/thematic** ([follow this link to see the standard comparison as example](https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html)) that can be run typically on a set of climate model simulations during the development phase of an ESM. It provides an efficient way to systematically compare results of different simulations while benefiting from the mechanisms of Atlas Explorer to finess the analysis (choosing the periods for a set of diagnostics, controlling the plot parameters…). The result is a front html page with links to the html pages of the atlases of the different components/thematics.
