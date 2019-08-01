@@ -21,35 +21,31 @@ Eventually your can move your diagnostic file in share/cesmep_diagnostics if you
 
 ### Illustrated example to create a new atlas:
 In your comparison directory (say, toy_comparison), create a new directory for your atlas; to do this, copy an existing atlas directory (MyOwnDiag for instance) and name it after your own choice:
+```
 cd standard_comparison
 cp –r MyOwnDiag my_own_atlas
+```
 
-The name of the parameter file has to follow the name of the directory:
+The name of the parameter and diagnostic files have to follow the name of the directory:
 ${my_own_atlas}/params_${my_own_atlas}.py
 
-Ex:
+${my_own_atlas}/diagnostics_${my_own_atlas}.py
+
 ```
 mv my_own_atlas/params_MyOwnDiag.py my_own_atlas/params_my_own_atlas.py
+mv my_own_atlas/diagnostics_MyOwnDiag.py my_own_atlas/diagnostics_my_own_atlas.py
 ```
 
-### C-ESM-EP_v1: Instruction variable to activate/deactivate the execution of the diagnostics in main_C-ESM-EP.py 
-The first thing to do is to add your own ‘instruction variable’: the variable that will authorize the execution of your code in main_C-ESM-EP.py . Those instruction variables are set to True (execute the code) or False (do nothing).
+**Note on the instruction variable to activate/deactivate the execution of the diagnostics**
+In C-ESM-EP_v1, we used ‘instruction variables’ to activate/authorize the execution of the code in main_C-ESM-EP.py . Those instructions are not needed in C-ESM-EP_v2, but can you still use them for convenience.
 
-In the MyOwnDiag parameter file, this instruction is ‘do_atlas_explorer‘.
-Rename with an explicit name:
-```
-do_my_own_diag = True
-```
-(You can also leave do_atlas_explorer and set it to True if you want to add climatology maps at the beginning of your atlas. Go to section 2 of the documentation to see how to use Atlas Explorer)
 
-Then, edit the variable **‘atlas_head_title’** to provide a meaningful title to your atlas html page. This character string will also be used in the front page of the C-ESM-EP. 
+**Develop your diagnostic using the CliMAF functionalities in diagnostics_my_own_atlas.py**
+You can **add all the variables, python dictionaries or CliMAF settings** (calias, project definition, derive...) direcyly in the diagnostic file.
 
-Lastly, you can **add all the variables, python dictionaries or CliMAF settings** (calias, project definition, derive...) that will be used by your code in main_C-ESM-EP.py and still have them easily accessible in the parameter file.
-
-### Develop your diagnostic using the CliMAF functionalities
 The simplest and most straightforward way to develop your own diagnostic is to use CliMAF operators (see the CliMAF documentation), and do the plot with the CliMAF plotting operators (‘plot’ and ‘curves’).
 
-You will find an example in main_C-ESM-EP.py at the section controlled by the **‘do_my_own_climaf_diag’** instruction:
+The example in MyOwnDiag/diagnostic_MyOwnDiag.py will give you a basis to start with:
 - How to use the CliMAF function to write the html index
 - Copy the ‘models’ list to do a ‘Wmodels’ list that you will work on
 - Loop on variables
@@ -64,7 +60,7 @@ Looping on the models is actually not mandatory but it is one of the interests o
 ### Adding your own script
 CliMAF offers an easy way to plug your own script of diagnostic/plot if the existing CliMAF operators/functions do not cover your needs.
 
-You will find an example in main_C-ESM-EP.py in the section controlled by the instruction **‘do_mse_otorres_maps’**.
+**!! Example missing!!**
 
 You can plug any script (i.e. make a CliMAF operator of it) with ‘cscript’ if this script verifies the following constraints:
 - You can execute it in one command line taking arguments
