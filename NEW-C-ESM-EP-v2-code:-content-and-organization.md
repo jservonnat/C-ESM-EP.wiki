@@ -1,15 +1,13 @@
-This page documents the content and organization of the ** new C-ESM-EP_v2** code.
+This page documents the content and organization of the **new C-ESM-EP_v2** code.
 
-This is what you get when you clone the C-ESM-EP (following 'The C-ESM-EP in a nutshell'):
+This is what you get when you clone the default C-ESM-EP (following 'The C-ESM-EP in a nutshell'):
 (**path_to_your_cesmep_workdir** is where you cloned the C-ESM-EP)
 
 ${path_to_your_cesmep_workdir}/C-ESM-EP/
    - **run_C-ESM-EP.py**
      _The job launcher of the C-ESM-EP. No need to edit (only for advanced users/developers)_
    - **main_C-ESM-EP.py**
-     _The core script of the C-ESM-EP. This is where we run the diagnostics and build the html page of each atlas. If you want to see how to add your own diagnostic, [check this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)._
-   - **lite_main_C-ESM-EP.py**
-     _This is a lite version of main_C-ESM-EP.py for a lighter development framework for new developers. It has not been really tested yet._
+     _The core script of the C-ESM-EP. This is where we run the diagnostics and build the html page of each atlas. If you want to see how to add your own diagnostic, [check this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v2)._
    - **PMP_C-ESM-EP.py**
      _The equivalent of main_C-ESM-EP.py to run the PMP (PCMDI Metrics Package) and do the plots._
    - **setenv_C-ESM-EP.sh**
@@ -35,7 +33,9 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
      _A script to clean your jobs executions outputs and errors files, and the climaf.log and last.out files. [Documentation here](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#clean_out_errorsh-a-script-to-clean-the-outputs)_
    - **share/**
      _Contains the code of the diagnostics that are not directly written in main_C-ESM-EP.py (**cesmep_modules**), optional atlases (**optional_atlas**) and additional scripts used for certain diagnostics (**scientific_packages**), default settings (**default**), and some html templates (**fp_template**)_
-     - **cesmep_modules/** (branch new_structure_1.1)
+     - **cesmep_diagnostics/ (new feature in v2)**
+       - **diagnostics_${component}.py** : the diagnostics files contain the code that both compute the diagnostics and add the results to the html page; the diagnostics files are read by main_C-ESM-EP.py together with params_${component}.py for each atlas/component. For each component, main_C-ESM-EP.py will first check if a diagnostic file is located in the component directory of the comparison directory (${comparison}/${component}/, for instance standard_comparison/AtlasExplorer). If no diagnostic file is found, then main_C-ESM-EP.py uses the diagnostic files in share/cesmep_diagnostics
+     - **cesmep_modules/**
        - **CM_atlas/** _The 'Coupled Model Atlas'. Contains generic functions like the Atlas Explorer functions, the Time and Color Mangers, and other Coupled Model specific functions (ENSO, ORCHIDEE, WaterBudegt)_
          - **time_manager.py** _you find here the functions used to translate clim_period='last_10Y' and ts_period='full' in actual real dates available for the simulation: get_period_manager, period_for_diag_manager, frequency_manager_for_diag, find_common_period, and base_variable_of_derived_variable_
          - **colors_manager.py** _colors_manager is a common function to allocate colors to a set of datasets, taking into account the potential colors specified by the user manually; it returns standard hash colors, understood by any software (python, R...)_ 
