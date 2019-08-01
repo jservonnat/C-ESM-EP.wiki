@@ -1,6 +1,9 @@
 This page documents the content and organization of the C-ESM-EP_v1 code.
 
-This is what you get when you clone the C-ESM-EP (following 'The C-ESM-EP in a nutshell'):
+This is what you get when you clone the C-ESM-EP_v1 (following 'The C-ESM-EP in a nutshell'):
+```
+git clone -b v1 git@github.com:jservonnat/C-ESM-EP.git
+```
 (**path_to_your_cesmep_workdir** is where you cloned the C-ESM-EP)
 
 ${path_to_your_cesmep_workdir}/C-ESM-EP/
