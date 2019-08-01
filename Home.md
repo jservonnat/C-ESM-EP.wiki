@@ -3,6 +3,7 @@
 
 -----
 NEWS:
+
 the C-ESM-EP v2 is now the default branch. The new features of v2 compared with v1 is mainly a new structure of the main driver main_C-ESM-EP.py, for better readability and maintenance of the code. The user will also find a more user-friendly code to write personal diagnostics.
 The C-ESM-EP v2 now works on Ciclad, at CNRM, CERFACS and on Irene at TGCC.
 -----
