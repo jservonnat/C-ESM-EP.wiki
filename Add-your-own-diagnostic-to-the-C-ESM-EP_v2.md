@@ -17,7 +17,7 @@ To build a new atlas (new html page), you need to go through the following steps
 
 And lastly, enjoy using it routinely!
 
-**Note that the link to your custom atlases automatically appears as the last links (at the bottom of the list of links) on the C-ESM-EP frontpage.
+**Note that the link to your custom atlases automatically appears as the last links (at the bottom of the list of links) on the C-ESM-EP frontpage.**
 
 Eventually your can move your diagnostic file in share/cesmep_diagnostics if you want to use only one version for different comparisons as for the standard atlases like Atmosphere_Surface, AtlasExplorer, etc. The C-ESM-EP_v2 will first try to get the diagnostic file from the atlas directory (highest priority). If there is no diagnostic file in the atlas directory, it will get the shared diagnostic file that is (should be) in share/cesmep_diagnostics. **The C-ESM-EP will return an error if no diagnostic file exist either in the atlas subdirectory nor in share/cesmep_diagnostic.** Having your diagnostic file in share/cesmep_diagnostics avoids maintaining multiple copies of the same diagnostics in different comparison directories. 
 
