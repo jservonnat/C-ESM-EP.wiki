@@ -176,4 +176,4 @@ You can add your plot parameters for you new variable tu customize your plots in
 
 
 
-### And if eventually you need something that you can't do from Atlas Explorer, consider **[adding your own diagnostic to the C-ESM-EP!](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)**
+### And if eventually you need something that you can't do from Atlas Explorer, consider **[adding your own diagnostic to the C-ESM-EP!](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v2)**
