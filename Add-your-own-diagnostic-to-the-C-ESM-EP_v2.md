@@ -12,6 +12,7 @@ To build a new atlas (new html page), you need to go through the following steps
 - in the atlas subdirectory, you need to have:
   - a diagnostic file named like: MyOwnDiag/diagnostics_MyOwnDiag.py ; this diagnostic file contains the code of your diagnostics and builds the html page (using CliMAF functions like start_line(), cell()...)
   - a parameter file named like: MyOwnDiag/params_MyOwnDiag.py that can contain external instructions for the diagnostics ; **it is mandatory to have a parameter file in the directory even if it is empty (and it can be empty if you control everything from the diagnostics file)**
+- Set the title of your page **either in the diagnostics file or the params file** with the variable **atlas_head_title** (will also be used as text for the link on C-ESM-EP frontage)
 - Develop the code of your diagnostic in the diagnostic file: follow the example in standard_comparison/MyOwnDiag/diagnostics_MyOwnDiag.py
 - Run the C-ESM-EP (interactively or with run_C-ESM-EP.py) to correct what needs to be corrected
 
