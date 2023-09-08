@@ -50,7 +50,7 @@ The script output indicates useful locations :
       - a mail to user@ipsl.fr 
       - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_reference_comparison-473578.out
 
-Here is an example of output's verfiication:
+Here is an example of output's verfication:
 
     Comparing outputs for components :
     AtlasExplorer
