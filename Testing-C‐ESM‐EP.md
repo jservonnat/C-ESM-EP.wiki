@@ -23,7 +23,7 @@ Executing the whole test implies this series of commands :
     # Choose a local version of CEMSEP
     export CESMEP=/home/ssenesi/cesmep
 
-    # Provide a cache location which is not the same as for the reference comparison
+    # Provide a cache location. It will be erased before running the test comparison
     export CESMEP_CLIMAF_CACHE=/scratchu/ssenesi/cesmep_climaf_caches/check
 
     # For dev purpose, you may which to use another version of CliMAF
