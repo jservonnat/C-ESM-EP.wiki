@@ -1,6 +1,6 @@
 The principle of testing a C-ESM-EP version is to run the copy of a reference comparison and to compare its outputs with the reference results of that reference comparison.
 
-The reference comparison, named `reference_comparison` and its reference results are managed as a git repository ..... 
+The reference comparison, named `reference_comparison` and its reference results are managed as a git repository ..... It is designed for data available on spirit machines on the ESPRI cluster
 
 The outputs undergoing comparison are the comparison-level html files for the atlas, which themselves refer to the individual graphic files (.png). 
 
