@@ -10,7 +10,8 @@ A test script `check_ref_comparison.sh` is available in directory `tests/` of th
 
 - create a test comparison which is the copy of the reference comparison
 - launch the test comparison (configured for sending a mail upon success or failure)
-- launch a check job, which starts on termination of the test comparison job, and is configured for sending a mail; a normal termination of the job means a success of the comparison. The check job executes script `tests/compare_results.sh`; for every component with a difference in some graphs, it generates an hmtl file showing both version for each such graph, and, if their CRS are not the same, both CRS. The location for such html files is a subdirectory `diff` of the test comparison's output directory, and it is indicated in job output. 
+- launch a check job, which starts on termination of the test comparison job, and is configured for sending a mail; a normal termination of the job means a success of the comparison. The check job executes script `tests/compare_results.sh`; for every component with a difference in some graphs, it generates an hmtl file showing both version for each such graph, and, if their CRS are not the same, both CRS. The location for such html files is a subdirectory `diff` of the test comparison's output directory, and it is indicated in check job's output. 
+
 
 Executing the whole test implies this series of commands :
 
@@ -37,5 +38,16 @@ Executing the whole test implies this series of commands :
     $CESMEP/tests/check_ref_comparison.sh reference_comparison ref_results user@ipsl.fr
 
 
+The script output indicates useful locations :
+
+    Comparison test_comparison was launched. See launch output in:
+       /home/ssenesi/cesmep/tests/launch_test_comparison.out
+    Check of C-ESM-EP run for comparison 'ref_comparison' was launched as comparison 'test_comparison' in
+       /home/ssenesi/cesmep/test_comparison
+    Its outputs will be compared with reference results in 
+       /home/ssenesi/cesmep/tests/ref_results
+    Test success will appear as exit status of job 'Check_C-ESM-EP_ref_comparison' (jobid = 473578), both through:
+      - a mail to senesi@posteo.net 
+      - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_ref_comparison-473578.out
 
 
