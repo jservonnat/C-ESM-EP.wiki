@@ -35,17 +35,17 @@ Executing the whole test implies this series of commands :
     # Where are the reference results. A relative path will refer to dir $CESMEP
     ref_results=reference_results
 
-    $CESMEP/tests/check_ref_comparison.sh reference_comparison ref_results user@ipsl.fr
+    $CESMEP/tests/check_ref_comparison.sh reference_comparison $ref_results user@ipsl.fr
 
 
 The script output indicates useful locations :
 
-    Check of C-ESM-EP run for comparison 'ref_comparison' was launched as comparison 'test_comparison' in
+    Check of C-ESM-EP run for comparison 'reference_comparison' was launched as comparison 'test_comparison' in
        /home/ssenesi/cesmep/test_comparison
     Its outputs will be compared with reference results in 
-       /home/ssenesi/cesmep/tests/ref_results
+       /home/ssenesi/cesmep/tests/reference_results
     Test success will appear as exit status of job 'Check_C-ESM-EP_ref_comparison' (jobid = 473578), both through:
       - a mail to user@ipsl.fr 
-      - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_ref_comparison-473578.out
+      - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_reference_comparison-473578.out
 
 When saving new results as the new version of reference results, its is worthwhile to record the version of the CliMAF environment which was used, in the free-form text file `version` of the results directory.
