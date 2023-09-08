@@ -50,4 +50,13 @@ The script output indicates useful locations :
       - a mail to user@ipsl.fr 
       - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_reference_comparison-473578.out
 
+Here is an example of output's verfiication:
+
+    Comparing outputs for components :
+    AtlasExplorer
+    4 pictures are different. See html diff file https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/ssenesi/C-ESM-EP/test_comparison_ssenesi/AtlasExplorer/diffs/atlas_AtlasExplorer_test_comparison.html
+    Atmosphere_zonmean
+    53 pictures are different. See html diff file https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/ssenesi/C-ESM-EP/test_comparison_ssenesi/Atmosphere_zonmean/diffs/atlas_Atmosphere_zonmean_test_comparison.html
+
+
 When saving new results as the new version of reference results, its is worthwhile to record the version of the CliMAF environment which was used, in the free-form text file `version` of the results directory.
