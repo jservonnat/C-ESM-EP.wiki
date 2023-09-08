@@ -10,7 +10,9 @@ A test script `check_ref_comparison.sh` is available in directory `tests/` of th
 
 - create a test comparison which is the copy of the reference comparison
 - launch the test comparison (configured for sending a mail upon success or failure)
-- launch a check job, which starts on termination of the test comparison job, and is configured for sending a mail; a normal termination of the job means a success of the comparison. The check job executes script `tests/compare_results.sh`; for every component with a difference in some graphs, it generates an hmtl file showing both version for each such graph, and, if their CRS are not the same, both CRS. The location for such html files is a subdirectory `diff` of the test comparison's output directory, and it is indicated in check job's output. 
+- launch a check job, which starts on termination of the test comparison job, and is configured for sending a mail; a normal termination of the job means a success of the comparison. 
+
+The check job executes script `tests/compare_results.sh`; for every component with a difference in some graphs, it generates an hmtl file showing both version for each such graph, and, if their CRS are not the same, both CRS. The location for such html files is a subdirectory `diff` of the test comparison's output directory, and it is indicated in check job's output (see example further below). This script heavily relies on CliMAF module tests/tools_for_tests.py.
 
 
 Executing the whole test implies this series of commands :
