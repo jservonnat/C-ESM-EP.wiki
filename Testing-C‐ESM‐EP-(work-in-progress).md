@@ -40,14 +40,12 @@ Executing the whole test implies this series of commands :
 
 The script output indicates useful locations :
 
-    Comparison test_comparison was launched. See launch output in:
-       /home/ssenesi/cesmep/tests/launch_test_comparison.out
     Check of C-ESM-EP run for comparison 'ref_comparison' was launched as comparison 'test_comparison' in
        /home/ssenesi/cesmep/test_comparison
     Its outputs will be compared with reference results in 
        /home/ssenesi/cesmep/tests/ref_results
     Test success will appear as exit status of job 'Check_C-ESM-EP_ref_comparison' (jobid = 473578), both through:
-      - a mail to senesi@posteo.net 
+      - a mail to user@ipsl.fr 
       - and in file /home/ssenesi/cesmep/tests/Check_C-ESM-EP_ref_comparison-473578.out
 
-
+When saving new results as the new version of reference results, its is worthwhile to record the version of the CliMAF environment which was used, in the free-form text file `version` of the results directory.
