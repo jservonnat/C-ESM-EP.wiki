@@ -59,4 +59,6 @@ Here is an example of output's verfication:
     53 pictures are different. See html diff file https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/ssenesi/C-ESM-EP/test_comparison_ssenesi/Atmosphere_zonmean/diffs/atlas_Atmosphere_zonmean_test_comparison.html
 
 
-When saving new results as the new version of reference results, its is worthwhile to record the version of the CliMAF environment which was used, in the free-form text file `version` of the results directory.
+When saving new results as the new version of reference results, you should:
+- record the C-ESM-EP version used (by its commit number)
+- ensure that the environment used for generating the results is the default one for that C-ESM-EP version (i.e. that it wa not changed with respect to the content of the `setenv_C-ESM-EP.sh` file).
