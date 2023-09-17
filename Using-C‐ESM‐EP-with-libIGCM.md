@@ -106,7 +106,7 @@ The atlas main page is available on thredds/work like for other C-ESM-EP
 simulation e.g., if JobName is 'myFG2' on Irene, atlas main index can be
 found at:
 
-  `https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html`
+  > https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html
 
 The actual value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
