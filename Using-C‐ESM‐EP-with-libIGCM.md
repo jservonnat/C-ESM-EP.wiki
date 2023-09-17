@@ -42,7 +42,7 @@ IDRIS:
 where \<file\> is the most recent `.sif` file there (ask your C-ESM-EP guru in case of trouble). 
 You must check using `idrcontmgr ls` that you have only one registered file; use `idrcontmgr rm ...` to discard any other file.
 
-This init pahse should be done only once by each user. The paths above
+This init phase should be done only once by each user. The paths above
 are correct at the time of writing and may change in the future.
 
 You have also to make sure that you are allowed to use the Thredds.
@@ -106,7 +106,7 @@ The atlas main page is available on thredds/work like for other C-ESM-EP
 simulation e.g., if JobName is 'myFG2' on Irene, atlas main index can be
 found at:
 
-  <https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html>
+  `https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html`
 
 The actual value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
@@ -134,7 +134,7 @@ components list)
 
 At that stage, you may also change component parameters in component
 directories in `$SUMBIT_DIR/cesemp_lite/`. You may also make changes to
-the `atasets_setup.py` source for customizing the datasets to use; for
+the `datasets_setup.py` source for customizing the datasets to use; for
 that, you can make use of the variables available in comparison's
 directory file `libIGCM_fixed_settings.py`, as e.g. :
 
