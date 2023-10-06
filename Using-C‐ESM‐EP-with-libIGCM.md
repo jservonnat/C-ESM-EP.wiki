@@ -157,7 +157,7 @@ these ones:
 
 The location for CliMAF cache is dedicated to the simulation and under a root path chosen by C-ESM-EP :
 
-    `${root}/cesmep_climaf_caches/${OUT}\_${TagName}\_${SpaceName}\_${ExperimentName}\_${JobName}`
+    ${root}/cesmep_climaf_caches/${OUT}\_${TagName}\_${SpaceName}\_${ExperimentName}\_${JobName}
 
 With:  
 -   on Irene, `root=${CCCSCRATCHDIR}`
