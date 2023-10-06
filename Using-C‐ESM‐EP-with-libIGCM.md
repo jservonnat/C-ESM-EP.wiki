@@ -88,12 +88,11 @@ Except for case `AtEnd`, the atlas is
 computed each time a batch of output is available for the selected type,
 provided it allows to process a new time slice. Time slicing is aligned
 with simulation start date and complies with values for parameters
-CesmepSlices and CesmepPeriod.
+`CesmepSlices` and `CesmepPeriod`.
 
 The account used for C-ESM-EP jobs is the one used by libIGCM for the
-simulation. If you wish to change it, please edit file `cesmep_lite/settings.py` accordingly, after
-execution of `ins_job` and before the end
-of first simulation period.
+simulation. If you wish to change it, please edit file `cesmep_lite/settings.py` 
+accordingly, after execution of `ins_job` and before the end of first simulation period.
 
 ### Outputs
 
@@ -103,8 +102,8 @@ component is located, as for all C-ESM-EP runs, in the component
 directory
 
 The atlas main page is available on thredds/work like for other C-ESM-EP
-simulation e.g., if JobName is 'myFG2' on Irene, atlas main index can be
-found at:
+simulation e.g., if JobName is 'myFG2' on Irene, atlas main index could be
+found at (warning : link below is not active):
 
   > https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html
 
@@ -153,12 +152,12 @@ directory file `libIGCM_fixed_settings.py`, as e.g. :
 which names are self-explanatory in C-ESM-EP and libIGCM contexts except
 these ones:
 
--   DateBegin : the simulation start date
--   CesmepPeriod : the duration of atlas time slices
+-   `DateBegin` : the simulation start date
+-   `CesmepPeriod` : the duration of atlas time slices
 
 The location for CliMAF cache is dedicated to the simulation and under a root path chosen by C-ESM-EP :
 
-    ${root}/cesmep_climaf_caches/${OUT}\_${TagName}\_${SpaceName}\_${ExperimentName}\_${JobName}.
+    `${root}/cesmep_climaf_caches/${OUT}\_${TagName}\_${SpaceName}\_${ExperimentName}\_${JobName}`
 
 With:  
 -   on Irene, `root=${CCCSCRATCHDIR}`
