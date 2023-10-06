@@ -67,7 +67,8 @@ section Post of the config.card, which can be set to :
 -   `FALSE` for deactivating any C-ESM-EP atlas (which is the default)
 
 In same section, parameter `CesmepSlices` allows to set the number of
-time slices to show in atlas (it defaults to 8).
+time slices to show in atlas (it defaults to 8) and parameter `CesmepPeriod` allows 
+to set the duration of each slice.
 
 Example of config.card minimal content (in section 'Post'):
 
