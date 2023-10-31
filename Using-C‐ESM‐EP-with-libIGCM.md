@@ -1,13 +1,12 @@
 # C-ESM-EP user guide for the case of a libIGCM simulation
 
+### Shortcut 
+See [the init phase](#init-phase) and [the example of config card Post section ](#example-of-configcard-full-content) 
+
 ### Pre-requisites :  
 -   some basic knowledege of C-ESM-EP (i.e. organization of a C-ESM-EP
     home directory, and concept of a 'comparison')
 -   how to run a libIGCM simulation
-
-### Shortcut to a full example of config card Post section for C-ESM-EP
-
-See [here](#example-of-configcard-full-content) 
 
 ## Introduction
 When running a simulation (at TGCC on Irene and Irene-rome, at
