@@ -122,10 +122,8 @@ found at (warning : link below is not active):
 The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
 
-You can receive mails for the completion of each new atlas slice by setting ::  
-CesmepMail=TRUE
-
-in config.card, and by providing your email adress in config.card
+You can receive mails for the completion of each new atlas slice by setting 
+`CesmepMail=TRUE` in config.card, and by providing your email adress in config.card
 (parameter `MailName` in section UserChoices, which defaults to content of
 `~/.forward`). Depending on the content of file `cesmep_lite/settings.py` (see there variable
 `one_mail_per_component`), you will get a
