@@ -81,25 +81,25 @@ When installing a simulation using `ins_job`, the C-ESM-EP code (from a referenc
 code version) is partially copied to `$SUMBIT_DIR/cesemp_lite/`, which becomes the
 root C-ESM-EP directory for that simulation.
 
-The C-ESM-EP comparison that is ran by default is `run_comparison` and, in directory cesmep_lite/,
+The C-ESM-EP comparison that is ran by default is `run_comparison` and, in directory `cesmep_lite/`,
 that comparison name is further prefixed by your JobName (this matters
 when looking for outputs, see below)
 
 Except for case `AtEnd`, the atlas is
-computed each time a batch of output is available for the selected type,
+computed each time a batch of output is available for the selected output type,
 provided it allows to process a new time slice. Time slicing is aligned
-with simulation start date and complies with values for parameters
+with simulation start date and complies with values provided for parameters
 `CesmepSlices` and `CesmepPeriod`.
 
 The account used for C-ESM-EP jobs is the one used by libIGCM for the
 simulation. If you wish to change it, please edit file `cesmep_lite/settings.py` 
-accordingly, after execution of `ins_job` and before the end of first simulation period.
+accordingly (after execution of `ins_job` and before the end of first simulation period).
 
 ### Outputs
 
-The standard output of last C-ESM-EP launch is availabe in
+The standard output of last C-ESM-EP launch is available in
 `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`, and the output for each
-component is located, as for all C-ESM-EP runs, in the component
+component run is located, as for all C-ESM-EP runs, in the component
 directory
 
 The atlas main page is available on thredds/work like for other C-ESM-EP
@@ -108,12 +108,12 @@ found at (warning : link below is not active):
 
   > https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html
 
-The actual value for your simulation can be found in the file quoted
+The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
 
 ## Advanced use
 
-By default, the C-ESM-EP code used is a shared one (which location shows
+By default, the C-ESM-EP code used is a shared, reference one (which location shows
 below); this can be changed using config.card's Post section's parameter
 `CesmepCode`.
 
@@ -179,15 +179,24 @@ mail for each component's job, or a mail for the set of jobs.
 Example:
 
     #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE, to a number of years,
-    #D- or to SE, TS, Pack or AtEnd. This defines the atlas period. Defaults to FALSE
+    #D- or to SE, TS, Pack or AtEnd. This defines the atlas period (defaults to FALSE)
     Cesmep=10Y
+
     #D- Name of C-ESM-EP 'comparison' to run (defaults to run_comparison)
     CesmepComparison=run_comparison
-    #D- Tell where is C-ESM-EP source code (yet mandatory on spirit)
+
+    #D- Tell where is C-ESM-EP source code (defaults to a center-dependant value)
     CesmepCode=/ccc/cont003/home/igcmg/igcmg/Tools/cesmep/
-    #D- How many time slices in C-ESM-EP atlas. Defaults to 8
+
+    #D- How many time slices in C-ESM-EP atlas (defaults to 8)
     CesmepSlices=4
-    #D - Send mail for each Cesmep Period (either one or one per component, depending on settings.py)
+
+    #D- Duration of a data slice in C-ESP-EP atlas (defaults to value provided 
+    #D- through parameter Cesmep, else to the period of the selected output type)
+    CesmepPeriod=20Y
+
+    #D- Send mail for each Cesmep Period (either a single one, or one per 
+    #D- component, depending on settings.py)(defaults to FALSE)
     CesmepMail=TRUE
 
 ### For power users
