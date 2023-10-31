@@ -1,23 +1,27 @@
 # C-ESM-EP user guide for the case of a libIGCM simulation
 
-Pre-requisites :  
+### Pre-requisites :  
 -   some basic knowledege of C-ESM-EP (i.e. organization of a C-ESM-EP
     home directory, and concept of a 'comparison')
 -   how to run a libIGCM simulation
 
-When running a simulation (yet only at TGCC on Irene and Irene-rome, at
+### Shortcut to a full example of config card Post section for C-ESM-EP
+
+See [here](#example-of-configcard-full-content) 
+
+## Introduction
+When running a simulation (at TGCC on Irene and Irene-rome, at
 IDRIS on Jean-Zay and at ISPL mesocenter on Spirit) you can trigger the
 computation of a C-ESM-EP atlas based on one of the output types
 (Seasonal, TimeSeries, packed Output, or even Output on scratch for e.g.
 a TEST simulation). This works when using a libIGCM version from trunk
-with a release number \>= 1602
+with a release number \>= 1602. 
 
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices number and duration are tunable.
 
-## Shortcut to a full example of config card Post section for C-ESM-EP
-
-See [here](#example-of-configcard-full-content) 
+You only need to go (once for all) through 
+an init phase and to set one or more parameters in the simulation config.card
 
 ## Basic use
 
@@ -74,12 +78,12 @@ In same section, parameter `CesmepSlices` allows to set the number of
 time slices to show in atlas (it defaults to 8) and parameter `CesmepPeriod` allows 
 to set the duration of each slice.
 
-Example of config.card minimal content (in section 'Post'):
+### Example of config.card minimal content (in section 'Post'):
 
     #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE or to a number of years or ...
     Cesmep=5Y
 
-See [here](#example-of-configcard-full-content) for a more complete example
+See [here](#example-of-configcard-full-content) for a complete example
 
 
 ### How it works
@@ -118,8 +122,18 @@ found at (warning : link below is not active):
 The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
 
+You can receive mails for the completion of each new atlas slice by setting ::  
+CesmepMail=TRUE
+
+in config.card, and by providing your email adress in config.card
+(parameter `MailName` in section UserChoices, which defaults to content of
+`~/.forward`). Depending on the content of file `cesmep_lite/settings.py` (see there variable
+`one_mail_per_component`), you will get a
+mail for each component's job, or a mail for the set of jobs.
+
 ## Advanced use
 
+### C-ESM-EP version used
 By default, the C-ESM-EP code used is a shared, reference one (which location shows
 below); this can be changed using config.card's Post section's parameter
 `CesmepCode`.
@@ -129,6 +143,7 @@ The reference C-ESM-EP code locations are :
 - at IDRIS : `/gpfswork/rech/psl/commun/Tools/cesmep`
 - on spirit: `/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM`
 
+### C-ESM-EP 'comparison', 'components', and their parameters
 The C-ESM-EP 'comparison' can be chosen using config.card's Post
 parameter `CesmepComparison`.
 
@@ -163,6 +178,7 @@ these ones:
 -   `DateBegin` : the simulation start date
 -   `CesmepPeriod` : the duration of atlas time slices
 
+### CliMAF cache used
 The location for CliMAF cache is dedicated to the simulation and under a root path chosen by C-ESM-EP :
 
     ${root}/cesmep_climaf_caches/${OUT}\_${TagName}\_${SpaceName}\_${ExperimentName}\_${JobName}
@@ -172,14 +188,6 @@ With:
 -   on Jean-Zay, `root=$SCRATCH`
 -   on Spirit, `root=/scratchu/$user`
 
-You can receive mails for the completion of each new atlas slice by setting ::  
-CesmepMail=TRUE
-
-in config.card, and by providing your email adress in config.card
-(parameter `MailName` in section UserChoices, which defaults to content of
-`~/.forward`). Depending on the content of file `cesmep_lite/settings.py` (see there variable
-`one_mail_per_component`), you will get a
-mail for each component's job, or a mail for the set of jobs.
 
 ### Example of config.card full content
 
