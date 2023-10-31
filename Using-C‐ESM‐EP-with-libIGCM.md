@@ -15,6 +15,10 @@ with a release number \>= 1602
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices number and duration are tunable.
 
+## Shortcut to a full example of config card Post section for C-ESM-EP
+
+See [here](#example-of-configcard-full-content) 
+
 ## Basic use
 
 ### Init phase
@@ -74,6 +78,9 @@ Example of config.card minimal content (in section 'Post'):
 
     #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE or to a number of years or ...
     Cesmep=5Y
+
+See [here](#example-of-configcard-full-content) for a more complete example
+
 
 ### How it works
 
