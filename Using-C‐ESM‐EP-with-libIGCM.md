@@ -227,15 +227,15 @@ Example:
     CesmepMail=TRUE
 
 ### Using C-ESM-EP on a pre-existing simulation
-You can install C-ESM-EP for a simulation which already ran, by :
+You can install and run C-ESM-EP for a simulation which already ran, by :
 * modifying it's config card as indicated above
 * running again `ins_job`
-* executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are yeasr for the period to process; at that stage, at IDRIS and TGCC, you must have command `thredds_cp` in your PATH
+* executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process; at that stage, at IDRIS and TGCC, you must have command `thredds_cp` in your PATH
 
 ### For power users
 
 Directory `cesmep_lite/` does not include
-all files of a standard C-ESM-EP root directory, in order to save inodes
+all files of a standard C-ESM-EP root directory, this in order to save inodes
 (and this is achieved thanks to the PYTHONPATH set by libIGCM for
 running C-ESM-EP, and by symbolic links for some other files). If you
 wish to be able to modify such files for further customizing your run,
