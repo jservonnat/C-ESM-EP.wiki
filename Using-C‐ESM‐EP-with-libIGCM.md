@@ -4,19 +4,19 @@
 See [the init phase](#init-phase) and [the example of config card Post section ](#example-of-configcard-full-content) 
 
 ## Content
-* [Basic use](basic-use)
-  * [Init phase](init-phase)
-  * [Settings](settings)
-  * [Simple config card example](example-of-configcard-minimal-content-in-section-post)
-  * [How it works](how-it-works)
-  * [Outputs](outputs)
-* [Advanced use](advanced-use)
-  * [C-ESM-EP version used](c-esm-ep-version-used)
-  * [C-ESM-EP comparison and components](c-esm-ep-comparison-components-and-their-parameters)
-  * [CliMAF cache used](climaf-cache-used)
-  * [Full list of settings](example-of-configcard-full-content)
-  * [Using C-ESM-EP on a pre-existing simulation](using-c-esm-ep-on-a-pre-existing-simulation)
-  * [For power users](for-power-users)
+* [Basic use](#basic-use)
+  * [Init phase](#init-phase)
+  * [Settings](#settings)
+  * [Simple config card example](#example-of-configcard-minimal-content-in-section-post)
+  * [How it works](#how-it-works)
+  * [Outputs](#outputs)
+* [Advanced use](#advanced-use)
+  * [C-ESM-EP version used](#c-esm-ep-version-used)
+  * [C-ESM-EP comparison and components](#c-esm-ep-comparison-components-and-their-parameters)
+  * [CliMAF cache used](#climaf-cache-used)
+  * [Full list of settings](#example-of-configcard-full-content)
+  * [Using C-ESM-EP on a pre-existing simulation](#using-c-esm-ep-on-a-pre-existing-simulation)
+  * [For power users](#for-power-users)
 
 ### Pre-requisites :  
 -   some basic knowledege of C-ESM-EP (i.e. organization of a C-ESM-EP
