@@ -1,7 +1,7 @@
 # C-ESM-EP user guide for the case of a libIGCM simulation
 
 ### Shortcut 
-See [the init phase](#init-phase) and [the example of config card Post section ](#example-of-configcard-full-content) 
+See [the init phase](#init-phase) and the full list of [config card Post section parameters](#example-of-configcard-full-content) 
 
 ## Content
 * [Basic use](#basic-use)
