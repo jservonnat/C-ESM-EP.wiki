@@ -110,7 +110,7 @@ The C-ESM-EP comparison that is ran by default is `run_comparison` and, in direc
 that comparison name is further prefixed by your JobName (this matters
 when looking for outputs, see below)
 
-Except for case `AtEnd`, the atlas is
+The atlas is
 computed each time a batch of output is available for the selected output type,
 provided it allows to process a new time slice. Time slicing is aligned
 with simulation start date and complies with values provided for parameters
@@ -122,21 +122,20 @@ accordingly (after execution of `ins_job` and before the end of first simulation
 
 ### Outputs
 
-The standard output of last C-ESM-EP launch is available in
-`$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`, and the output for each
+* The standard output of last C-ESM-EP launch is available in
+`$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
+* The output for each
 component run is located, as for all C-ESM-EP runs, in the component
 directory
-
-The atlas main page is available on thredds/work like for other C-ESM-EP
+* The atlas main page is available on thredds/work like for other C-ESM-EP
 simulation e.g., if JobName is 'myFG2' on Irene, atlas main index could be
 found at (warning : link below is not active):
-
   > https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html
 
 The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
 
-You can receive mails for the completion of each new atlas slice by setting 
+* You can receive mails for the completion of each new atlas slice by setting 
 `CesmepMail=TRUE` in config.card, and by providing your email adress in config.card
 (parameter `MailName` in section UserChoices, which defaults to content of
 `~/.forward`). Depending on the content of file `cesmep_lite/settings.py` (see there variable
