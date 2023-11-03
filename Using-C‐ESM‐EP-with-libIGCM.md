@@ -15,6 +15,7 @@ See [the init phase](#init-phase), the full list of [config card Post section pa
   * [C-ESM-EP comparison and components](#c-esm-ep-comparison-components-and-their-parameters)
   * [CliMAF cache used](#climaf-cache-used)
   * [Full list of settings](#example-of-configcard-full-content)
+  * [Re-running C-ESM-EP]()
   * [Using C-ESM-EP on a pre-existing simulation](#using-c-esm-ep-on-a-pre-existing-simulation)
   * [For power users](#for-power-users)
 
@@ -225,11 +226,14 @@ Example:
     #D- component, depending on settings.py)(defaults to FALSE)
     CesmepMail=TRUE
 
+### Re-running C-ESM-EP for a given period
+You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process
+
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
 * modifying it's config card as indicated above
 * running again `ins_job`
-* executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process; at that stage, at IDRIS and TGCC, you must have command `thredds_cp` in your PATH
+* run C-ESM-EP as described just above
 
 ### For power users
 
