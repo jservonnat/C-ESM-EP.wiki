@@ -227,7 +227,7 @@ Example:
     CesmepMail=TRUE
 
 ### Re-running C-ESM-EP for a given period
-You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process
+You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process. This script will diagnose which is the last time slice to show, namely the one which ends in the given period (based on simulation start date and CesmepPeriod)
 
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
