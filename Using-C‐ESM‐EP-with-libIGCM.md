@@ -231,6 +231,7 @@ You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_pos
 
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
+* making sure that the libIGCM release for your simulation is >= r1603 
 * modifying it's config card as indicated above
 * running again `ins_job`
 * run C-ESM-EP as described just above
