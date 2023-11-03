@@ -30,7 +30,7 @@ IDRIS on Jean-Zay and at ISPL mesocenter on Spirit) you can trigger the
 computation of a C-ESM-EP atlas based on one of the output types
 (Seasonal, TimeSeries, packed Output, or even Output on scratch for e.g.
 a TEST simulation). This works when using a libIGCM version from trunk
-with a release number \>= 1602. 
+with a release number \>= 1603. 
 
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices number and duration are tunable.
@@ -231,7 +231,7 @@ You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_pos
 
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
-* making sure that the libIGCM release for your simulation is >= r1603 
+* making sure that the libIGCM release for your simulation is \>= r1603 
 * modifying it's config card as indicated above
 * running again `ins_job`
 * run C-ESM-EP as described just above
