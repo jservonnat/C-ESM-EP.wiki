@@ -46,16 +46,25 @@ packages, C-ESM-EP uses either TGCC's tool `pcocc-rs` (see
 `singularity`, and you must tell this tool where to find a relevant
 environment, by interactively issuing a few commands:
 
-TGCC:
+**TGCC**:
 
     pcocc-rs image import docker-archive:<file> cesmep_container
 
 where \<file\> is the path for the most recent file in `/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/`
-(ask your C-ESM-EP guru in case of trouble). If you already executed
-that command before (for importing another file), you have to first
-discard that file with : `pcocc-rs image delete cesmep_container`
+(ask your C-ESM-EP guru in case of trouble). 
 
-IDRIS:
+If you already executed
+that command before (for importing another file), you have to first
+discard that file with :
+
+   pcocc-rs image delete cesmep_container
+
+If executing the import command last for more than 10 minutes, launch it on a node using:
+
+   ccc_mprun -p skylake -A <account> -m scratch,work,store -Q test -T 1600 pcocc-rs image import docker-archive:<file> cesmep_container
+
+
+**IDRIS**:
 
     module load singularity
     idrcontmgr cp /gpfswork/rech/psl/commun/Tools/cesmep_environment/<file>
