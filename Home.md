@@ -2,7 +2,7 @@
 ![](https://github.com/jservonnat/C-ESM-EP/blob/master/share/fp_template/CESMEP_bandeau.png)
 
 -----
-**NEWS: You can run C-ESM-EP on a libIGCM simulation**, either during the run post-processing or afterwards; this works at TGCC, IDRIS and spirit; see the [Running the C-ESM-EP with libIGCM](Using-C%E2%80%90ESM%E2%80%90EP-with-libIGCM)
+**NEWS: You can run C-ESM-EP on a libIGCM simulation**, either during the run post-processing or afterwards; this works at TGCC, IDRIS and spirit; see [Running the C-ESM-EP with libIGCM](Using-C%E2%80%90ESM%E2%80%90EP-with-libIGCM)
 
 -----
 The **C-ESM-EP consists of a set of predefined – community validated (IPSL-CNRM-CERFACS) set of evaluation diagnostics by component/thematic** ([follow this link to see the standard comparison as example](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html)) that can be run typically on a set of climate model simulations during the development phase of an ESM. It provides an efficient way to systematically compare results of different simulations while benefiting from the mechanisms of Atlas Explorer to finess the analysis (choosing the periods for a set of diagnostics, controlling the plot parameters…). The result is a front html page with links to the html pages of the atlases of the different components/thematics.
