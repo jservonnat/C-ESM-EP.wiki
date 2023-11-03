@@ -162,7 +162,9 @@ The reference C-ESM-EP code locations are :
 
 ### C-ESM-EP 'comparison', 'components', and their parameters
 The C-ESM-EP 'comparison' can be chosen using config.card's Post
-parameter `CesmepComparison`.
+parameter `CesmepComparison`. Its default value is `run_comparison`, which includes
+ a limited number of components, and does not fit for an Orchidee Offline run (please
+ use `standard_comparison` for that)
 
 The comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
