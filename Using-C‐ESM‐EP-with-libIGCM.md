@@ -98,7 +98,7 @@ to set the duration of each slice (in years).
     #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE or to a number of years or ...
     Cesmep=5Y
 
-See [here](#example-of-configcard-full-content) for a complete example
+See [here](#example-of-configcard-full-content) for an example showing the full list of settings.
 
 
 ### How it works
