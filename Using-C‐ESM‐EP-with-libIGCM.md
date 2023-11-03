@@ -137,11 +137,10 @@ The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
 
 * You can receive mails for the completion of each new atlas slice by setting 
-`CesmepMail=TRUE` in config.card, and by providing your email adress in config.card
-(parameter `MailName` in section UserChoices, which defaults to content of
-`~/.forward`). Depending on the content of file `cesmep_lite/settings.py` (see there variable
-`one_mail_per_component`), you will get a
-mail for each component's job, or a mail for the set of jobs.
+`CesmepMail=TRUE` in config.card, and by providing your email adress (either in config.card
+using parameter `MailName` in section UserChoices, or through the content of file 
+`~/.forward`). Depending on the content of file `$SUBMIT_DIR/cesmep_lite/settings.py` (see there variable
+`one_mail_per_component`), you will get a mail for each component's job, or a mail for the set of jobs.
 
 ## Advanced use
 
@@ -167,7 +166,9 @@ code location, comparison name, simulation start date, cache location,
 components list)
 
 At that stage, you may also change component parameters in component
-directories in `$SUMBIT_DIR/cesemp_lite/`. You may also make changes to
+directories in `$SUMBIT_DIR/cesemp_lite/`. 
+
+Additionally, you may also make changes to
 the `datasets_setup.py` source for customizing the datasets to use; for
 that, you can make use of the variables available in comparison's
 directory file `libIGCM_fixed_settings.py`, as e.g. :
@@ -227,14 +228,14 @@ Example:
     CesmepMail=TRUE
 
 ### Re-running C-ESM-EP for a given period
-You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process. This script will diagnose which is the last time slice to show, namely the one which ends in the given period (based on simulation start date and CesmepPeriod)
+You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process. This script will diagnose which is the last time slice to show, namely the one which ends in the given period (based on simulation start date and `CesmepPeriod`)
 
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
 * making sure that the libIGCM release for your simulation is \>= r1603 
 * modifying it's config card as indicated above
-* running again `ins_job`
-* run C-ESM-EP as described just above
+* running again `ins_job` (this will install the cesmep_lite directory and relevant setup files)
+* running C-ESM-EP as described just above
 
 ### For power users
 
