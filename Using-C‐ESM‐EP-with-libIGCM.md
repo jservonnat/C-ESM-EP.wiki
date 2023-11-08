@@ -138,8 +138,7 @@ component run is located, as for all C-ESM-EP runs, in the component
 directory
 * The atlas main page is available on thredds/work like for other C-ESM-EP
 simulation e.g., if JobName is 'myFG2' on Irene, atlas main index could be
-found at (warning : link below is not active):
-  > https://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html
+found at `https : //thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html` (this link is not active; you can have a look [here](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) at an example of C-ESM-EP atlas, for comparison `standard_comparison`, which however was not generated using libIGCM)
 
 The actual location value for your simulation can be found in the file quoted
 above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
