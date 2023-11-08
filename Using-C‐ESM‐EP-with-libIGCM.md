@@ -60,7 +60,7 @@ discard that file with:
 
 If executing the import command last for more than 10 minutes, launch it on a node using:
 
-    ccc_mprun -p skylake -A <account> -m scratch,work,store -Q test -T 1600 pcocc-rs image import docker-archive:<file> cesmep_container
+    ccc_mprun -p skylake -A <account> -Q test -T 1600 -M 32000 pcocc-rs image import docker-archive:<file> cesmep_container
 
 
 **IDRIS**:
