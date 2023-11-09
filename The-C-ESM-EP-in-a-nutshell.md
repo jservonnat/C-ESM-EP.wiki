@@ -1,10 +1,10 @@
-On this page you will find the basic steps to run the C-ESM-EP on Ciclad or Curie for the first time. This also applies for running it at CNRM, except for a few specifics described at [[Running C-ESM-EP at CNRM | Specifics-for-using-C-ESM-EP-at-CNRM ]]
+On this page you will find the basic steps to run the C-ESM-EP on Spirit or Irene for the first time. This also applies for running it at CNRM, except for a few specifics described at [[Running C-ESM-EP at CNRM | Specifics-for-using-C-ESM-EP-at-CNRM ]]
 
 ### Get the C-ESM-EP
 Start by cloning the sources on your /home:
 
 
-On Ciclad:
+On Spirit:
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
@@ -14,10 +14,10 @@ cd
 mkdir C-ESM-EP
 cp -r /home/jservon/C-ESM-EP/src/* C-ESM-EP
 ```
-On Curie, you just copy the sources:
+On Irene, you just copy the sources:
 ```
 mkdir C-ESM-EP
-cp -r /ccc/cont003/home/dsm/p86jser/C-ESM-EP/src/* C-ESM-EP
+cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep C-ESM-EP
 ```
 ### Set your e-mail in run_C-ESM-EP.py
 In the script run_C-ESM-EP.py you will find a variable 'email' that you should set to:
@@ -61,9 +61,9 @@ Running the C-ESM-EP interactively is really interesting if you are debugging, o
 
 First, submit an interactive session like this:
 
-=> On Ciclad:
+=> On Spirit:
 ```
-qsub -IV -q std -l mem=10gb -l vmem=12gb
+srun --pty --mem-per-cpu=16G  --time=60
 ```
 (set the memory according to your needs)
 
@@ -95,7 +95,7 @@ If you got your C-ESM-EP code from github (or with a git clone of the Ciclad rep
 git pull
 ```
 in your working directory.
-If you copied your sources from the directory on Curie, do:
+If you copied your sources from the directory on Irene, do:
 ```
 cp -r [path_to_home_drf]/p86jser/C-ESM-EP/src/* .
 ```
