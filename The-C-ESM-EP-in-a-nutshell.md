@@ -12,7 +12,7 @@ If you have issues with the git repo, you can simply copy the src directory on S
 ```
 cd
 mkdir C-ESM-EP
-/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
+cp -r /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
 On Irene, you just copy the sources:
 ```
