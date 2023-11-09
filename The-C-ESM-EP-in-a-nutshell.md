@@ -8,11 +8,11 @@ On Spirit:
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
-If you have issues with the git repo, you can simply copy the src directory on Ciclad:
+If you have issues with the git repo, you can simply copy the src directory on Spirit:
 ```
 cd
 mkdir C-ESM-EP
-cp -r /home/jservon/C-ESM-EP/src/* C-ESM-EP
+/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
 On Irene, you just copy the sources:
 ```
