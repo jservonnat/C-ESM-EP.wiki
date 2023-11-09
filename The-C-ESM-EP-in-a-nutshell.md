@@ -85,7 +85,7 @@ cd C-ESM-EP/my_comparison
 ```
 You can then run your component interactively like this:
 ```
-./job_C-ESM-EP.sh my_component
+../job_C-ESM-EP.sh my_component
 ```
 with my_component being the name of the component you are interested (could be AtlasExplorer, Atmosphere_Surface, NEMO_main, ORCHIDEE...)
 
