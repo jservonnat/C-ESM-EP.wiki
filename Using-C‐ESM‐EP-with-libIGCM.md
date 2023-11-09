@@ -239,6 +239,8 @@ Example:
 ### Re-running C-ESM-EP for a given period
 You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>` where `begin` and `end` are years for the period to process. This script will diagnose which is the last time slice to show, namely the one which ends in the given period (based on simulation start date and `CesmepPeriod`)
 
+Also, after any first run of C-ESM-EP (either launched by a a post-processing or as explained just above), you can run it interactively as explained [in that page](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#running-the-c-esm-ep-interactively). You may then wish to tune the last year of last atlas slice by modifying value of `data_end` in file cesmep_lite/<comparison>/libIGCM_settings.py
+
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
 * making sure that the libIGCM release for your simulation is \>= r1603 
