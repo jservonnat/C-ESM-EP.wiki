@@ -1,9 +1,10 @@
-### Shortcut 
-See [the init phase](#init-phase), the full list of [config card Post section parameters](#example-of-configcard-full-content) and section [Outputs](#outputs)
+### Shortcuts 
+The full list of [config card Post section parameters](#example-of-configcard-full-content) 
+The [Outputs](#outputs)
 
 ###  Content
 * [Basic use](#basic-use)
-  * [Init phase](#init-phase)
+  * Init phase(#init-phase)
   * [Settings](#settings)
   * [Simple config card example](#example-of-configcard-minimal-content-in-section-post)
   * [How it works](#how-it-works)
@@ -43,27 +44,8 @@ an init phase and to set one or more parameters in the simulation config.card
 At TGCC and IDRIS, because C-ESM-EP requires a number of software
 packages, C-ESM-EP uses either TGCC's tool `pcocc-rs` (see
 <https://pcocc.readthedocs.io/>) or IDRIS installed software
-`singularity`, and you must tell this tool where to find a relevant
+`singularity`, and **at IDRIS** you must tell this tool where to find a relevant
 environment, by interactively issuing a few commands:
-
-**TGCC**:
-
-    pcocc-rs image import docker-archive:<file> cesmep_container
-
-where \<file\> is the path for the most recent file in `/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/`
-(ask your C-ESM-EP guru in case of trouble). 
-
-If you already executed that command before (for importing another file), you have to first
-discard that file with:
-
-    pcocc-rs image delete cesmep_container
-
-If executing the import command last for more than 10 minutes, launch it on a node using:
-
-    ccc_mprun -p skylake -A <account> -Q test -T 1600 -M 32000 pcocc-rs image import docker-archive:<file> cesmep_container
-
-
-**IDRIS**:
 
     module load singularity
     idrcontmgr cp /gpfswork/rech/psl/commun/Tools/cesmep_environment/<file>
@@ -74,7 +56,7 @@ You must check using `idrcontmgr ls` that you have only one registered file; use
 This init phase should be done **only once by each user**. The paths above
 are correct at the time of writing and may change in the future.
 
-You have also to make sure that you are allowed to use the Thredds.
+At IDRIS and TGCC, you have also to make sure that you are allowed to use the Thredds.
 Please test it using command thredds_cp.
 
 On Spirit, there is no need for such an init phase.
