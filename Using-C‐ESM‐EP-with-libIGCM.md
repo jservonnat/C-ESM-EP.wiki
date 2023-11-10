@@ -4,7 +4,7 @@ The [Outputs](#outputs)
 
 ###  Content
 * [Basic use](#basic-use)
-  * [Init phase at IDRIS](#init-phase)
+  * [Init phase (IDRIS ony)](#init-phase)
   * [Settings](#settings)
   * [Simple config card example](#example-of-configcard-minimal-content-in-section-post)
   * [How it works](#how-it-works)
