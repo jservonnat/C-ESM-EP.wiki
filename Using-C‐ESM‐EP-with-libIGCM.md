@@ -94,7 +94,7 @@ See [here](#example-of-configcard-full-content) for an example showing the full 
 ### How it works
 
 When installing a simulation using `ins_job`, the C-ESM-EP code (from a reference
-code version) is partially copied to `$SUMBIT_DIR/cesemp_lite/`, which becomes the
+code version) is partially copied to `$SUBMIT_DIR/cesemp_lite/`, which becomes the
 root C-ESM-EP directory for that simulation.
 
 The C-ESM-EP comparison that is ran by default is `run_comparison` and, in directory `cesmep_lite/`,
@@ -114,7 +114,7 @@ accordingly (after execution of `ins_job` and before the end of first simulation
 ### Outputs
 
 * The standard output of last C-ESM-EP launch is available in
-`$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.out`
 * The output for each
 component run is located, as for all C-ESM-EP runs, in the component
 directory
@@ -123,7 +123,7 @@ simulation e.g., if JobName is 'myFG2' on Irene, atlas main index could be
 found at `https : //thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/myFG2_mycomparison_senesis/C-ESM-EP_myFG2_mycomparison.html` (this link is not active; you can have a look [here](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) at an example of C-ESM-EP atlas, for comparison `standard_comparison`, which however was not generated using libIGCM)
 
 The actual location value for your simulation can be found in the file quoted
-above, `$SUMBIT_DIR/cesemp_lite/libIGCM_post.out`
+above, `$SUBMIT_DIR/cesemp_lite/libIGCM_post.out`
 
 * You can receive mails for the completion of each new atlas slice by setting 
 `CesmepMail=TRUE` in config.card, and by providing your email adress (either in config.card
@@ -152,12 +152,12 @@ parameter `CesmepComparison`. Its default value is `run_comparison`, which inclu
 The comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
 `ins_job` by editing file
-`$SUMBIT_DIR/cesemp_lite/libIGCM_post.param` (which fields are: Cesmep
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param` (which fields are: Cesmep
 code location, comparison name, simulation start date, cache location,
 components list)
 
 At that stage, you may also change component parameters in component
-directories in `$SUMBIT_DIR/cesemp_lite/`. 
+directories in `$SUBMIT_DIR/cesemp_lite/`. 
 
 Additionally, you may also make changes to
 the `datasets_setup.py` source for customizing the datasets to use; for
