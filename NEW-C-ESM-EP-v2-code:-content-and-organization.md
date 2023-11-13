@@ -8,8 +8,6 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
      _The job launcher of the C-ESM-EP. No need to edit (only for advanced users/developers)_
    - **main_C-ESM-EP.py**
      _The core script of the C-ESM-EP. This is where we run the diagnostics and build the html page of each atlas. If you want to see how to add your own diagnostic, [check this page](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v2)._
-   - **PMP_C-ESM-EP.py**
-     _The equivalent of main_C-ESM-EP.py to run the PMP (PCMDI Metrics Package) and do the plots._
    - **setenv_C-ESM-EP.sh**
      _Source this script to setup your environment properly to use the C-ESM-EP (automatically sourced before submission of a cesmep job)._
    - **locations.py**
