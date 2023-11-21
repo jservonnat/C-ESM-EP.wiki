@@ -195,9 +195,9 @@ With:
 
 Example:
 
-    #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE, to a number of years,
-    #D- or to SE, TS, Pack or AtEnd. This defines the atlas period (defaults to FALSE)
-    Cesmep=10Y
+    #D- Activate C-ESM-EP atlas by setting Cesmep to TRUE, or to SE, TS, Pack or AtEnd. 
+    #D- This defines the atlas period, except case TRUE (defaults to FALSE)
+    Cesmep=TRUE
 
     #D- Name of C-ESM-EP 'comparison' to run (defaults to run_comparison)
     CesmepComparison=run_comparison
@@ -208,7 +208,7 @@ Example:
     #D- How many time slices in C-ESM-EP atlas (defaults to 8)
     CesmepSlices=4
 
-    #D- Period of data slices in C-ESP-EP atlas (defaults to the period of the selected output type)
+    #D- Period of data slices in C-ESM-EP atlas (defaults to the period of the selected output type)
     CesmepPeriod=20Y
 
     #D- Duration of each time slice in C-ESM-EP atlas (defaults to CesmepPeriod)
@@ -219,11 +219,11 @@ Example:
     CesmepMail=TRUE
 
 ### Re-running C-ESM-EP for a given period
-You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end>`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
+You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
 
 Parameters `begin` and `end` normally describe (in years) the data period which post-processing just occurred. The script diagnose which is the last time slice to show in atlas, namely the one which ends in the given period (based on simulation start date and `CesmepPeriod`) and will drive C-ESM-EP to show the requested number of slices, ending with that one. You may change CesmepPeriod, CesempSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
 
-If you want to process only one component, you may pass its name as argument #3 
+If you want to process only one C-ESM-EP component, you may pass its name as argument #3 
 
 Also, after any first run of C-ESM-EP (either launched by a a post-processing or as explained just above), you can run it interactively as explained [in that page](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#running-the-c-esm-ep-interactively). You may then wish to tune the last year of last atlas slice by modifying value of `data_end` in file `cesmep_lite/<comparison>/libIGCM_settings.py`
 
