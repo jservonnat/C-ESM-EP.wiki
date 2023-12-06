@@ -4,7 +4,7 @@ The [Outputs](#outputs)
 
 ###  Content
 * [Basic use](#basic-use)
-  * [Init phase (IDRIS ony)](#init-phase)
+  * [Init phase](#init-phase)
   * [Settings](#settings)
   * [Simple config card example](#example-of-configcard-minimal-content-in-section-post)
   * [How it works](#how-it-works)
@@ -39,9 +39,9 @@ an init phase.
 
 ## Basic use
 
-### Init phase and basic checks
+### Init phase 
 
-At IDRIS** you must tell singularity where to find a relevant
+**At IDRIS** you must tell singularity where to find a relevant
 environment, by interactively issuing a few commands:
 
     module load singularity
@@ -53,7 +53,7 @@ You must check using `idrcontmgr ls` that you have only one registered file; use
 This init phase should be done **only once by each user**. The paths above
 is correct at the time of writing but may have changed.
 
-On all centers you have also to make sure that you are allowed to use the Thredds.
+**On all centers** you have also to make sure that you are allowed to use the Thredds.
 At IDRIS and TGCC please test it using command thredds_cp. On spirit, try `touch /thredds/ipsl/<username>`
 
 
