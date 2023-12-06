@@ -34,17 +34,14 @@ with a release number \>= 1603.
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices period, number and duration are tunable.
 
-You only need to go (once for all) through 
-an init phase and to set one or more parameters in the simulation config.card
+You just to set one or more parameters in the simulation config.card. At IDRIS, you also have to go (once for all) through 
+an init phase.
 
 ## Basic use
 
-### Init phase
+### Init phase and basic checks
 
-At TGCC and IDRIS, because C-ESM-EP requires a number of software
-packages, C-ESM-EP uses either TGCC's tool `pcocc-rs` (see
-<https://pcocc.readthedocs.io/>) or IDRIS installed software
-`singularity`, and **at IDRIS** you must tell this tool where to find a relevant
+At IDRIS** you must tell singularity where to find a relevant
 environment, by interactively issuing a few commands:
 
     module load singularity
@@ -54,12 +51,11 @@ where \<file\> is the most recent `.sif` file there (ask your C-ESM-EP guru in c
 You must check using `idrcontmgr ls` that you have only one registered file; use `idrcontmgr rm ...` to discard any other file.
 
 This init phase should be done **only once by each user**. The paths above
-are correct at the time of writing and may change in the future.
+is correct at the time of writing but may have changed.
 
-At IDRIS and TGCC, you have also to make sure that you are allowed to use the Thredds.
-Please test it using command thredds_cp.
+On all centers you have also to make sure that you are allowed to use the Thredds.
+At IDRIS and TGCC please test it using command thredds_cp. On spirit, try `touch /thredds/ipsl/<username>`
 
-On Spirit, there is no need for such an init phase.
 
 ### Settings:
 
@@ -81,6 +77,12 @@ In same section:
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
+
+Plot slices end at intervals regularly spaced by CesmepPeriod years (from simulation start year), and covers a duration of CesmepSlicesDuration (backward)
+
+**Example** : if simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and CesmepSlicesDuration is 3Y, and if a simulation post-processing step has processed data ending at year 1880, two plots will show: [1868-1870] and [1878-1880]
+
+Note : if CesmepPeriod is longer than the simulation duration, you won't get any plot, except if Cesmep = AtEnd
 
 ### Example of config.card minimal content (in section 'Post'):
 
