@@ -80,7 +80,7 @@ In same section:
 
 Plot slices end at intervals regularly spaced by CesmepPeriod years (from simulation start year), and covers a duration of CesmepSlicesDuration (backward)
 
-**Example** : if simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and CesmepSlicesDuration is 3Y, and if a simulation post-processing step has processed data ending at year 1880, two plots will show: [1868-1870] and [1878-1880]
+**Example** : if simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and CesmepSlicesDuration is 3Y, and if a simulation post-processing step has processed data ending at year 1880, two plots will show: [1868-1870] and [1878-1880]. No newer plot will show until a post-processing delivers data for 1890.
 
 Note : if CesmepPeriod is longer than the simulation duration, you won't get any plot, except if Cesmep = AtEnd
 
@@ -104,9 +104,9 @@ when looking for outputs, see below)
 
 The atlas is
 computed each time a batch of output is available for the selected output type,
-provided it allows to process a new time slice. Time slicing is aligned
+provided it allows to process a new time slice. The end year of time slices are aligned
 with simulation start date and complies with values provided for parameters
-`CesmepSlices` and `CesmepPeriod`.
+`CesmepSlices` and `CesmepPeriod` (see example above)
 
 The account used for C-ESM-EP jobs is the one used by libIGCM for the
 simulation. If you wish to change it, please edit file `cesmep_lite/settings.py` 
