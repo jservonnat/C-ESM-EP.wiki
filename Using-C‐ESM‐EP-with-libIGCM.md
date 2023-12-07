@@ -74,6 +74,7 @@ section Post of the config.card, which can be set to :
 
 In same section: 
 
+-   parameter `CesmepReferences` allows to a reference simulation and its period (see [example](#example-of-configcard-full-content))
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
@@ -219,6 +220,11 @@ Example:
     #D- Send mail for each Cesmep Period (either a single one, or one per 
     #D- component, depending on settings.py)(defaults to FALSE)
     CesmepMail=TRUE
+
+    #D- Path for a reference simulation (up to segment OUT, and with a period suffix) 
+    #D - optional. Default is to use C-ESM-EP default observation dataset for each variable
+    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/*/1980_2005
+
 
 ### Re-running C-ESM-EP for a given period
 You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
