@@ -222,7 +222,7 @@ Example:
     CesmepMail=TRUE
 
     #D- Path for a reference simulation (up to segment OUT, and with a period suffix) 
-    #D - optional. Default is to use C-ESM-EP default observation dataset for each variable
+    #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
     CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_2005
 
 
