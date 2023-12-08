@@ -233,11 +233,13 @@ Parameters `begin` and `end` normally describe (in years) the data period which 
 
 If you want to process only one C-ESM-EP component, you may pass its name as argument #3 
 
+You may change the reference simulation(s) by modifying file libIGCM_references.py in the comparison directory
+
 Also, after any first run of C-ESM-EP (either launched by a a post-processing or as explained just above), you can run it interactively as explained [in that page](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#running-the-c-esm-ep-interactively). You may then wish to tune the last year of last atlas slice by modifying value of `data_end` in file `cesmep_lite/<comparison>/libIGCM_settings.py`
 
 ### Using C-ESM-EP on a pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
-* making sure that the libIGCM release for your simulation is \>= r1603 
+* making sure that the libIGCM release for your simulation is OK (see the [introduction](#introduction)) 
 * modifying it's config card as indicated above
 * running again `ins_job` (this will install the cesmep_lite directory and relevant setup files)
 * running C-ESM-EP as described just above
