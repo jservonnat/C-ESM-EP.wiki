@@ -74,7 +74,7 @@ section Post of the config.card, which can be set to :
 
 In same section: 
 
--   parameter `CesmepReferences` allows to a reference simulation and its period (see [example](#example-of-configcard-full-content))
+-   parameter `CesmepReferences` allows to set a reference simulation and its period. The simulation must be an IGCM_OUT simulation. The setting is the full path for its outputs, up to the 'OUT' directory (i.e. 'Analyse' or 'Output') suffixed by the period to process; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content)
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
