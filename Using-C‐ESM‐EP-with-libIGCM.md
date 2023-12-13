@@ -34,7 +34,7 @@ with a release number \>= 1606.
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices period, number and duration are tunable.
 
-You just to set one or more parameters in the simulation config.card. At IDRIS, you also have to go (once for all) through 
+You just have to set one or more parameters in the simulation config.card. At IDRIS, you also have to go (once for all) through 
 an init phase.
 
 ## Basic use
@@ -242,7 +242,7 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 * making sure that the libIGCM release for your simulation is OK (see the [introduction](#introduction)) 
 * modifying it's config card as indicated above
 * running again `ins_job` (this will install the cesmep_lite directory and relevant setup files)
-* running C-ESM-EP as described just above
+* running C-ESM-EP as described [just above](#re-running-c-esm-ep-for-a-given-period)
 
 ### For power users
 
