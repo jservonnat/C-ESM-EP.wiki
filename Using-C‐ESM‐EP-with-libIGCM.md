@@ -29,7 +29,7 @@ IDRIS on Jean-Zay and at ISPL mesocenter on Spirit) you can trigger the
 computation of a C-ESM-EP atlas based on one of the output types
 (Seasonal, TimeSeries, packed Output, or even Output on scratch for e.g.
 a TEST simulation). This works when using a libIGCM version from trunk
-with a release number \>= 1606. 
+with a release number \>= 1609. 
 
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices period, number and duration are tunable.
