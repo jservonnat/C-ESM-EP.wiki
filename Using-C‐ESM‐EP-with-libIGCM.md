@@ -74,7 +74,7 @@ section Post of the config.card, which can be set to :
 
 In same section: 
 
--   parameter `CesmepReferences` allows to set a reference simulation (rather than observation climatologies) and its period. The simulation must be an IGCM_OUT simulation with monthly outputs. The parameter value should be the full path for its outputs, up to the 'OUT' directory (i.e. 'Analyse' or 'Output') suffixed by the period to process; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content)
+-   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s) with monthly outputs. The parameter value should be a comma separated list of the full path for their outputs, up to the 'OUT' directory (i.e. 'Analyse' or 'Output') suffixed by the period to process; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing)
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
@@ -221,9 +221,10 @@ Example:
     #D- component, depending on settings.py)(defaults to FALSE)
     CesmepMail=TRUE
 
-    #D- Path for a reference simulation (up to segment OUT, and with a period suffix) 
+    #D- Paths for reference simulation(s) (up to segment OUT, and with a period suffix) 
+    #D- You can aso use value 'default'
     #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
-    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_2005
+    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1990_1999,default
 
 
 ### Re-running C-ESM-EP for a given period
