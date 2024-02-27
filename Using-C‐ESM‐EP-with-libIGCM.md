@@ -37,6 +37,8 @@ simulation. Slices period, number and duration are tunable.
 You just have to set one or more parameters in the simulation config.card. At IDRIS, you also have to go (once for all) through 
 an init phase.
 
+You can also run C-ESM-EP on a simulation that already ran; see [Using C-ESM-EP on a pre-existing simulation](#using-c-esm-ep-on-a-pre-existing-simulation)
+
 ## Basic use
 
 ### Init phase 
