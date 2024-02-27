@@ -226,8 +226,7 @@ Example:
     #D- Paths for reference simulation(s) (up to segment OUT, and with a period suffix) 
     #D- You can aso use value 'default'
     #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
-    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1990_1999,default
-
+    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/2015_2025,default
 
 ### Re-running C-ESM-EP for a given period
 You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
