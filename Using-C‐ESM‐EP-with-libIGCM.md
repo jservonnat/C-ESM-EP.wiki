@@ -17,6 +17,7 @@ The [Outputs](#outputs)
   * [Re-running C-ESM-EP](#re-running-c-esm-ep-for-a-given-period)
   * [Using C-ESM-EP on a pre-existing simulation](#using-c-esm-ep-on-a-pre-existing-simulation)
   * [For power users](#for-power-users)
+    * [Syntax of file libIGCM_post.param](#syntax-of-libigcm_postparam) 
 
 ### Pre-requisites :  
 -   some basic knowledege of C-ESM-EP (i.e. organization of a C-ESM-EP
@@ -157,7 +158,7 @@ parameter `CesmepComparison`. Its default value is `run_comparison`, which inclu
 The comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
 `ins_job` by editing file
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_post.param) 
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_postparam) 
 
 At that stage, you may also change component parameters in component
 directories in `$SUBMIT_DIR/cesemp_lite/`. 
@@ -194,7 +195,7 @@ With:
 -   on Spirit, `root=/scratchu/$user`
 
 You may change the cache location by editing file
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_post.param) 
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_postparam) 
 
 ### Example of config.card full content
 
