@@ -157,9 +157,7 @@ parameter `CesmepComparison`. Its default value is `run_comparison`, which inclu
 The comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
 `ins_job` by editing file
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param` (which fields are: Cesmep
-code location, comparison name, simulation start date, cache location,
-components list)
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_post.param) 
 
 At that stage, you may also change component parameters in component
 directories in `$SUBMIT_DIR/cesemp_lite/`. 
@@ -195,6 +193,8 @@ With:
 -   on Jean-Zay, `root=$SCRATCH`
 -   on Spirit, `root=/scratchu/$user`
 
+You may change the cache location by editing file
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-libigcm_post.param) 
 
 ### Example of config.card full content
 
@@ -255,3 +255,11 @@ running C-ESM-EP, and by symbolic links for some other files). If you
 wish to be able to modify such files for further customizing your run,
 just copy them in cesmep_lite/ and change them the way you like. This
 should occur after ins_job call and before submiting the simulation job.
+
+#### Syntax of file libIGCM_post.param
+This file (`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`) is read on each call of libIGCM_post.sh, so by default for each batch of output delivered by the simulation. Its content drives the corresponding C-ESM-EP run. Its fields are: 
+* Cesmep code location
+* comparison name
+* simulation start date
+* cache location
+* components list
