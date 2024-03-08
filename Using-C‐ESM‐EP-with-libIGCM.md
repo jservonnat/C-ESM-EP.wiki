@@ -195,7 +195,7 @@ With:
 -   on Spirit, `root=/scratchu/$user`
 
 You may change the cache location by editing file
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-file-libigcm_postparam) 
+`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-file-libigcm_postparam). However, this would disturb its automated cleaning by libIGCM house-keeping script(s). 
 
 ### Example of config.card full content
 
