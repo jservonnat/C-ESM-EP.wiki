@@ -16,7 +16,7 @@ The [Outputs](#outputs)
   * [Full list of settings](#example-of-configcard-full-content)
   * [Re-running C-ESM-EP](#re-running-c-esm-ep-for-a-given-period)
   * [Using C-ESM-EP on your pre-existing simulation](#using-c-esm-ep-on-your-pre-existing-simulation)
-  * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebody-s-simulation)
+  * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebodys-simulation)
   * [For power users](#for-power-users)
     * [Syntax of file libIGCM_post.param](#syntax-of-file-libigcm_postparam) 
 
