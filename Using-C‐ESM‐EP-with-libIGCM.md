@@ -77,10 +77,11 @@ section Post of the config.card, which can be set to :
 
 In same section: 
 
--   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s) with monthly outputs. The parameter value should be a comma separated list of the full path for their outputs, up to the 'OUT' directory (i.e. 'Analyse' or 'Output') suffixed by the period to process; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one.
+-   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s) with monthly outputs. The parameter value should be a comma separated list of the full path of their directory outputs, up to the e.g. TS_MO **suffixed by the period to process**; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one.
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
+-   parameter `CesmepInputFrequency` should be set to `daily` or `yearly` if C-ESM-EP has to use simulation outputs at that frequency
 
 Plot slices end at intervals regularly spaced by CesmepPeriod years (from simulation start year), and covers a duration of CesmepSlicesDuration (backward)
 
@@ -211,6 +212,9 @@ Example:
     #D- Tell where is C-ESM-EP source code (defaults to a center-dependant value)
     CesmepCode=/ccc/cont003/home/igcmg/igcmg/Tools/cesmep/
 
+    #D-If C-ESM-EP has to use daily or yearly simulation outputs, state it here.
+    CesmepInputFrequency=monthly  # 'monthly' also fits for for seasonal outputs
+
     #D- How many time slices in C-ESM-EP atlas (defaults to 8)
     CesmepSlices=4
 
@@ -227,7 +231,7 @@ Example:
     #D- Paths for reference simulation(s) (up to segment OUT, and with a period suffix) 
     #D- You can aso use value 'default'
     #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
-    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/2015_2025,default
+    CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/TS_MO/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/TS_MO/2015_2025,default
 
 ### Re-running C-ESM-EP for a given period
 You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
