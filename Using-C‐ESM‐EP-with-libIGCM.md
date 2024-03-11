@@ -253,8 +253,8 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 * running C-ESM-EP as described [just above](#re-running-c-esm-ep-for-a-given-period)
 
 ### Using C-ESM-EP on somebody's simulation
-If you have access, for someebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it by:
-* duplicating that configuration dir, adding Cesmep parameters to the config.card and then running `ins_job`
+If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it by:
+* duplicating that configuration dir, by adding Cesmep parameters to the config.card and then running `ins_job`
 * and then modifying manually file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to match the location of original simulation's output data
 
 ### For power users
