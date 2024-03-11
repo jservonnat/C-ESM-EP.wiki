@@ -15,7 +15,8 @@ The [Outputs](#outputs)
   * [CliMAF cache used](#climaf-cache-used)
   * [Full list of settings](#example-of-configcard-full-content)
   * [Re-running C-ESM-EP](#re-running-c-esm-ep-for-a-given-period)
-  * [Using C-ESM-EP on a pre-existing simulation](#using-c-esm-ep-on-a-pre-existing-simulation)
+  * [Using C-ESM-EP on your pre-existing simulation](#using-c-esm-ep-on-your-pre-existing-simulation)
+  * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebody-s-simulation)
   * [For power users](#for-power-users)
     * [Syntax of file libIGCM_post.param](#syntax-of-file-libigcm_postparam) 
 
@@ -244,12 +245,17 @@ You may change the reference simulation(s) by modifying file libIGCM_references.
 
 Also, after any first run of C-ESM-EP (either launched by a a post-processing or as explained just above), you can run it interactively as explained [in that page](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell#running-the-c-esm-ep-interactively). You may then wish to tune the last year of last atlas slice by modifying value of `data_end` in file `cesmep_lite/<comparison>/libIGCM_settings.py`
 
-### Using C-ESM-EP on a pre-existing simulation
+### Using C-ESM-EP on your pre-existing simulation
 You can install and run C-ESM-EP for a simulation which already ran, by :
 * making sure that the libIGCM release for your simulation is OK (see the [introduction](#introduction)) 
 * modifying it's config card as indicated above
 * running again `ins_job` (this will install the cesmep_lite directory and relevant setup files)
 * running C-ESM-EP as described [just above](#re-running-c-esm-ep-for-a-given-period)
+
+### Using C-ESM-EP on somebody's simulation
+If you have access, for someebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it by:
+* duplicating that configuration dir, adding Cesmep parameters to the config.card and then running `ins_job`
+* and then modifying manually file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to match the location of original simulation's output data
 
 ### For power users
 
