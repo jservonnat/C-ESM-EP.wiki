@@ -16,6 +16,7 @@ The [Outputs](#outputs)
   * [Full list of settings](#example-of-configcard-full-content)
   * [Re-running C-ESM-EP](#re-running-c-esm-ep-for-a-given-period)
   * [Using C-ESM-EP on your pre-existing simulation](#using-c-esm-ep-on-your-pre-existing-simulation)
+  * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebodys-simulation)
   * [For power users](#for-power-users)
     * [Syntax of file libIGCM_post.param](#syntax-of-file-libigcm_postparam) 
 
@@ -250,6 +251,13 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 * modifying it's config card as indicated above
 * running again `ins_job` (this will install the cesmep_lite directory and relevant setup files)
 * running C-ESM-EP as described [just above](#re-running-c-esm-ep-for-a-given-period)
+
+
+### Using C-ESM-EP on somebody's simulation
+If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it by:
+* duplicating that configuration dir: copy the config.card, add relevant Cesmep parameters, and run `ins_job`
+* and then modifying manually file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to match the location of original simulation's output data. See the comments at file end
+* going on as explained above [using libIGCM_post.sh](#re-running-c-esm-ep-for-a-given-period)
 
 
 ### For power users
