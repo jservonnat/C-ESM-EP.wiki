@@ -116,7 +116,7 @@ provided it allows to process a new time slice. You can also launch an atlas com
 manually, see [Re-running C-ESM-EP for a given period](#re-running-c-esm-ep-for-a-given-period)
 
 The end year of time slices are aligned
-with simulation start date and complies with values provided for parameters
+with simulation start date and comply with values provided for parameters
 `CesmepSlices` and `CesmepPeriod` (see example above)
 
 The account used for C-ESM-EP jobs is the one used by libIGCM for the
