@@ -263,14 +263,14 @@ If you have access, for somebody's simulation, to the configuration directory an
 
 Excerpt of libIGCM_fixed_settings.py:
 
-    Next three lines allow to process data that is not at the location
-    indicated by libIGCM. This is the case when creating a fake
-    simulation for processing the data of another simulation
-    Each segment of the data path which is not correct should be specified
+    # Next three lines allow to process data that is not at the location
+    # indicated by libIGCM. This is the case when creating a fake
+    # simulation for processing the data of another simulation
+    # Each segment of the data path which is not correct should be specified
     
-    DataPathRoot =   # e.g. /ccc/store/cont003/gen0826
-    DataPathLogin = 
-    DataPathExperimentName = 
+    # DataPathRoot =   # e.g. /ccc/store/cont003/gen0826
+    # DataPathLogin = 
+    # DataPathExperimentName = 
 
 
 
