@@ -110,7 +110,7 @@ when looking for outputs, see below)
 
 The atlas is computed each time a batch of output is available for the selected output type,
 provided it allows to process a new time slice. You can also launch an atlas computation 
-manually, see [here](#re-running-c-esm-ep-for-a-given-period)
+manually, see [Re-running C-ESM-EP for a given period](#re-running-c-esm-ep-for-a-given-period)
 
 The end year of time slices are aligned
 with simulation start date and complies with values provided for parameters
