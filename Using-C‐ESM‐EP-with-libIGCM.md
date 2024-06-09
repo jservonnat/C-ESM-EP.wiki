@@ -78,7 +78,7 @@ section Post of the config.card, which can be set to :
 
 In same section: 
 
--   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s) with monthly outputs. The parameter value should be a comma separated list of the full path of their directory outputs, up to the e.g. TS_MO **suffixed by the period to process**; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one.
+-   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s). The parameter value should be a comma separated list of the full path of their directory outputs, up to the e.g. TS_MO part, **suffixed by the period to process**; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one.
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
@@ -108,9 +108,11 @@ The C-ESM-EP comparison that is ran by default is `run_comparison` and, in direc
 that comparison name is further prefixed by your JobName (this matters
 when looking for outputs, see below)
 
-The atlas is
-computed each time a batch of output is available for the selected output type,
-provided it allows to process a new time slice. The end year of time slices are aligned
+The atlas is computed each time a batch of output is available for the selected output type,
+provided it allows to process a new time slice. You can also launch an atlas computation 
+manually, see [here](#re-running-c-esm-ep-for-a-given-period)
+
+The end year of time slices are aligned
 with simulation start date and complies with values provided for parameters
 `CesmepSlices` and `CesmepPeriod` (see example above)
 
