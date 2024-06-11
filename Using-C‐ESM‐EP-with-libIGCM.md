@@ -289,7 +289,9 @@ just copy them in cesmep_lite/ and change them the way you like. This
 should occur after ins_job call and before submiting the simulation job.
 
 #### Using an alternate CliMAF version
-At IDRIS and TGCC, the CliMAF version used is actually included in a docker or singularity container. If you want to use an alternate CliMAF version, you have to modify the value of PYTHONPATH in `cesmep_lite/file job_C-ESM-EP.sh` (which implies making a copy of that file, which is originally a symbolic link). Please select the relevant occurrence of PYTHONPATH for the machine you are running on.  On spirit, you would rather change file cesmep_lite/setenv_C-ESM-EP.sh, in order to add a prefix to PYTHONPATH just after the `load module` line
+At IDRIS and TGCC, the CliMAF version used is actually included in a docker or singularity container. If you want to use an alternate CliMAF version, you have to modify the value of `PYTHONPATH` in file `cesmep_lite/job_C-ESM-EP.sh` (which implies making a copy of that file, which is originally a symbolic link). Please select the relevant occurrence of `PYTHONPATH` for the machine you are running on.  
+
+On spirit, you would rather change file `cesmep_lite/setenv_C-ESM-EP.sh`, in order to add a prefix to `PYTHONPATH` just after the `load module` line
 
 #### Syntax of file libIGCM_post.param
 This file (`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`) is read on each call of libIGCM_post.sh, so by default for each batch of output delivered by the simulation. Its content drives the corresponding C-ESM-EP run. Its fields are: 
