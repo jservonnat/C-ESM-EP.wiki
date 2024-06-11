@@ -262,19 +262,20 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 ### Using C-ESM-EP on somebody's simulation
 If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it :
 * create a fake configuration dir where you copy the config.card, change it to add relevant Cesmep parameters (and the experiment name if you want), and run some `ins_job`. 
-* manually modify file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to match the location of the original simulation's output data. See the comments at file end, which are also reproduced below.
+* manually modify the three last lines of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to provide the ``root``, ``Login`` and ``ExperimentName`` segments of the match which match the location of the original simulation's output data. You will let untouched the similar values listed near the file top. See the comments at file end, which are also reproduced below.
 * and go on as explained above [using libIGCM_post.sh](#re-running-c-esm-ep-for-a-given-period)
 
 Excerpt of libIGCM_fixed_settings.py:
 
-    # Next three lines allow to process data that is not at the location
-    # indicated by libIGCM. This is the case when creating a fake
-    # simulation for processing the data of another simulation
+    # Next three lines will allow to build the simulation output data path. This 
+    # is needed when creating a fake simulation for computing an atlas, and e.g.
+    # the user or the project used when running ins_job for C-ESM-EP is not the 
+    # same as when running the simulation
     # Each segment of the data path which is not correct should be specified
     
     # DataPathRoot =   # e.g. '/ccc/store/cont003/gen0826'
-    # DataPathLogin =   # e.g.  'some_user_login'  
-    # DataPathExperimentName =    # needed if you changed w.r.t.the initial config.card
+    # DataPathLogin =   # e.g.  'user_login_showing_in_the_data_path'  
+    # DataPathExperimentName =    # needed only if you changed w.r.t.the initial config.card
 
 
 
