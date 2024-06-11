@@ -271,9 +271,9 @@ Excerpt of libIGCM_fixed_settings.py:
     # simulation for processing the data of another simulation
     # Each segment of the data path which is not correct should be specified
     
-    # DataPathRoot =   # e.g. /ccc/store/cont003/gen0826
-    # DataPathLogin = 
-    # DataPathExperimentName = 
+    # DataPathRoot =   # e.g. '/ccc/store/cont003/gen0826'
+    # DataPathLogin =   # e.g.  'some_user_login'  
+    # DataPathExperimentName =    # needed if you changed w.r.t.the initial config.card
 
 
 
