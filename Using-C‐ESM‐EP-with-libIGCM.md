@@ -18,6 +18,7 @@ The [Outputs](#outputs)
   * [Using C-ESM-EP on your pre-existing simulation](#using-c-esm-ep-on-your-pre-existing-simulation)
   * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebodys-simulation)
   * [For power users](#for-power-users)
+    * [Using an alternate CliMAF version](#using-an-alternate-climaf-version)
     * [Syntax of file libIGCM_post.param](#syntax-of-file-libigcm_postparam) 
 
 ### Pre-requisites :  
