@@ -267,11 +267,12 @@ If you have access, for somebody's simulation, to the configuration directory an
 
 Excerpt of libIGCM_fixed_settings.py:
 
-    # Next three lines will allow to build the simulation output data path. This 
+    # Next lines will allow to build the simulation output data path. This 
     # is needed when creating a fake simulation for computing an atlas, and e.g.
-    # the user or the project used when running ins_job for C-ESM-EP is not the 
-    # same as when running the simulation
-    # Each segment of the data path which is not correct should be specified
+    # the user or the project used when running ins_job for C-ESM-EP (which 
+    # shows above) is not the same as when running the simulation (which shows 
+    # in the data path)
+    # Each such parameter should be specified
     
     # DataPathRoot =   # e.g. '/ccc/store/cont003/gen0826'
     # DataPathLogin =   # e.g.  'user_login_showing_in_the_data_path'  
