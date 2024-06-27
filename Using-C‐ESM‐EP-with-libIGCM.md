@@ -19,7 +19,7 @@ The [Outputs](#outputs)
   * [Using C-ESM-EP on somebody's simulation](#using-c-esm-ep-on-somebodys-simulation)
   * [For power users](#for-power-users)
     * [Using an alternate CliMAF version](#using-an-alternate-climaf-version)
-    * [Using an alternate Container](#using-an-alternate-container
+    * [Using an alternate Container](#using-an-alternate-container)
     * [Syntax of file libIGCM_post.param](#syntax-of-file-libigcm_postparam) 
 
 ### Pre-requisites :  
@@ -297,9 +297,9 @@ At IDRIS and TGCC, the CliMAF version used is actually included in a docker or s
 On spirit, you would rather change file `cesmep_lite/setenv_C-ESM-EP.sh`, in order to add a prefix to `PYTHONPATH` just after the `load module` line
 
 #### Using an alternate container
-At TGCC, containers for running the C-ESM-EP are stored at `/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/`. When launching the C-ESM-EP using `libIGCM_post.sh`, you can use whatever alternate container located there by first setting `export CESMEP_CONTAINER=ipsl:some_other_container`. Default value is `ipsl:cesmep_container`. The list of available containers is the list of entries in subdirectory pcocc-rs/images/meta
+At TGCC, containers for running the C-ESM-EP are stored at `/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/`. When launching the C-ESM-EP using `libIGCM_post.sh`, you can use whatever alternate container located there by first setting `export CESMEP_CONTAINER=ipsl:some_other_container`. Default value is `ipsl:cesmep_container`. The list of available containers is the list of entries in subdirectory `pcocc-rs/images/meta`
 
-The containers repository location is set in job_C-ESM-EP.sh by `PCOCC_CONFIG_PATH=/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/.config/pcocc`, which leads to file `repositories.yaml` there. You may change this config path for using any other repository
+The containers repository location is set in `job_C-ESM-EP.sh` by `PCOCC_CONFIG_PATH=/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/.config/pcocc`, which leads to file `repositories.yaml` there. You may change this config path for using any other repository
 
 #### Syntax of file libIGCM_post.param
 This file (`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`) is read on each call of libIGCM_post.sh, so by default for each batch of output delivered by the simulation. Its content drives the corresponding C-ESM-EP run. Its fields are: 
