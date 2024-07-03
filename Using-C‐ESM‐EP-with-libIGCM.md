@@ -292,9 +292,7 @@ just copy them in cesmep_lite/ and change them the way you like. This
 should occur after ins_job call and before submiting the simulation job.
 
 #### Using an alternate CliMAF version
-At IDRIS and TGCC, the CliMAF version used is actually included in a docker or singularity container. If you want to use an alternate CliMAF version, you have to modify the value of `PYTHONPATH` in file `cesmep_lite/job_C-ESM-EP.sh` (which implies making a copy of that file, which is originally a symbolic link). Please select the relevant occurrence of `PYTHONPATH` for the machine you are running on.  
-
-On spirit, you would rather change file `cesmep_lite/setenv_C-ESM-EP.sh`, in order to add a prefix to `PYTHONPATH` just after the `load module` line
+The CliMAF version used by the C-ESM-EP is set in file `cesmep_lite/setenv_C-ESM-EP.sh`, in the section relevant for for each computing center. At TGCC and IDRIS, this occurs as a prefix of `PYTHONPATH`, and the default value is a version located in account `igcmg`. On Spirit, this occurs through a `load module` command, but you can also add a prefix to `PYTHONPATH` after that command
 
 #### Using an alternate container
 At TGCC, containers for running the C-ESM-EP are stored at `/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/`. When launching the C-ESM-EP using `libIGCM_post.sh`, you can use whatever alternate container located there by first setting `export CESMEP_CONTAINER=ipsl:some_other_container`. Default value is `ipsl:cesmep_container`. The list of available containers is the list of entries in subdirectory `pcocc-rs/images/meta`
