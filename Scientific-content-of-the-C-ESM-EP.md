@@ -26,7 +26,7 @@ Inversely, you can add an atlas to your comparison by copying the atlas director
 ------
 
 ### Start with the frontpage
-See [here the front page of the **standard comparison**](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
+See [here the front page of the **standard comparison**](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) for an example of use of the C-ESM-EP.
 
 _Send an e-mail to the contact ([bottom of the home page](https://github.com/jservonnat/C-ESM-EP/wiki)) if the page is not accessible._
 
@@ -40,7 +40,7 @@ First column is the climatology of the reference, and the other columns are the 
 
 Here is the description of the atmosphere atlases.
 
-***Atlas name on frontpage: [Atmosphere Surface - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
+***Atlas name on frontpage: [Atmosphere Surface - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/Atmosphere_Surface/atlas_Atmosphere_Surface_standard_comparison.html)***
 
 - Atlas directory: **Atmosphere_Surface**
 - **bias maps against a reference (first column: climatology of the reference)**:
@@ -64,12 +64,12 @@ Here is the description of the atmosphere atlases.
   * atmos_variables_list: python list of variables
   * atmos_variables: final python list used by the atlas; the loop creates dictionaries with one variable, one season from my_season, and adds additionnal project-dependant specifications to access the datasets
 
-***Atlas name on frontpage: [NH Polar St. Atmosphere Surface](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
+***Atlas name on frontpage: [NH Polar St. Atmosphere Surface](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_Surface/atlas_NH_Polar_Atmosphere_Surface_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Surface](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_Surface/atlas_SH_Polar_Atmosphere_Surface_standard_comparison.html)***
 - Atlas directories: **NH_Polar_Atmosphere_Surface** and **SH_Polar_Atmosphere_Surface**
 - Northern Hemisphere Polar Stereographic projection, annual mean, DJF and JJA
 - Instructions and variables are the same as **Atmosphere_Surface**
 
-***Atlas name on frontpage: [Atmosphere Standard press. lev. - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_StdPressLev/atlas_Atmosphere_StdPressLev_standard_comparison.html)***
+***Atlas name on frontpage: [Atmosphere Standard press. lev. - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_StdPressLev/atlas_Atmosphere_StdPressLev_standard_comparison.html)***
 - Atlas directory: **Atmosphere_StdPressLev**
 - Global Robinson projection, annual mean, DJF and JJA
 - Instructions are the same as **Atmosphere_Surface**
@@ -77,12 +77,12 @@ Here is the description of the atmosphere atlases.
   * zonal and meridional wind speed (ua, va) and temperature (ta)  on the column, at 850 and 200mb
   * Geopotential Height (zg) at 500mb
 
-***Atlas name on frontpage: [NH Polar St. Atmosphere Standard press. lev.](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_StdPressLev/atlas_NH_Polar_Atmosphere_StdPressLev_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Standard press. lev.](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_StdPressLev/atlas_SH_Polar_Atmosphere_StdPressLev_standard_comparison.html)***
+***Atlas name on frontpage: [NH Polar St. Atmosphere Standard press. lev.](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NH_Polar_Atmosphere_StdPressLev/atlas_NH_Polar_Atmosphere_StdPressLev_standard_comparison.html)*** and ***[SH Polar St. Atmosphere Standard press. lev.](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/SH_Polar_Atmosphere_StdPressLev/atlas_SH_Polar_Atmosphere_StdPressLev_standard_comparison.html)***
 - Atlas directory: **NH_Polar_Atmosphere_StdPressLev** and **SH_Polar_Atmosphere_StdPressLev**
 - Northern Hemisphere Polar Stereographic projection, annual mean, DJF and JJA
 - Instructions and variables are the same as **Atmosphere_StdPressLev**
 
-***Atlas name on frontpage: [Atmosphere Zonal mean - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_zonmean/atlas_Atmosphere_zonmean_standard_comparison.html)***
+***Atlas name on frontpage: [Atmosphere Zonal mean - seasonal](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/fabric/C-ESM-EP/standard_comparison_jservon/Atmosphere_zonmean/atlas_Atmosphere_zonmean_standard_comparison.html)***
 - Atlas directory: **Atmosphere_zonmean**
 - Zonal averages lat/pressure sections, annual mean, DJF and JJA
 - Instructions are the same as **Atmosphere_Surface**
@@ -94,7 +94,7 @@ Here is the description of the atmosphere atlases.
 ### Ocean: 4 atlases with the NEMO group
 The NEMO atlases are the result of a working group that specified the essential diagnostics to evaluate the ocean in a coupled model.
 
-**Atlas name on frontpage: [NEMO General Diagnostics](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_main/atlas_NEMO_main_standard_comparison.html):**
+**Atlas name on frontpage: [NEMO General Diagnostics](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_main/atlas_NEMO_main_standard_comparison.html):**
 - Atlas directory: **NEMO_main**
 - **Bias maps of surface variables**:
   * activated by the instruction **_do_ocean_2D_maps=True_**
@@ -127,7 +127,7 @@ The NEMO atlases are the result of a working group that specified the essential 
     * activated with **_do_seaice_annual_cycle=True_**
     * Northern and Southern Hemisphere separately
 
-**Atlas name on frontpage: [NEMO T - S @depth](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_depthlevels/atlas_NEMO_depthlevels_standard_comparison.html) :**
+**Atlas name on frontpage: [NEMO T - S @depth](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_depthlevels/atlas_NEMO_depthlevels_standard_comparison.html) :**
 - Atlas directory: **NEMO_depthlevels**
 - **Bias maps**:
   * switch on in parameter file with **_do_ocean_2D_maps=True_**
@@ -137,14 +137,14 @@ The NEMO atlases are the result of a working group that specified the essential 
   * **runs in parallel** with **do_parallel=True**
 
 
-**Atlas name on frontpage: [NEMO zonal means](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_zonmean/atlas_NEMO_zonmean_standard_comparison.html)**
+**Atlas name on frontpage: [NEMO zonal means](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_zonmean/atlas_NEMO_zonmean_standard_comparison.html)**
 - Atlas directory: **NEMO_zonmean**
 - **Zonal averages of 3D potential temperature (thetao) and salinity (so) per basin**
   - instruction **_do_ATLAS_ZONALMEAN_SLICES=True_**
   - lat/depth sections of zonal averages
   - method: uses the zo[var][basin] variables when available; if not, regrid the model both horizontally and vertically on WOA13 and uses the WOA13 land-sea mask and basins masks to compute the zonal averages ('cdo zonmean' on the model regridded on the regular grid of WOA13)
 
-**Atlas name on frontpage: [NEMO PISCES](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_PISCES/atlas_NEMO_PISCES_standard_comparison.html):**
+**Atlas name on frontpage: [NEMO PISCES](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/NEMO_PISCES/atlas_NEMO_PISCES_standard_comparison.html):**
 - Atlas directory: **NEMO_PISCES**
 - **Bias maps against WOA09**:
   - instruction **_do_biogeochemistry_2D_maps=True_**
@@ -159,7 +159,7 @@ The NEMO atlases are the result of a working group that specified the essential 
 ### Land Surfaces: ORCHIDEE group
 This atlas was born from consultations with the ORCHIDEE group.
 
-**Atlas name on frontpage: [ORCHIDEE](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ORCHIDEE/atlas_ORCHIDEE_standard_comparison.html)**
+**Atlas name on frontpage: [ORCHIDEE](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/ORCHIDEE/atlas_ORCHIDEE_standard_comparison.html)**
 
 - Atlas directory: **ORCHIDEE**
 - Three main thematics: **Water, energy and carbon budget**
@@ -200,7 +200,7 @@ This atlas was born from consultations with the ORCHIDEE group.
   - instruction **_do_ORCHIDEE_Carbon_Budget_climrefmodel_modelmodeldiff_maps=True_**: section with climatology of first simulation and model-model differencies
 
 ### ENSO CLIVAR diagnostics
-**Atlas name on frontpage: [ENSO CLIVAR diagnostics](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)**
+**Atlas name on frontpage: [ENSO CLIVAR diagnostics](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/ENSO/atlas_ENSO_standard_comparison.html)**
 
 This collection of diagnostics correspond to the recommandations of the CLIVAR group for the evaluation of ENSO.
 - Atlas directory: **ENSO**
@@ -223,7 +223,7 @@ This collection of diagnostics correspond to the recommandations of the CLIVAR g
 
 
 ### Turbulent Air-Sea Fluxes: Gainusa-Bogdan et al (2016) and Hotelling Test optional atlas:
-**Atlas name on frontpage: [Turbulent Air-Sea Fluxes (GB2015)](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html)**
+**Atlas name on frontpage: [Turbulent Air-Sea Fluxes (GB2015)](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/TurbulentAirSeaFluxes/atlas_TurbulentAirSeaFluxes_standard_comparison.html)**
 
 This atlas shows the maps from the paper Gainusa-Bogdan et al 2016 (see the paper for more details).
 We use an ensemble or reference observational datasets as the reference.
@@ -236,7 +236,7 @@ The maps show where the model is out of the range of the observational ensemble 
 - instruction **_do_Tropics_SFlux_maps=True_**: Tropical band (-30/30N), annual mean and seasonal
 
 ### Large scale Metrics: parallel coordinates with PCMDI metrics package
-**Atlas name on frontpage: [Parallel Coordinates - PMP PCMDI](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/ParallelCoordinates_Atmosphere/ParallelCoordinates_Atmosphere_standard_comparison.html)**
+**Atlas name on frontpage: [Parallel Coordinates - PMP PCMDI](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/ParallelCoordinates_Atmosphere/ParallelCoordinates_Atmosphere_standard_comparison.html)**
 - Atlas directory: **ParallelCoordinates_Atmosphere**
 
 We use the PMP (PCMDI Metrics Package) to compute a set of evaluation/performance metrics.
@@ -274,7 +274,7 @@ Metrics used for the tuning of the IPSL-CM6 model:
 
 
 ### Atlas Explorer
-**Atlas name on frontpage:  [Atlas Explorer](https://thredds-su.ipsl.fr/thredds/fileServer/IPSLFS/jservon/C-ESM-EP/standard_comparison_jservon/AtlasExplorer/atlas_AtlasExplorer_standard_comparison.html)**
+**Atlas name on frontpage:  [Atlas Explorer](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/AtlasExplorer/atlas_AtlasExplorer_standard_comparison.html)**
 
 - atlas directory: **AtlasExplorer**
 
