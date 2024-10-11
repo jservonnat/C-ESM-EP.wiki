@@ -108,13 +108,13 @@ If simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and Ces
 >
 >         Simulation
 >            Start
->	      |
+>             |
 >           1850+-+-+-+-+-+-+-+-1860+-+-+-+-+-+-+-+-1870+-+-+-+-+-+-+-+-1880+-+-+-+-+-+-+-+-1890
 >             | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 |
 >             |                   |                   |                   |                   |
->             |<--CesmepPeriod--->|<--CesmepPeriod--->|<--CesmepPeriod--->|<--CesmepPeriod--->|
+>             [<--CesmepPeriod--->[<--CesmepPeriod--->[<--CesmepPeriod--->[<--CesmepPeriod--->[
 >             |                   |                   |                   |                   |
->             |             |<Dur>|             |<Dur>|             |<Dur>|             |<Dur>|
+>             |             [<Dur>[             [<Dur>[             [<Dur>[             [<Dur>[
 >             |             +-+-+-+             +-+-+-+             +-+-+-+             +-+-+-+
 >             |             [Slice[             [Slice[             [Slice[             [Slice[
 >             +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
