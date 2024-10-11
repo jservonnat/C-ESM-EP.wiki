@@ -1,6 +1,6 @@
 ### Shortcuts 
 The full list of [config card Post section parameters](#example-of-configcard-full-content).   
-The [Outputs](#outputs)
+The [Outputs](#outputs).
 [Slices example](#slices-example)
 
 ###  Content
