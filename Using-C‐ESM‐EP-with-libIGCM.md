@@ -94,9 +94,13 @@ Plot slices end at intervals regularly spaced by CesmepPeriod years (from simula
 **Example** : if simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and CesmepSlicesDuration is 3Y, and if a simulation post-processing step has processed data ending at year 1880, two plots will show: [1868-1870] and [1878-1880]. No newer plot will show until a post-processing delivers data for 1890.
 
 > Simulation first year = 1850
+> 
 > CesmepPeriod = 10Y
+> 
 > CesmepSlicesDuration = 3Y  (Dur)
+> 
 > CesmepSlices = 2
+> 
 > First slice = [1857,1860[   (or [1857,1859])
 >
 >         Simulation
