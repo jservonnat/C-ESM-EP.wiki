@@ -1,11 +1,13 @@
 ### Shortcuts 
 The full list of [config card Post section parameters](#example-of-configcard-full-content).   
 The [Outputs](#outputs)
+[Slices example](#slices-example)
 
 ###  Content
 * [Basic use](#basic-use)
   * [Init phase](#init-phase)
   * [Settings](#settings)
+  * [Slices example](#slices-example)
   * [Simple config card example](#example-of-configcard-minimal-content-in-section-post)
   * [How it works](#how-it-works)
   * [Outputs](#outputs)
