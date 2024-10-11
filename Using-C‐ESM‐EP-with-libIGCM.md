@@ -93,6 +93,27 @@ Plot slices end at intervals regularly spaced by CesmepPeriod years (from simula
 
 **Example** : if simulation start date is 1850, CesmepSlices is 2, CesmepPeriod is 10Y and CesmepSlicesDuration is 3Y, and if a simulation post-processing step has processed data ending at year 1880, two plots will show: [1868-1870] and [1878-1880]. No newer plot will show until a post-processing delivers data for 1890.
 
+> Simulation first year = 1850
+> CesmepPeriod = 10Y
+> CesmepSlicesDuration = 3Y  (Dur)
+> CesmepSlices = 2
+> First slice = [1857,1860[   (or [1857,1859])
+>
+>         Simulation
+>            Start
+>	      |
+>           1850+-+-+-+-+-+-+-+-1860+-+-+-+-+-+-+-+-1870+-+-+-+-+-+-+-+-1880+-+-+-+-+-+-+-+-1890
+>             | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 | 1 2 3 4 5 6 7 8 9 |
+>             |                   |                   |                   |                   |
+>             |<--CesmepPeriod--->|<--CesmepPeriod--->|<--CesmepPeriod--->|<--CesmepPeriod--->|
+>             |                   |                   |                   |                   |
+>             |             |<Dur>|             |<Dur>|             |<Dur>|             |<Dur>|
+>             |             +-+-+-+             +-+-+-+             +-+-+-+             +-+-+-+
+>             |             [Slice[             [Slice[             [Slice[             [Slice[
+>             +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+
+
 Note : if CesmepPeriod is longer than the simulation duration, you won't get any plot, except if Cesmep = AtEnd
 
 ### Example of config.card minimal content (in section 'Post'):
@@ -242,7 +263,7 @@ Example:
     CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/TS_MO/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/TS_MO/2015_2025,default
 
 ### Re-running C-ESM-EP for a given period
-You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
+You can easily re-run C-ESM-EP by executing `$SUBMIT_DIR/cesmep_lite/libIGCM_post.sh <begin> <end> [<cesmep_component>]`. This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
 
 Parameters `begin` and `end` normally describe (in years) the data period which post-processing just occurred. The script diagnose which is the last time slice to show in atlas, namely the one which ends in the given period (based on simulation start date and `CesmepPeriod`) and will drive C-ESM-EP to show the requested number of slices, ending with that one. You may change CesmepPeriod, CesempSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
 
