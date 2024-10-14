@@ -251,7 +251,7 @@ Example:
     #D-If C-ESM-EP has to use daily or yearly simulation outputs, state it here.
     CesmepInputFrequency=monthly  # 'monthly' also fits for for seasonal outputs
 
-    #D- How many time slices in C-ESM-EP atlas (defaults to 8)
+    #D- How many time slices in C-ESM-EP atlas (defaults to 8, use 'max' for covering the whole simulation)
     CesmepSlices=4
 
     #D- Period of data slices in C-ESM-EP atlas (defaults to the period of the selected output type)
@@ -276,7 +276,9 @@ You can easily re-run C-ESM-EP by executing:
 
 This is the script that libIGCM calls at the end of the type of post-processing chosen (in config.card) to feed data to C-ESM-EP (or at the end of simulation for case `Cesmep=AtEnd`. It submits one job per component.
 
-Parameters `begin` and `end` normally describe (in years) the data period which post-processing just occurred. The script diagnose which is the last time slice to show in atlas, namely the one which ends in the given period (based on simulation start date and `CesmepPeriod`) and will drive C-ESM-EP to show the requested number of slices, ending with that one. You may change CesmepPeriod, CesempSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
+Parameters `begin` and `end` normally describe (in years) the data period which post-processing just occurred. The script diagnose which is the last time slice to show in atlas, namely the one which ends in the given period ([slice scheme here](#slices-example)); note that this slice may end before `end`. C-ESM-EP will show the requested number of slices, ending with that one. 
+
+You may change CesmepPeriod, CesempSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
 
 If you want to process only one C-ESM-EP component, you may pass its name as argument #3 
 
@@ -308,7 +310,7 @@ Excerpt of libIGCM_fixed_settings.py:
     # Each such parameter should be specified
     
     # DataPathRoot =   # e.g. '/ccc/store/cont003/gen0826'
-    # DataPathLogin =   # e.g.  'user_login_showing_in_the_data_path'  
+    # DataPathLogin =   # user login showing in the data path
     # DataPathJobName =    # needed only if you changed w.r.t.the initial config.card
 
 
