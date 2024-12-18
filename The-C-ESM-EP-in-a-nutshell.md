@@ -7,7 +7,7 @@ Start by copying the sources on your /home:
 On Spirit:
 you can simply copy the reference directory on Spirit, which is generally the most up-to-date:
 ```
-cd
+cd <some directory>
 mkdir C-ESM-EP
 cp -r /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
