@@ -1,19 +1,21 @@
 On this page you will find the basic steps to run the C-ESM-EP on Spirit or Irene for the first time. This also applies for running it at CNRM, except for a few specifics described at [[Running C-ESM-EP at CNRM | Specifics-for-using-C-ESM-EP-at-CNRM ]]
 
 ### Get the C-ESM-EP
-Start by cloning the sources on your /home:
+Start by copying the sources on your /home:
 
 
 On Spirit:
-```
-git clone https://github.com/jservonnat/C-ESM-EP.git
-```
-If you have issues with the git repo, you can simply copy the src directory on Spirit:
+you can simply copy the reference directory on Spirit, which is generally the most up-to-date:
 ```
 cd
 mkdir C-ESM-EP
 cp -r /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
+You may also clone the git repo, which version may be slightly behind the one above
+```
+git clone https://github.com/jservonnat/C-ESM-EP.git
+```
+
 On Irene, you just copy the sources:
 ```
 mkdir C-ESM-EP
@@ -27,6 +29,8 @@ In the script run_C-ESM-EP.py you will find a variable 'email' that you should s
 ### Run the standard_comparison
 Then run the standard_comparison comparison (provided as an example):
 ```
+cd C-ESM-EP
+source setenv_C-ESM-EP.sh
 python run_C-ESM-EP.py standard_comparison
 ```
 This will submit one job per available component/atlas in the standard_comparison directory.
