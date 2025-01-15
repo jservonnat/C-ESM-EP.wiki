@@ -2,8 +2,10 @@
 The full list of [config card Post section parameters](#example-of-configcard-full-content).   
 The [Outputs](#outputs).  
 The [slices example](#slices-example).
+The [news](news)
 
 ###  Content
+* [News](news) (in another page)
 * [Basic use](#basic-use)
   * [Init phase](#init-phase)
   * [Settings](#settings)
