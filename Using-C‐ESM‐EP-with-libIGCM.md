@@ -271,11 +271,11 @@ Example:
     #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
     CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/TS_MO/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/TS_MO/2015_2025,default
    
-    #D- Title for the atlas
+    #D- Title for the atlas. Default is NONE
     CesmepAtlasTitle="My brilliant title"
 
     #D- Path for the atlas (relative to $WORKDIR/C-ESM-EP or /scratchu/$LOGIN/C-ESM-EP. 
-    #D- The url accounts for it. Default is similar to simulation outputs tree
+    #D- The url accounts for it. Default is similar to simulation outputs tree; Default is NONE
     CesmepAtlasPath=atlases/my_last_atlas
   
     #D- Do we want to push the atlas to the http server for publishing it
