@@ -2,7 +2,7 @@
 The full list of [config card Post section parameters](#example-of-configcard-full-content).   
 The [Outputs](#outputs).  
 The [slices example](#slices-example).
-The [news](news)
+The [news](news).
 
 ###  Content
 * [News](news) (in another page)
