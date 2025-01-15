@@ -249,6 +249,7 @@ Example:
     CesmepCode=/ccc/cont003/home/igcmg/igcmg/Tools/cesmep/
 
     #D-If C-ESM-EP has to use daily or yearly simulation outputs, state it here.
+    #D- Value can also be "*" in order to cope with heterogeneous frequency among simulation components
     CesmepInputFrequency=monthly  # 'monthly' also fits for for seasonal outputs
 
     #D- How many time slices in C-ESM-EP atlas (defaults to 8, use 'max' for covering the whole simulation)
@@ -268,7 +269,19 @@ Example:
     #D- You can aso use value 'default'
     #D- Optional. Default is to use C-ESM-EP default observation dataset for each variable
     CesmepReferences=/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/historical/CM61-LR-hist-01/*/Analyse/TS_MO/1980_1989,/ccc/store/cont003/gencmip6/lurtont/IGCM_OUT/IPSLCM6/PROD/ssp245/CM61-LR-scen-ssp245-r6/ATM/Analyse/TS_MO/2015_2025,default
+   
+    #D- Title for the atlas
+    CesmepAtlasTitle="My brilliant title"
 
+    #D- Path for the atlas (relative to $WORKDIR/C-ESM-EP or /scratchu/$LOGIN/C-ESM-EP. 
+    #D- The url accounts for it. Default is similar to simulation outputs tree
+    CesmepAtlasPath=atlases/my_last_atlas
+  
+    #D- Do we want to push the atlas to the http server for publishing it
+    #D- Default is True
+    CesmepPublish=True
+
+  
 ### Re-running C-ESM-EP for a given period
 You can easily re-run C-ESM-EP by executing:  
 
