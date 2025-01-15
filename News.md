@@ -2,7 +2,7 @@ This page reports about new C-ESM-EP features, from newest to oldest. They apply
 
 **On 15 jan, 2025**
 
-With libIGCM:
+With libIGCM (version 1666 or 'above'):
 - new parameter `CesmepAtlasPath `allows to choose the output directory, relative to `$WORKDIR/C-ESM-EP` or `/scratchu/$LOGIN/C-ESM-EP`. The url is also modified accordingly
 
 - new parameter `CesmepAtlasTitle` allows to control the tile of the atlas pages
