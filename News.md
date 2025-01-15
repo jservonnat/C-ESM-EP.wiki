@@ -7,13 +7,15 @@ With libIGCM:
 
 - new parameter `CesmepAtlasTitle` allows to control the tile of the atlas pages
 
-- new parameter `CesmepPublish` allows to choose whether the atlas is copied to Thredds
+- new parameter `CesmepPublish` allows to choose whether the atlas is copied to Thredds. It is translated in variable `publish` in file `settings.py`
 
 - parameter `CesmepSlices` (the number of time slices shown) can have value 'max'
 
 - new parameter `CesmepInputFrequency` allows to choose the frequency of the simulation outputs to use (in case of ambiguity); it can also be a wildcard '*' when frequency is not homogeneous among simulation components outputs. The case with both ambiguity and heterogeneity is not handled.
 
 Comparison MyOwnDiag has been reworked to illustrate 2 ways of adding diagnostics
+
+File `settings.py` has a new parameter `publish` (see above)
 
 At HPC centers,
 - C-ESM-EP now uses a CLiMAF version from `~igcmg/Tools`
