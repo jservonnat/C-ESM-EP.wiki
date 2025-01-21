@@ -1,5 +1,13 @@
 This page reports about new C-ESM-EP features, from newest to oldest. They apply to versions of C-ESM-EP deployed at spirit (at `/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM`), TGCC and Idris (on `~igcmg/igcmg/Tools`)
 
+**On 21 jan, 2025**
+
+- libIGCM r1668 includes a fix for handling parameter `CesmepAtlasTitle`
+
+- when running ins_job for running C-ESM-EP on somebody else simulation, environment variables DataPathRoot and DataPathLogin are used for initalizing file libIGMC_fixed_settings.py (see full doc)
+
+- C-ESM-EP runs successfully again at Idris
+
 **On 15 jan, 2025**
 
 With libIGCM (version 1666 or 'above'):
