@@ -4,7 +4,7 @@ This page reports about new C-ESM-EP features, from newest to oldest. They apply
 
 - libIGCM r1668 includes a fix for handling parameter `CesmepAtlasTitle`
 
-- when running ins_job for running C-ESM-EP on somebody else simulation, environment variables DataPathRoot and DataPathLogin are used for initalizing file libIGMC_fixed_settings.py (see full doc)
+- when running `ins_job` for running C-ESM-EP on somebody else simulation, environment variables `DataPathRoot` and `DataPathLogin` are used for initalizing file libIGMC_fixed_settings.py (see full doc)
 
 - C-ESM-EP runs successfully again at Idris
 
