@@ -37,7 +37,7 @@ IDRIS on Jean-Zay and at ISPL mesocenter on Spirit) you can trigger the
 computation of a C-ESM-EP atlas based on one of the output types
 (Seasonal, TimeSeries, packed Output, or even Output on scratch for e.g.
 a TEST simulation). This works when using a libIGCM version from trunk
-with a release number \>= 1633. 
+with a release number \>= 1633. Some features described below needs r1668
 
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices period, number and duration are tunable.
@@ -311,8 +311,10 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 ### Using C-ESM-EP on somebody's simulation
 If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it :
 * create a fake configuration dir where you copy the config.card, change it to add relevant [Cesmep parameters](#example-of-configcard-full-content) (and the JobName if you want), and run some `ins_job`. 
-* manually modify the three last lines of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to provide the ``root``, ``Login`` and ``JobName`` value which match the corresponding segments of location of the original simulation's output data. You will let untouched the similar values listed near the file top. See the comments at file end, which are also reproduced below.
+* manually modify the three last lines of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to provide the `Root`, `Login` and `JobName` value which match the corresponding segments of location of the original simulation's output data. You will let untouched the similar values listed near the file top. See the comments at file end, which are also reproduced below.
 * and go on as explained above [using libIGCM_post.sh](#re-running-c-esm-ep-for-a-given-period)
+
+Alternatively, you can set adequately and export environment variables `DataPathRoot` and `DataPathLogin` before running ins_job
 
 Excerpt of libIGCM_fixed_settings.py:
 
