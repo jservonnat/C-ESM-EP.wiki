@@ -19,7 +19,7 @@ Atlas Explorer is an easy and flexible way to produce an html page showing clima
 [All you need to know about the scientific content (available atlases/diagnostics) of the C-ESM-EP: follow this link.](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP)
 
 ### Structure and content of the code of the C-ESM-EP
-[Everything you need to know about the default (v2) is here.](https://github.com/jservonnat/C-ESM-EP/wiki/NEW-C-ESM-EP-v2-code:-content-and-organization). For v1 (previous version), [it's here.](https://github.com/jservonnat/C-ESM-EP/wiki/C-ESM-EP-v1-code:-content-and-organization)
+[Everything you need to know is here.](https://github.com/jservonnat/C-ESM-EP/wiki/NEW-C-ESM-EP-v2-code:-content-and-organization).
 
 -----
 You will find here everything you need to know to run the C-ESM-EP.
