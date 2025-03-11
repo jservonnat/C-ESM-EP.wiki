@@ -38,19 +38,20 @@ This will submit one job per available component/atlas in the standard_compariso
 
 The script will return the url of the C-ESM-EP html frontpage:
 ```
-[...]
-component =  Monsoons
-2246587
-/home/fabric/users/jservon/C-ESM-EP
+jservon@spirit1:~/C-ESM-EP/11032025$ python run_C-ESM-EP.py standard_comparison AtlasExplorer/
 
--- The CliMAF ESM Evaluation Platform will be available here:
+  -- component =  AtlasExplorer
+param file =  /home/jservon/C-ESM-EP/11032025/standard_comparison/AtlasExplorer/params_AtlasExplorer.py
+diag_file =  /home/jservon/C-ESM-EP/11032025/standard_comparison/AtlasExplorer/diagnostics_AtlasExplorer.py
+-- See job in  standard_comparison/AtlasExplorer/job.in
+
+-- The CliMAF ESM Evaluation Platform atlas is available here:
 --
---   https://vesg.ipsl.upmc.fr/thredds/fileServer/IPSLFS/fabric/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html
+--   https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html
 --
 --
--- html file can be seen here:
--- /prodigfs/ipslfs/dods/fabric/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html
-fabric@ciclad-ng:~/users/jservon/C-ESM-EP>
+-- The html file is here:
+-- /thredds/ipsl/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html
 ```
 
 ### Just get the url
