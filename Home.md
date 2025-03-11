@@ -13,8 +13,6 @@ The **C-ESM-EP consists of a set of predefined – community validated (IPSL-CNR
 
 Atlas Explorer is an easy and flexible way to produce an html page showing climatologies and difference maps (with a reference) on a set of datasets (simulations, models, different periods…). The main goal of the Atlas Explorer is to provide the user with a set of predefined features to assess a variable (plotting parameters, default observational reference) while keeping a lot of control on the diagnostics from only one parameter file.
 
-The C-ESM-EP works on Ciclad and Curie (soon on Irene), and at CNRM.
-
 -----
 
 ### Scientific content of the C-ESM-EP
@@ -24,7 +22,7 @@ The C-ESM-EP works on Ciclad and Curie (soon on Irene), and at CNRM.
 [Everything you need to know about the default (v2) is here.](https://github.com/jservonnat/C-ESM-EP/wiki/NEW-C-ESM-EP-v2-code:-content-and-organization). For v1 (previous version), [it's here.](https://github.com/jservonnat/C-ESM-EP/wiki/C-ESM-EP-v1-code:-content-and-organization)
 
 -----
-You will find here everything you need to know to run the C-ESM-EP on **Ciclad and Curie and at CNRM**.
+You will find here everything you need to know to run the C-ESM-EP.
 And don't forget to **[subscribe to cesmep-users at lists.lsce.ipsl.fr ](https://lists.lsce.ipsl.fr/sympa/info/cesmep-users)**!
 
 ### How to use the C-ESM-EP
