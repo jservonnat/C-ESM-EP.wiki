@@ -1,10 +1,10 @@
-The C-ESM-EP works both on Ciclad and Curie.
+The C-ESM-EP works on Spirit, Irene, IDRIS and at CNRM.
 The C-ESM-EP uses a **setenv_C-ESM-EP.sh** script that sets your environment properly when running an atlas.
 
 However, you might need to check some other things (see below) to be sure that you can run the C-ESM-EP.
 
 ### Access to a web server
-On Ciclad, you need to have a space on the web (often known/refered to as 'dods') server. If you encounter this error:
+On Spirit, you need to have a space on the web (often known/refered to as 'thredds') server. If you encounter this error:
 ```
 [jmlod@ciclad-ng C-ESM-EP]$ python run_C-ESM-EP.py standard_comparison/
 Traceback (most recent call last):
@@ -20,7 +20,7 @@ OSError: [Errno 13] Permission denied: '/prodigfs/ipslfs/dods/jmlod'
 ```
 this means that you do not have a space on dods. Please contact the support of the IPSL mesocentre to ask for a space on dods (see the e-mail address meso-support in the prompt when you connect to ciclad). 
 
-On Curie you will automatically have access to the thredds.
+On Irene you will automatically have access to the thredds.
 
 ### source setenv_C-ESM-EP.sh
 If you have this error when running **set_available_period_ts_clim.py**:
