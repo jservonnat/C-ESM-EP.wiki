@@ -21,8 +21,6 @@ On Irene, you just copy the sources:
 mkdir C-ESM-EP
 cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep C-ESM-EP
 ```
-and also make sure that you have command `thredds_cp` in your PATH, and you have loaded a convenient `dfldatadir` module
-
 ### Set your e-mail in run_C-ESM-EP.py
 In the script run_C-ESM-EP.py you will find a variable 'email' that you should set to:
 - your e-mail if you want to receive a notification at the end of each job
