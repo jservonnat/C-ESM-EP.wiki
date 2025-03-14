@@ -5,11 +5,11 @@ Start by copying the sources on your /home:
 
 
 On Spirit:
-you can simply copy the reference directory on Spirit, which is generally the most up-to-date:
+you can simply copy the reference directory on Spirit, which is generally the most up-to-date (please note : cp **-rH**):
 ```
 cd <some directory>
 mkdir C-ESM-EP
-cp -r /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
+cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
 You may also clone the git repo, which version may be slightly behind the one above
 ```
