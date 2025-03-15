@@ -10,7 +10,8 @@ you can simply copy the reference directory on Spirit, which is generally the mo
 cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM <name_of_a_target_directory (e.g. C-ESM-EP)>
 ```
 The target directory will be created if needed.
-You may also clone the git repo, which version may be slightly behind the one above
+
+Another way is to clone the git repo, which version may be slightly behind the one above
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
