@@ -7,10 +7,9 @@ Start by copying the sources on your /home:
 On Spirit:
 you can simply copy the reference directory on Spirit, which is generally the most up-to-date (please note : cp **-rH**):
 ```
-cd <some directory>
-mkdir C-ESM-EP
-cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
+cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM <name_of_a_target_directory (e.g. C-ESM-EP)>
 ```
+The target directory will be created if needed.
 You may also clone the git repo, which version may be slightly behind the one above
 ```
 git clone https://github.com/jservonnat/C-ESM-EP.git
@@ -19,10 +18,12 @@ git clone https://github.com/jservonnat/C-ESM-EP.git
 On Irene, you just copy the sources:
 ```
 mkdir C-ESM-EP
-cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep C-ESM-EP
+cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep <name_of_a_target_directory (e.g. C-ESM-EP)>
 ```
-### Set your e-mail in run_C-ESM-EP.py
-In the script run_C-ESM-EP.py you will find a variable 'email' that you should set to:
+The target directory will be created if needed.
+
+### Set field `email` in file `settings.py` 
+Set it to:
 - your e-mail if you want to receive a notification at the end of each job
 - None if you want to deactivate it
 
