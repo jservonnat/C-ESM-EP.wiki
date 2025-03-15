@@ -18,7 +18,6 @@ git clone https://github.com/jservonnat/C-ESM-EP.git
 
 On Irene, you just copy the sources:
 ```
-mkdir C-ESM-EP
 cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep <name_of_a_target_directory (e.g. C-ESM-EP)>
 ```
 The target directory will be created if needed.
