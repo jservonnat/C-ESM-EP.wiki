@@ -7,9 +7,9 @@ Start by copying the sources on your /home:
 On Spirit:
 you can simply copy the reference directory on Spirit, which is generally the most up-to-date (please note : cp **-rH**):
 ```
-cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM <name_of_a_target_directory (e.g. C-ESM-EP)>
+cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
 ```
-The target directory will be created if needed.
+This will create (or update) directory C-ESM-EP.
 
 Another way is to clone the git repo, which version may be slightly behind the one above
 ```
@@ -18,9 +18,9 @@ git clone https://github.com/jservonnat/C-ESM-EP.git
 
 On Irene, you just copy the sources:
 ```
-cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep <name_of_a_target_directory (e.g. C-ESM-EP)>
+cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep C-ESM-EP
 ```
-The target directory will be created if needed.
+This will create (or update) directory C-ESM-EP.
 
 ### Set field `email` in file `settings.py` 
 Set it to:
