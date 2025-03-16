@@ -51,6 +51,10 @@ You can also run C-ESM-EP on a simulation that already ran; see [Using C-ESM-EP 
 
 ### Init phase 
 
+**On all centers** you have to make sure that you are allowed to write in the Thredds filespace.
+At IDRIS and TGCC please test it using command `thredds_cp`. On spirit, try `touch /thredds/ipsl/<username>`
+
+
 **At IDRIS** you must tell singularity where to find a relevant
 environment, by interactively issuing a few commands:
 
@@ -62,9 +66,6 @@ You must check using `idrcontmgr ls` that you have only one registered file; use
 
 This init phase should be done **only once by each user**. The paths above
 is correct at the time of writing but may have changed.
-
-**On all centers** you have also to make sure that you are allowed to use the Thredds.
-At IDRIS and TGCC please test it using command thredds_cp. On spirit, try `touch /thredds/ipsl/<username>`
 
 
 ### Settings:
