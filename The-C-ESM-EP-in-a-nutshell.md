@@ -4,7 +4,7 @@ On this page you will find the basic steps to run the C-ESM-EP on Spirit or Iren
 Start by copying the sources on your /home:
 
 
-On Spirit:
+**On Spirit**:
 you can simply copy the reference directory on Spirit, which is generally the most up-to-date (please note : cp **-rH**):
 ```
 cp -rH /net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM C-ESM-EP
@@ -16,11 +16,14 @@ Another way is to clone the git repo, which version may be slightly behind the o
 git clone https://github.com/jservonnat/C-ESM-EP.git
 ```
 
-On Irene, you just copy the sources:
+**On Irene**, you just copy the sources:
 ```
 cp -r /ccc/cont003/home/igcmg/igcmg/Tools/cesmep C-ESM-EP
 ```
-This will create (or update) directory C-ESM-EP.
+This will create (or update) directory C-ESM-EP. You may also have to set the data_project by a command like :
+```
+module switch dfldatadir/<data project>
+```
 
 ### Set field `email` in file `settings.py` 
 Set it to:
