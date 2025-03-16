@@ -18,8 +18,6 @@ ${path_to_your_cesmep_workdir}/C-ESM-EP/
        _Specify the datasets (simulations/models) you want to compare in this file (details [here](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-1:-datasets_setup.py-and-atlas-subdirectories) and even more details [here](https://github.com/jservonnat/C-ESM-EP/wiki/Building-my-comparison-part-2:-more-on-datasets_setup.py))_
      - **job_C-ESM-EP.sh**
        _Job script used by run_C-ESM-EP.py to submit the C-ESM-EP jobs (one per atlas)_
-     - **job_PMP_C-ESM-EP.sh**
-       _Same for the PMP jobs_
      - **and the standard atlas directories** ([see here the details on those atlas directories](https://github.com/jservonnat/C-ESM-EP/wiki/Scientific-content-of-the-C-ESM-EP))
    - **set_available_period_ts_clim.py**
      _Finds the available time periods for clim_period and ts_period once, which discards the automatic period manager for all the diagnostics that can be time consuming ([documentation here](https://github.com/jservonnat/C-ESM-EP/wiki/Find-ts_period-and-clim_period-once-(and-discard-period-manager-afterwards)))_
