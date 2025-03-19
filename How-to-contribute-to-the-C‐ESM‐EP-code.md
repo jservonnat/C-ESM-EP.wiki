@@ -1,8 +1,6 @@
-!!!!!EN DEVELOPPEMENT!!!!!
+### 1. Become a collaborator of the C-ESM-EP code: give your Github username to Jérôme (and he will add you as a collaborator)
 
-# 1. Become a collaborator of the C-ESM-EP code: give your Github username to Jérôme (and he will add you as a collaborator)
-
-# 2. Get the C-ESM-EP code:
+### 2. Get the C-ESM-EP code:
 - git clone git@github.com:jservonnat/C-ESM-EP.git git
 - cd git
 
@@ -13,7 +11,7 @@ Your branch is up to date with 'origin/master'.
 
 nothing to commit, working tree clean
 
-# 3. Create a new branch to develop your code:
+### 3. Create a new branch to develop your code:
 jservon@spirit1:~/C-ESM-EP/git$ git checkout -b my_developments
 Switched to a new branch 'my_developments'
 jservon@spirit1:~/C-ESM-EP/git$ git status
