@@ -3,12 +3,12 @@
 
 ### 2. Get the C-ESM-EP code:
 Create a working directory on your favorite server (Spirit, LSCE, etc. but not at TGCC) and clone the C-ESM-EP repo:
-'''
+```
 mkdir C-ESM-EP
 cd C-ESM-EP
 git clone git@github.com:jservonnat/C-ESM-EP.git git
 cd git
-'''
+```
 
 Check the current branch you are on:
 jservon@spirit1:~/C-ESM-EP/git$ git status
