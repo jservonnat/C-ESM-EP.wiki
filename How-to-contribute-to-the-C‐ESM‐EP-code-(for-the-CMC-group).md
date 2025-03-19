@@ -1,5 +1,5 @@
 ### 1. Become a collaborator of the C-ESM-EP code
-==> give your Github username to Jérôme (and he will add you as a collaborator)
+==> send your Github username to Jérôme by e-mail (and he will add you as a collaborator)
 
 ### 2. Get the C-ESM-EP code:
 - git clone git@github.com:jservonnat/C-ESM-EP.git git
