@@ -1,0 +1,82 @@
+Become a collaborator of the C-ESM-EP code:
+- invitation (ask Jerome)
+- request
+
+Get the C-ESM-EP code:
+- git clone https://github.com/jservonnat/C-ESM-EP.git git
+- cd git
+
+Check the current branch you are on:
+jservon@spirit1:~/C-ESM-EP/git$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+
+
+Create a new branch to develop your code:
+jservon@spirit1:~/C-ESM-EP/git$ git checkout -b my_developments
+Switched to a new branch 'my_developments'
+jservon@spirit1:~/C-ESM-EP/git$ git status
+On branch my_developments
+nothing to commit, working tree clean
+
+[Develop your code...]
+
+Add your developments to the branch:
+jservon@spirit1:~/C-ESM-EP/git$ git status
+On branch my_developments
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	dev_comparisons/
+
+nothing added to commit but untracked files present (use "git add" to track)
+jservon@spirit1:~/C-ESM-EP/git$ git add dev_comparisons/
+jservon@spirit1:~/C-ESM-EP/git$ git status
+On branch my_developments
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   dev_comparisons/dev_essentials_comparison/Essentials/diagnostics_Essentials.py
+	new file:   dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py
+	new file:   dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py
+	new file:   dev_comparisons/dev_essentials_comparison/datasets_setup.py
+
+jservon@spirit1:~/C-ESM-EP/git$ git add dev_comparisons/dev_essentials_comparison/Essentials/diagnostics_Essentials.py dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py dev_comparisons/dev_essentials_comparison/datasets_setup.py
+jservon@spirit1:~/C-ESM-EP/git$
+jservon@spirit1:~/C-ESM-EP/git$
+jservon@spirit1:~/C-ESM-EP/git$ git status
+On branch my_developments
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   dev_comparisons/dev_essentials_comparison/Essentials/diagnostics_Essentials.py
+	new file:   dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py
+	new file:   dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py
+	new file:   dev_comparisons/dev_essentials_comparison/datasets_setup.py
+
+
+Commit the changes you added:
+jservon@spirit1:~/C-ESM-EP/git$ git commit -am 'Added dev_comparisons directory and started Essentials atlas'
+[dev_jerome 9b76f9d] Added dev_comparisons directory and started Essentials atlas
+ Committer: jerome servonnat <jservon@espri-calcul-01.ipsl.fr>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 4 files changed, 1385 insertions(+)
+ create mode 100755 dev_comparisons/dev_essentials_comparison/Essentials/diagnostics_Essentials.py
+ create mode 100755 dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py
+ create mode 100755 dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py
+ create mode 100644 dev_comparisons/dev_essentials_comparison/datasets_setup.py
+
+
+Push your branch to the github repo:
+
+
+
