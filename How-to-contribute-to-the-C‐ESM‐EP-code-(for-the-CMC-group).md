@@ -11,22 +11,27 @@ cd git
 ```
 
 Check the current branch you are on:
+```
 jservon@spirit1:~/C-ESM-EP/git$ git status
 On branch master
 Your branch is up to date with 'origin/master'.
 
 nothing to commit, working tree clean
+```
 
 ### 3. Create a new branch to develop your code:
+```
 jservon@spirit1:~/C-ESM-EP/git$ git checkout -b my_developments
 Switched to a new branch 'my_developments'
 jservon@spirit1:~/C-ESM-EP/git$ git status
 On branch my_developments
 nothing to commit, working tree clean
+```
 
-[Develop your code...]
+### 4. Develop your code...
 
-# 4. Add your developments to the branch with **git add**:
+### 5. Add your developments to the branch with **git add**:
+```
 jservon@spirit1:~/C-ESM-EP/git$ git status
 On branch my_developments
 Untracked files:
@@ -55,9 +60,11 @@ Changes to be committed:
 	new file:   dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py
 	new file:   dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py
 	new file:   dev_comparisons/dev_essentials_comparison/datasets_setup.py
+```
 
 
-# 5. Commit the changes you added:
+### 6. Commit the changes you added:
+```
 jservon@spirit1:~/C-ESM-EP/git$ git commit -am 'Added dev_comparisons directory and started Essentials atlas'
 [dev_jerome 9b76f9d] Added dev_comparisons directory and started Essentials atlas
  Committer: jerome servonnat <jservon@espri-calcul-01.ipsl.fr>
@@ -77,21 +84,27 @@ After doing this, you may fix the identity used for this commit with:
  create mode 100755 dev_comparisons/dev_essentials_comparison/Essentials/params_Essentials.py
  create mode 100755 dev_comparisons/dev_essentials_comparison/MainTimeSeries/params_MainTimeSeries.py
  create mode 100644 dev_comparisons/dev_essentials_comparison/datasets_setup.py
+```
 
 
-# 6. Push your branch to the github repo:
+### 7. Push your branch to the github repo:
 
+```
 git push -u origin HEAD:jerome_developments
+```
 
 If you have a pb like this one:
+```
 jservon@spirit1:~/C-ESM-EP/git$ git push -u origin HEAD:jerome_developments
 Username for 'https://github.com': jservonnat
 Password for 'https://jservonnat@github.com':
 remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for 'https://github.com/jservonnat/C-ESM-EP.git/'
-
+```
 try:
+```
 git remote set-url origin git@github.com:jservonnat/C-ESM-EP.git
+```
 
 
