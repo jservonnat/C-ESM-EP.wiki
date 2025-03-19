@@ -79,6 +79,17 @@ After doing this, you may fix the identity used for this commit with:
 
 
 Push your branch to the github repo:
+git push -u origin HEAD:jerome_developments
 
+If you have a pb like this one:
+jservon@spirit1:~/C-ESM-EP/git$ git push -u origin HEAD:jerome_developments
+Username for 'https://github.com': jservonnat
+Password for 'https://jservonnat@github.com':
+remote: Support for password authentication was removed on August 13, 2021.
+remote: Please see https://docs.github.com/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
+fatal: Authentication failed for 'https://github.com/jservonnat/C-ESM-EP.git/'
+
+try:
+git remote set-url origin git@github.com:jservonnat/C-ESM-EP.git
 
 
