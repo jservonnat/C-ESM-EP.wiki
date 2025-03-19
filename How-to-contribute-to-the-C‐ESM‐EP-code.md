@@ -1,13 +1,8 @@
 !!!!!EN DEVELOPPEMENT!!!!!
 
-Become a collaborator of the C-ESM-EP code:
-- invitation (ask Jerome)
-- request
+# 1. Become a collaborator of the C-ESM-EP code: give your Github username to Jérôme (and he will add you as a collaborator)
 
-Add ssh key?
-
-
-Get the C-ESM-EP code:
+# 2. Get the C-ESM-EP code:
 - git clone git@github.com:jservonnat/C-ESM-EP.git git
 - cd git
 
@@ -18,8 +13,7 @@ Your branch is up to date with 'origin/master'.
 
 nothing to commit, working tree clean
 
-
-Create a new branch to develop your code:
+# 3. Create a new branch to develop your code:
 jservon@spirit1:~/C-ESM-EP/git$ git checkout -b my_developments
 Switched to a new branch 'my_developments'
 jservon@spirit1:~/C-ESM-EP/git$ git status
@@ -28,7 +22,7 @@ nothing to commit, working tree clean
 
 [Develop your code...]
 
-Add your developments to the branch:
+# 4. Add your developments to the branch with **git add**:
 jservon@spirit1:~/C-ESM-EP/git$ git status
 On branch my_developments
 Untracked files:
@@ -59,7 +53,7 @@ Changes to be committed:
 	new file:   dev_comparisons/dev_essentials_comparison/datasets_setup.py
 
 
-Commit the changes you added:
+# 5. Commit the changes you added:
 jservon@spirit1:~/C-ESM-EP/git$ git commit -am 'Added dev_comparisons directory and started Essentials atlas'
 [dev_jerome 9b76f9d] Added dev_comparisons directory and started Essentials atlas
  Committer: jerome servonnat <jservon@espri-calcul-01.ipsl.fr>
@@ -81,7 +75,8 @@ After doing this, you may fix the identity used for this commit with:
  create mode 100644 dev_comparisons/dev_essentials_comparison/datasets_setup.py
 
 
-Push your branch to the github repo:
+# 6. Push your branch to the github repo:
+
 git push -u origin HEAD:jerome_developments
 
 If you have a pb like this one:
