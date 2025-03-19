@@ -8,7 +8,7 @@ Add ssh key?
 
 
 Get the C-ESM-EP code:
-- git clone https://github.com/jservonnat/C-ESM-EP.git git
+- git clone git@github.com:jservonnat/C-ESM-EP.git git
 - cd git
 
 Check the current branch you are on:
