@@ -87,15 +87,15 @@ After doing this, you may fix the identity used for this commit with:
 ```
 
 
-### 7. Push your branch to the github repo:
+### 7. Push your branch to the github repo; use a branch name that will be easily identified (here: JS_my_developments)
 
 ```
-git push -u origin HEAD:jerome_developments
+git push -u origin HEAD:JS_my_developments
 ```
 
 If you have a pb like this one:
 ```
-jservon@spirit1:~/C-ESM-EP/git$ git push -u origin HEAD:jerome_developments
+jservon@spirit1:~/C-ESM-EP/git$ git push -u origin HEAD:JS_my_developments
 Username for 'https://github.com': jservonnat
 Password for 'https://jservonnat@github.com':
 remote: Support for password authentication was removed on August 13, 2021.
@@ -107,4 +107,9 @@ try:
 git remote set-url origin git@github.com:jservonnat/C-ESM-EP.git
 ```
 
+### 8. Request for a merge
+- Go to C-ESM-EP Github > Code > Branches
+- Select your branch and push the 'pull request' as much as possible => you will be blocked before the merge (only Jérôme can merge).
+- tell Jérôme that you are ready to merge (provide the branch name)
 
+Well done!
