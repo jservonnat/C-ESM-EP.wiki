@@ -9,6 +9,11 @@
 **You can run C-ESM-EP on a libIGCM simulation**, either during the run post-processing or afterwards; this works at TGCC, IDRIS and spirit; see [Running the C-ESM-EP with libIGCM](Using-C%E2%80%90ESM%E2%80%90EP-with-libIGCM)
 
 -----
+## C-ESM-EP 4 CMIP7: the 2025 spring coding party
+- Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
+- **[How to contribute with new diagnostics and more for the C-ESM-EP]**(https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))
+-----
+
 The **C-ESM-EP consists of a set of predefined – community validated (IPSL-CNRM-CERFACS) set of evaluation diagnostics by component/thematic** ([follow this link to see the standard comparison as example](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html)) that can be run typically on a set of climate model simulations during the development phase of an ESM. It provides an efficient way to systematically compare results of different simulations while benefiting from the mechanisms of Atlas Explorer to finess the analysis (choosing the periods for a set of diagnostics, controlling the plot parameters…). The result is a front html page with links to the html pages of the atlases of the different components/thematics.
 
 Atlas Explorer is an easy and flexible way to produce an html page showing climatologies and difference maps (with a reference) on a set of datasets (simulations, models, different periods…). The main goal of the Atlas Explorer is to provide the user with a set of predefined features to assess a variable (plotting parameters, default observational reference) while keeping a lot of control on the diagnostics from only one parameter file.
