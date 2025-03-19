@@ -4,6 +4,9 @@ Become a collaborator of the C-ESM-EP code:
 - invitation (ask Jerome)
 - request
 
+Add ssh key?
+
+
 Get the C-ESM-EP code:
 - git clone https://github.com/jservonnat/C-ESM-EP.git git
 - cd git
