@@ -61,13 +61,17 @@ Looping on the models is actually not mandatory but it is one of the interests o
 ### Adding your own script
 CliMAF offers an easy way to plug your own script of diagnostic/plot if the existing CliMAF operators/functions do not cover your needs.
 
-**!! Example missing!!**
-
 You can plug any script (i.e. make a CliMAF operator of it) with ‘cscript’ if this script verifies the following constraints:
 - You can execute it in one command line taking arguments
 - The name of the input netcdf and the output netcdf file or figure have to be explicitely part of the script arguments
 (see the **[cscript documentation](http://climaf.readthedocs.io/en/latest/functions_processing.html?highlight=cscript)** for more details: )
 
+Examples of scripts ready to be plugged with cscript in CliMAF (i.e. the C-ESM-EP):
+```
+python myscript.py input.nc output.nc #[and optional arguments if needed]
+Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
+# And this works for ANY LANGUAGE as long as you can execute the script as above
+```
 The advantages of plugging your script are (notably):
 - using the climaf cache
 - be fully part of the workflow (better in terms of coding
