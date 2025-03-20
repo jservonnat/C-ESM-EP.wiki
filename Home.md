@@ -13,7 +13,8 @@
 - Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
 - [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 - [How to add new variables to an existing atlas?](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))
-- **[How to contribute on GitHub with new diagnostics and more for the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))**
+- [Adding my own diagnostic / script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP_v2)
+- [How to contribute on GitHub with new diagnostics and more for the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))
 -----
 
 The **C-ESM-EP consists of a set of predefined – community validated (IPSL-CNRM-CERFACS) set of evaluation diagnostics by component/thematic** ([follow this link to see the standard comparison as example](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html)) that can be run typically on a set of climate model simulations during the development phase of an ESM. It provides an efficient way to systematically compare results of different simulations while benefiting from the mechanisms of Atlas Explorer to finess the analysis (choosing the periods for a set of diagnostics, controlling the plot parameters…). The result is a front html page with links to the html pages of the atlases of the different components/thematics.
