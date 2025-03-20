@@ -2,8 +2,8 @@ The C-ESM-EP offers the possibility to add your own personal diagnostic (either 
 
 This way you can create your own html atlas that fits your personal needs, taking advantage of the C-ESM-EP framework (looping on datasets, easy pre-treatments, building an html page…).
 
-### The minimum you need to do to add your own diagnostic in C-ESM-EP_v2
-In C-ESM-EP_v2, you have an example of a simple diagnostic (using CliMAF) in standard_comparison/MyOwnDiag. **We will use MyOwnDiag as an illustration**.
+### The minimum you need to do to add your own diagnostic in C-ESM-EP
+In C-ESM-EP, you have an example of a simple diagnostic (using CliMAF) in standard_comparison/MyOwnDiag. **We will use MyOwnDiag as an illustration**.
 
 To build a new atlas (new html page), you need to go through the following steps:
 - In your comparison directory (say, toy_comparison), create a new subdirectory for your atlas (ex: **AtlasEx** in standard_comparison in C-ESM-EP_v2) using standard_comparison/MyOwnDiag as a basis. Copy MyOwnDiag to create your own atlas with an explicit name (i.e. NorthAtlanticConvection, SST_SSS_MLD...) or you use MyOwnDiag as it is (as we will do here). The role of the atlas directory is two-fold:
