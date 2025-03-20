@@ -65,11 +65,17 @@ You can plug any script (i.e. make a CliMAF operator of it) with ‘cscript’ i
 - You can execute it in one command line taking arguments
 - The name of the input netcdf and the output netcdf file or figure have to be explicitely part of the script arguments
 (see the **[cscript documentation](http://climaf.readthedocs.io/en/latest/functions_processing.html?highlight=cscript)** for more details: )
+- **note that each input file must contain only one variable; if you need more than one variable, provide one file per variable**
 
 Examples of scripts ready to be plugged with cscript in CliMAF (i.e. the C-ESM-EP):
 ```
+# - Python
 python myscript.py input.nc output.nc #[and optional arguments if needed]
+# - R
 Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
+# - With two variables as input
+python myscript2variables.py input_var1.nc input_var2.nc output.nc #[and optional arguments if needed]
+
 # And this works for ANY LANGUAGE as long as you can execute the script as above
 ```
 The advantages of plugging your script are (notably):
