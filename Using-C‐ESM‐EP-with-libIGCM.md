@@ -244,8 +244,14 @@ Example:
     #D- This defines the atlas period, except case TRUE (defaults to FALSE)
     Cesmep=TRUE
 
-    #D- Name of C-ESM-EP 'comparison' to run (defaults to run_comparison)
+    #D- Name of C-ESM-EP 'comparison' to run (defaults to run_comparison). Can be either a 
+    #D- path relative to the C-ESM-EP code root dir, or any absolute path. If it is a basename
+    #D- some filtering of components w.r.t. simulation activated physical component will occur 
     CesmepComparison=run_comparison
+    # CesmepComparison=standard_comparison              # Filtering of components will occur
+    # CesmepComparison=dev_comparisons/MyDevComparison  # No filtering of components. Searched in dir CesmepCode
+    # CesmepComparison=~/cesmep/inca_comparison         # No filtering of components. Explicit path
+
 
     #D- Tell where is C-ESM-EP source code (defaults to a center-dependant value)
     CesmepCode=/ccc/cont003/home/igcmg/igcmg/Tools/cesmep/
@@ -276,8 +282,11 @@ Example:
     CesmepAtlasTitle="My brilliant title"
 
     #D- Path for the atlas (relative to $WORKDIR/C-ESM-EP or /scratchu/$LOGIN/C-ESM-EP. 
-    #D- The url accounts for it. Default is similar to simulation outputs tree; Default is NONE
-    CesmepAtlasPath=atlases/my_last_atlas
+    #D- The url accounts for it. 
+    CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas.html  # Explicit filename
+    CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas       # Same ressult
+    CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/            # Filename will be based on comparison name ans simulation name
+
   
     #D- Do we want to push the atlas to the http server for publishing it
     #D- Default is True
