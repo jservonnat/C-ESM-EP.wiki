@@ -12,6 +12,8 @@ This page reports about new C-ESM-EP features, from newest to oldest. They apply
     * CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas       # Same ressult
     * CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/            # Filename will be based on comparison name
 
+- a bug with zonal means has been fixed
+
 
 **On 21 jan, 2025**
 
