@@ -8,9 +8,9 @@ This page reports about new C-ESM-EP features, from newest to oldest. They apply
     * `CesmepComparison=~/cesmep/inca_comparison`         # No filtering of components
 
 - config.card's parameter `CesmepAtlasPath` allows to set both the atlas path (relative to $WORKDIR/C-ESM-EP or /scratchu/$LOGIN/C-ESM-EP) and (optionally) the atlas filename (suffix .html is optional). Examples :
-    * CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas.html  # Explicit filename
-    * CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas       # Same ressult
-    * CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/            # Filename will be based on comparison name
+    * `CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas.html ` # Explicit filename
+    * `CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas `      # Same ressult
+    * `CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/`            # Filename will be based on comparison name
 
 - a bug with zonal means has been fixed
 
