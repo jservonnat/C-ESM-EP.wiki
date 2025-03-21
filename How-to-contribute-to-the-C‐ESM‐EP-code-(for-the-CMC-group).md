@@ -28,7 +28,12 @@ On branch my_developments
 nothing to commit, working tree clean
 ```
 
-### 4. Develop your code...
+### 4. Develop and test your code...
+
+At that stage, if you use libIGCM for running C-ESM-EP, you will set 
+`CesmepCode` to the location of your C-ESM-EP code tree, and you can set `CesmepComparison` 
+either to a path relative to CesmepCode, or to an absolute path to any location.
+
 
 ### 5. Add your developments to the branch with **git add**:
 ```
