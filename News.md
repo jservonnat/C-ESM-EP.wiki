@@ -1,5 +1,13 @@
 This page reports about new C-ESM-EP features, from newest to oldest. They apply to versions of C-ESM-EP deployed at spirit (at `/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM`), TGCC and Idris (on `~igcmg/igcmg/Tools`)
 
+**On 21 march, 2025
+
+- Ease development (with libIGCM) : the comparison directory indicated by config.card's parameter `CesmepComparison` can be either a path relative to the C-ESM-EP code root dir, or any absolute path. If it does NOT contains a /, which means that the comparison is at the root of C-ESM-EP code directory, then the components of the comparison are used only if they make sense with respect to the list of physical components of the simulation (this is based on a table using components names). Examples: 
+* CesmepComparison=standard_comparison              # Filtering of components will occur
+* CesmepComparison=dev_comparisons/MyDevComparison  # No filtering of components. Searched in dir CesmepCode
+* CesmepComparison=~/cesmep/inca_comparison         # No filtering of components
+
+
 **On 21 jan, 2025**
 
 - libIGCM r1668 includes a fix for handling parameter `CesmepAtlasTitle`
