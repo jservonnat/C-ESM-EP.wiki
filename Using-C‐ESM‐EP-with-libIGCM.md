@@ -193,12 +193,14 @@ parameter `CesmepComparison`. Its default value is `run_comparison`, which inclu
  a limited number of components, and does not fit for an Orchidee Offline run (please
  use `standard_comparison` for that)
 
-The comparison 'components' are activated based on the simulation
+If `CesmepComparison` is a basename, the comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
 `ins_job` by editing file
 `$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-file-libigcm_postparam) 
 
-At that stage, you may also change component parameters in component
+If `CesmepComparison` is not a basename, all its components are activated
+
+After running `ins_job`, you may change component parameters in component
 directories in `$SUBMIT_DIR/cesemp_lite/`. 
 
 Additionally, you may also make changes to
@@ -284,8 +286,8 @@ Example:
     #D- Path for the atlas (relative to $WORKDIR/C-ESM-EP or /scratchu/$LOGIN/C-ESM-EP. 
     #D- The url accounts for it. 
     CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas.html  # Explicit filename
-    CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas       # Same ressult
-    CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/            # Filename will be based on comparison name ans simulation name
+    # CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/atlas       # Same ressult
+    # CesmepAtlasPath=MyAtlases/INCA_Atlases/MySimu/            # Filename will be based on comparison name ans simulation name
 
   
     #D- Do we want to push the atlas to the http server for publishing it
