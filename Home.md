@@ -11,10 +11,10 @@
 -----
 ## C-ESM-EP 4 CMIP7: the 2025 spring coding party
 - Get started with the page **[The C-ESM-EP in a nutshell](https://github.com/jservonnat/C-ESM-EP/wiki/The-C-ESM-EP-in-a-nutshell)**.
+- [How to contribute on GitHub with new diagnostics and more for the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))
 - [I want to use the C-ESM-EP on my own datasets, how can I do it?](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-datasets-to-the-C-ESM-EP:-simulations-or-references)
 - [How to add new variables to an existing atlas?](https://github.com/jservonnat/C-ESM-EP/wiki/Adding-new-variables-to-an-existing-atlas-(based-on-Atlas-Explorer))
 - [Adding my own diagnostic / script to the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP)
-- [How to contribute on GitHub with new diagnostics and more for the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))
 
 And if you didn't find the answers you need:
 - scroll down the page to see if it's there
