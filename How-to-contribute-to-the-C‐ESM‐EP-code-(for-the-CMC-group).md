@@ -34,6 +34,20 @@ At that stage, if you use libIGCM for running C-ESM-EP, you will set
 `CesmepCode` to the location of your C-ESM-EP code tree, and you can set `CesmepComparison` 
 either to a path relative to CesmepCode, or to an absolute path to any location.
 
+#### 4.1 Create your own comparison to develop your atlas in dev_comparisons
+```
+# - Copy standard_comparison in dev_comparisons
+cp -r standard_comparison dev_comparisons
+# - Rename it with a name that will make sense in the context of sharing the code with everybody
+# --> ex: JD_PISCES_comparison (for the development made by Julie Deshayes on PISCES atlases)
+# --> !! avoid 'my_comparison' (or at least add your initials
+cd dev_comparisons
+mv standard_comparison JD_PISCES_comparison
+```
+
+#### 4.2 Remove all the directories you don't need in your comparison
+
+#### 4.3 Develop your own atlas...  
 
 ### 5. Add your developments to the branch with **git add**:
 ```
