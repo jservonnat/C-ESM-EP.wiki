@@ -47,7 +47,20 @@ mv standard_comparison JD_PISCES_comparison
 
 #### 4.2 Remove all the directories you don't need in your comparison
 
-#### 4.3 Develop your own atlas...  
+#### 4.3 Develop your own atlas "YourAtlas"
+a. Create your own YourAtlas directory ((see the documentation here)[https://github.com/jservonnat/C-ESM-EP/wiki/Add-your-own-diagnostic-to-the-C-ESM-EP]).
+b. Put all your modifications/developments in params_YourAtlas.py and diagnostics_YourAtlas.py in the YourAtlas directory, including the needed:
+- calias
+- derive
+- project
+- custom_plot_params
+- custom_obs_dict
+- etc.
+
+Jérôme and Stéphane will eventually add the relevant parts to the main C-ESM-EP and CliMAF code (calias, derive, etc.).
+
+
+#### 4.4 And test your code before pushing   
 
 ### 5. Add your developments to the branch with **git add**:
 ```
