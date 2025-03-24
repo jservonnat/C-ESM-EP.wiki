@@ -17,7 +17,7 @@
 - [How to contribute on GitHub with new diagnostics and more for the C-ESM-EP](https://github.com/jservonnat/C-ESM-EP/wiki/How-to-contribute-to-the-C%E2%80%90ESM%E2%80%90EP-code-(for-the-CMC-group))
 
 And if you didn't find the answers you need:
-- scroll down the page to see if it can be there
+- scroll down the page to see if it's there
 - send your question to Jerome by e-mail with **[C-ESM-EP 4 CMIP7]** in the title
 -----
 
