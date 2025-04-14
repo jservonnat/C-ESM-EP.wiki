@@ -122,7 +122,7 @@ cscript('myRscript', 'Rscript --vanilla myRscript.R ${in} ${out}')
 ```
 The new myRscript operator works the same way as the example using Python above
 
-**And this works for ANY LANGUAGE as long as you can execute the script as above**
+**And this works for ANY LANGUAGE as long as you can execute the script in one command line as above**
 
 The advantages of plugging your script are (notably):
 - using the climaf cache
