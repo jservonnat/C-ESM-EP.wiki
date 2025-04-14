@@ -104,7 +104,8 @@ If you have an error at the execution of your script when using the new operator
 - set safe_mode=False in your params_XXXX.py file
 - run the C-ESM-EP so it stops at the execution of your script
 - see what's in the last.out file: it should show the error AND the command line (at the bottom) that CliMAF (i.e. the C-ESM-EP) executed to run your script, with the arguments it provided.
-==> Take the full command line and execute it in your terminal:
+
+Take the full command line and execute it in your terminal:
 - first, reproduce the error
 - and then, check the input files to see if they actually are what you expect to provide to your script
 - and if they are correct, debug your script:
