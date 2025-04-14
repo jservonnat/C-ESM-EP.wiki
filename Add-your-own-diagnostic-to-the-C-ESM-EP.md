@@ -80,23 +80,49 @@ cscript('myscript', 'python myscript.py ${in} ${out}')
 Apply your new operator in diagnostics_XXXX.py, for example on the tas variable of a simulation identified by wmodel:
 ```
 dat = ds(variable='tas', **wmodel)
-# Note you could compute a climatology here using clim_average, or do some regridding before providing the simulation to your operator
+# - Note you could compute a climatology here using clim_average, or do some regridding before providing the simulation to your operator
 res_myscript = myscript(dat)
+# - the result of res_myscript is the netcdf file identified in the command line as **output.nc** 
+```
+**If your script produces a png figure instead of a netcdf file:**
+- replace output.nc by output.png in the example above
+- and add format='png' as additional argument to your cscript call:
+```
+cscript('myscript', 'python myscript.py ${in} ${out}', format='png')
 ```
 
-# - 2. You execute your R script in a terminal using this command line
-Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
-# --> How to plug it with cscript:
-# cscript('myRscript', 'Rscript --vanilla myRscript.R ${in} ${out}')
+Another example:
+- two variables as input
+- and the script myscript2variables.py creates a new variable MyVar in output.nc
 
-# - With two variables as input; and the script myscript2variables.py creates a new variable MyVar in output.nc
-# - Python: you execute the script in a terminal using this command line
+You execute the myscript2variables.py Python script in a terminal using this command line:
+```
 python myscript2variables.py input_var1.nc input_var2.nc output.nc #[and optional arguments if needed]
-# --> How to plug it with cscript:
-# cscript('myscript2variables','python myscript2variables.py ${in_1} ${in_2} ${out}', _var='MyVar')
-
-# And this works for ANY LANGUAGE as long as you can execute the script as above
 ```
+To plug it in CliMAF (i.e. the C-ESM-EP) in your diagnostics_XXXX.py file, do: 
+```
+cscript('myscript2variables','python myscript2variables.py ${in_1} ${in_2} ${out}', _var='MyVar')
+```
+Apply your new operator in diagnostics_XXXX.py, for example on the var1 and var2 variables of a simulation identified by wmodel:
+```
+dat_var1 = ds(variable='var1', **wmodel)
+dat_var2 = ds(variable='var2', **wmodel)
+res_myscript2variables = myscript2variables(dat_var1, dat_var2)
+# - the result of res_myscript is the netcdf file identified in the command line as **output.nc** 
+```
+
+#### b. R
+You execute your R script in a terminal using this command line
+```
+Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
+```
+To plug it in CliMAF (i.e. the C-ESM-EP) in your diagnostics_XXXX.py file, do: 
+```
+cscript('myRscript', 'Rscript --vanilla myRscript.R ${in} ${out}')
+```
+The new myRscript operator works the same way as the example using Python above
+
+**And this works for ANY LANGUAGE as long as you can execute the script as above**
 
 The advantages of plugging your script are (notably):
 - using the climaf cache
