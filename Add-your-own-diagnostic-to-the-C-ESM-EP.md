@@ -68,18 +68,20 @@ You can plug any script (i.e. make a CliMAF operator of it) with ‘cscript’ i
 - **note that each input file must contain only one variable; if you need more than one variable, provide one file per variable**
 
 Examples of scripts ready to be plugged with cscript in CliMAF (i.e. the C-ESM-EP):
+**Python**
 ```
-# - Python
+# - 1. You execute your Python script in a terminal using this command line
 python myscript.py input.nc output.nc #[and optional arguments if needed]
 # --> How to plug it with cscript:
 # cscript('myscript', 'python myscript.py ${in} ${out}')
 
-# - R
+# - 2. You execute your R script in a terminal using this command line
 Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
 # --> How to plug it with cscript:
 # cscript('myRscript', 'Rscript --vanilla myRscript.R ${in} ${out}')
 
 # - With two variables as input; and the script myscript2variables.py creates a new variable MyVar in output.nc
+# - Python: you execute the script in a terminal using this command line
 python myscript2variables.py input_var1.nc input_var2.nc output.nc #[and optional arguments if needed]
 # --> How to plug it with cscript:
 # cscript('myscript2variables','python myscript2variables.py ${in_1} ${in_2} ${out}', _var='MyVar')
