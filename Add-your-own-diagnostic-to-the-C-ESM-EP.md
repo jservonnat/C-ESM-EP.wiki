@@ -71,18 +71,26 @@ Examples of scripts ready to be plugged with cscript in CliMAF (i.e. the C-ESM-E
 ```
 # - Python
 python myscript.py input.nc output.nc #[and optional arguments if needed]
+# --> How to plug it with cscript:
+# cscript('myscript', 'python myscript.py ${in} ${out}')
+
 # - R
 Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
-# - With two variables as input
+# --> How to plug it with cscript:
+# cscript('myRscript', 'Rscript --vanilla myRscript.R ${in} ${out}')
+
+# - With two variables as input; and the script myscript2variables.py creates a new variable MyVar in output.nc
 python myscript2variables.py input_var1.nc input_var2.nc output.nc #[and optional arguments if needed]
+# --> How to plug it with cscript:
+# cscript('myscript2variables','python myscript2variables.py ${in_1} ${in_2} ${out}', _var='MyVar')
 
 # And this works for ANY LANGUAGE as long as you can execute the script as above
 ```
+
 The advantages of plugging your script are (notably):
 - using the climaf cache
 - be fully part of the workflow (better in terms of coding
 - Be part of the C-ESM-EP sustainably
-
 
 You will find a lot of examples in ${CLIMAF}/climaf/standard_operators.py of the use of cscript to plug external scripts or command lines (cdo and nco).
 
@@ -90,3 +98,18 @@ Note that it is possible to call a script in a compound command line, separated 
 
 Although it is not the cleanest way to do it, you can also take advantage of intermediate or auxillary files in the command line that are hard coded.
 In other words: better to plug a script in a not perfect fashion than not plugging it!
+
+#### Debugging the plugging of a script using cscript
+If you have an error at the execution of your script when using the new operator (declared with cscript), follow the steps in order:
+- set safe_mode=False in your params_XXXX.py file
+- run the C-ESM-EP so it stops at the execution of your script
+- see what's in the last.out file: it should show the error AND the command line (at the bottom) that CliMAF (i.e. the C-ESM-EP) executed to run your script, with the arguments it provided.
+==> Take the full command line and execute it in your terminal:
+- first, reproduce the error
+- and then, check the input files to see if they actually are what you expect to provide to your script
+- and if they are correct, debug your script:
+    - does it read the arguments properly?
+    - is it getting the variables right?
+    - any other mistake?
+
+And if you still have issues you can't fix, ask Jerome ;)!
