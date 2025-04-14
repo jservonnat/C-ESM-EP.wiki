@@ -68,12 +68,21 @@ You can plug any script (i.e. make a CliMAF operator of it) with ‘cscript’ i
 - **note that each input file must contain only one variable; if you need more than one variable, provide one file per variable**
 
 Examples of scripts ready to be plugged with cscript in CliMAF (i.e. the C-ESM-EP):
-**Python**
+#### a. Python
+You execute your Python script in a terminal using this command line
 ```
-# - 1. You execute your Python script in a terminal using this command line
 python myscript.py input.nc output.nc #[and optional arguments if needed]
-# --> How to plug it with cscript:
-# cscript('myscript', 'python myscript.py ${in} ${out}')
+```
+To plug it in CliMAF (i.e. the C-ESM-EP) in your diagnostics_XXXX.py file, do: 
+```
+cscript('myscript', 'python myscript.py ${in} ${out}')
+```
+Apply your new operator in diagnostics_XXXX.py, for example on the tas variable of a simulation identified by wmodel:
+```
+dat = ds(variable='tas', **wmodel)
+# Note you could compute a climatology here using clim_average, or do some regridding before providing the simulation to your operator
+res_myscript = myscript(dat)
+```
 
 # - 2. You execute your R script in a terminal using this command line
 Rscript --vanilla myRscript.R input.nc output.png #[and optional arguments if needed]
