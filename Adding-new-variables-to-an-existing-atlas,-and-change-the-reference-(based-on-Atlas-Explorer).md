@@ -149,9 +149,9 @@ The example above will make **one line of plots for the default reference**, and
 We can also specify multiple references for each variable via the variables list in params_XXX.py (example here with Atlas Explorer):
 ```
 atlas_explorer_variables = [dict(variable='tas',
-                                 **reference = ['default',
+                                 reference = ['default',
                                               dict(project='my_ts_obs', product='ERAInterim', period='1979-2005'),
-                                              dict(project='my_ts_obs', product='ERAInterim', period='1995-2020')]**,
+                                              dict(project='my_ts_obs', product='ERAInterim', period='1995-2020')],
                                  project_specs=dict(
                                      IGCM_OUT=dict(DIR='ATM'),
                                      CMIP6=dict(table='Amon'),
