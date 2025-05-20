@@ -130,6 +130,44 @@ custom_obs_dict = {
 }
 
 ```
+### Specify multiple references with the AtlasExplorer mechanics
+
+By default, Atlas Explorer (and the atlases based on this mechanism, like the Atmosphere, ORCHIDEE and NEMO maps) builds one line of plot with:
+- the first plot being the climatology of the reference
+- and the following plots being the differences between the simulations specified in models and the reference
+
+It is possible to specify multiple references in the same atlas.
+
+**a. Multiple references for all the variables**
+We specify multiple references to all the variables by giving a list to reference:
+```
+reference = ['default', dict(project='my_ts_obs', product='ERAInterim', period='1979-2005')]
+```
+The example above will make **one line of plots for the default reference**, and **another line of plot (right below, for each variable)** with the second reference specified with the dictionary.
+
+**b. Multiple references specified by variable**
+We can also specify multiple references for each variable via the variables list in params_XXX.py (example here with Atlas Explorer):
+```
+atlas_explorer_variables = [dict(variable='tas',
+                                 **reference = ['default',
+                                              dict(project='my_ts_obs', product='ERAInterim', period='1979-2005'),
+                                              dict(project='my_ts_obs', product='ERAInterim', period='1995-2020')]**,
+                                 project_specs=dict(
+                                     IGCM_OUT=dict(DIR='ATM'),
+                                     CMIP6=dict(table='Amon'),
+                                 )),
+                            dict(variable='tos', table='Omon',
+                                 project_specs=dict(
+                                     IGCM_OUT=dict(DIR='OCE'),
+                                     CMIP6=dict(grid='gn'),
+                                 )),
+                            dict(variable='ua', season='DJF', table='Amon',
+                                 project_specs=dict(
+                                     IGCM_OUT=dict(DIR='ATM'),
+                                 ))
+                            ]
+```
+This example above will build an html page with three consecutive lines of plots for tas, with the three different references.
 
 
 ## 4. Create a derived variable
