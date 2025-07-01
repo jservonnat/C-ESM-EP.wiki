@@ -123,7 +123,7 @@ After doing this, you may fix the identity used for this commit with:
 ```
 
 
-### 7. Push your branch to the github repo; use a branch name that will be easily identified (here: JS_my_developments)
+### 7. Push your branch to the github repo; use a branch name that will be easily identified (here: JD_PISCES_developments)
 
 ```
 git push -u origin HEAD:JD_PISCES_developments
