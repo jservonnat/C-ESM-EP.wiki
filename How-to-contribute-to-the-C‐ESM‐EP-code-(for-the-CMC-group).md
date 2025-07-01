@@ -58,6 +58,66 @@ Jérôme and Stéphane will eventually add the relevant parts to the main C-ESM-
 
 
 #### 4.4 Test your code!!
+A useful debugging tip: **use an interactive python session or a notebook, import CliMAF, and test the code that gives errors.**
+
+How to use an interactive python session with CliMAF?
+First, use source setenv_C-ESM-EP.sh to set your environment to use CliMAF (the same as the one used by the C-ESM-EP):
+```
+jservon@spirit1:~/C-ESM-EP/git$ source setenv_C-ESM-EP.sh
+Tue 01 Jul 2025 04:53:50 PM CEST
+Loading module /net/nfs/tools/Users/SU/modulefiles/jservon/climaf/env20240920_climafV3.1_IPSL12 for CliMAF and C-ESM-EP
+
+Environment settings for C-ESM-EP
+---------------------------------
+CLIMAF_CACHE = /scratchu/jservon/atlas_explorer
+CESMEP_CLIMAF_CACHE =
+PYTHONPATH = /home/jservon/C-ESM-EP/git:/home/jservon/C-ESM-EP/git/share/cesmep_modules:/net/nfs/tools/Users/SU/jservon/climaf_installs/V3.1_IPSL12:/home/jservon/C-ESM-EP/20230203/share/cesmep_modules:/home/jservon/RTE_v2/:/home/jservon/RTE_v2//selection_settings::/home/igcmg/prodiguer-client
+
+```
+and open your interactive session using the command **climaf**:
+```
+jservon@spirit1:~/C-ESM-EP/git$ climaf
+Python 3.10.15 | packaged by conda-forge | (main, Sep 20 2024, 16:37:05) [GCC 13.3.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 8.27.0 -- An enhanced Interactive Python. Type '?' for help.
+python => 3.10.15 | packaged by conda-forge | (main, Sep 20 2024, 16:37:05) [GCC 13.3.0]
+---
+Required softwares to run CliMAF => you are using the following versions/installations:
+CliMAF climaf_version = 3.0
+CliMAF install => /net/nfs/tools/Users/SU/jservon/climaf_installs/V3.1_IPSL12
+Cache directory set to : /scratchu/jservon/atlas_explorer (use $CLIMAF_CACHE if set)
+Cache directory for remote data set to : /scratchu/jservon/atlas_explorer/remote_data (use $CLIMAF_REMOTE_CACHE if set)
+warning  : defining curl_tau_atm : command ferret is not executable
+warning  : Binary cdftools not found. Some operators won't work
+warning  : When defining temp_penalty : duplicate declaration for input #0
+warning  : When defining cquantile : duplicate declaration for input #0
+warning  : When defining cquantile : duplicate declaration for input #0
+Available macros read from ~/.climaf.macros are : []
+
+In [1]:
+```
+
+The other method is to use a notebook.
+You need to setup your environment before you run the notebook.
+We use the following lines in the .bashrc to setup the environment:
+```
+module use --append /net/nfs/tools/Users/SU/modulefiles/jservon/climaf
+env=env20240920_climafV3.1_IPSL12
+    
+set +x
+module purge
+module load $env
+export PYTHONPATH="/home/jservon/C-ESM-EP/git/share/cesmep_modules:$PYTHONPATH"
+
+subnot() {
+  local mem_per_cpu="${1:-9G}"  # Valeur par défaut : 4G si aucun argument n'est fourni
+  srun --pty --mem-per-cpu="$mem_per_cpu" --time=360 notebook_${env}
+}
+
+```
+And then use the subnot command to launch the notebooks (and follow the usual procedure)!
+
+
 
 #### 4.5 Add your comparison to the dev_comparisons directory
 ```
