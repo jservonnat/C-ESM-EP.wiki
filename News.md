@@ -3,7 +3,7 @@ This page reports about new C-ESM-EP features, from newest to oldest. They apply
 **On August 12, 2025**
 - **the C-ESM-EP runs on Obelix**, including with libIGCM (r1684) runs ; however only TEST-type runs launch it automatically (because standard post-processing fail before doing so) ; it is installed at `/home/orchideeshare/igcmg/Tools/cesmep/cesmep_for_libIGCM`; default job queue is `mediump`; Climaf code used is at `/home/orchideeshare/igcmg/Tools/cesmep/climaf_code`; output atlas is on the dods if `publish=True` in file `settings.py` or `config.card`, otherwise it is on `/home/scratch01/<login>/C-ESM-EP`
 
-- **a new component `orchidee`** (lowercase), yet in comparison `orchidee_comparison`, reproduce to some extent the Mapper-type atlas. Its use is documented in module `orchidee_comparison/orchidee/params_orchidee.py`
+- **a new component `orchidee`** (lowercase), yet located in comparison `orchidee_comparison`, reproduce to some extent the Mapper-type atlas. Its use is documented in module `orchidee_comparison/orchidee/params_orchidee.py`
 
 **On 21 march, 2025**
 
