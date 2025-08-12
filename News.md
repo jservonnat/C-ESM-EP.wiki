@@ -1,5 +1,10 @@
 This page reports about new C-ESM-EP features, from newest to oldest. They apply to versions of C-ESM-EP deployed at spirit (at `/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM`), TGCC and Idris (on `~igcmg/igcmg/Tools`)
 
+**On August 12, 2025**
+- the C-ESM-EP runs on Obelix, including with libIGCM (r1684) runs ; however only TEST-type runs launch it automatically (because standard post-processing fail before doing so) ; it is installed at `/home/orchideeshare/igcmg/Tools/cesmep/cesmep_for_libIGCM`; defaulyt job queue is `mediump`; Climaf code used is at `/home/orchideeshare/igcmg/Tools/cesmep/climaf_code`; output atlas is on the dods if `publish=True` in settings.py of config.card, otherwise it is on `/home/scratch01/<login>/C-ESM-EP`
+
+- a new component `orchidee` (lowercase), yet in comparison `orchidee_comparison`, reproduce to some extent the Mapper-type atlas. Its use is documented in module `orchidee_comparison/orchidee/params_orchidee.py`
+
 **On 21 march, 2025**
 
 - Ease development (with libIGCM) : the comparison directory indicated by config.card's parameter `CesmepComparison` can be either a path relative to the C-ESM-EP code root dir, or any absolute path. If it does NOT contains a /, which means that the comparison is at the root of C-ESM-EP code directory, then the components of the comparison are used only if they make sense with respect to the list of physical components of the simulation (this is based on a table using components names). Examples: 
