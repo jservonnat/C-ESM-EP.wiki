@@ -33,11 +33,11 @@ The [news](news).
 
 ## Introduction
 When running a simulation (at TGCC on Irene and Irene-rome, at
-IDRIS on Jean-Zay and at ISPL mesocenter on Spirit) you can trigger the
+IDRIS on Jean-Zay at ISPL mesocenter on Spirit or at LSCE on Obelix) you can trigger the
 computation of a C-ESM-EP atlas based on one of the output types
 (Seasonal, TimeSeries, packed Output, or even Output on scratch for e.g.
 a TEST simulation). This works when using a libIGCM version from trunk
-with a release number \>= 1633. Some features described below needs r1668
+with a release number \>= 1633. Some features described below needs r1668. Running on Obelix needs r1684, and for now, because no standard post-processing actually works there, only TEST-type simulation or manual C-ESM-EP launch can be used.
 
 The atlas shows a series of the most recent time slices of the running
 simulation. Slices period, number and duration are tunable.
@@ -51,8 +51,9 @@ You can also run C-ESM-EP on a simulation that already ran; see [Using C-ESM-EP 
 
 ### Init phase 
 
-**On all centers** you have to make sure that you are allowed to write in the Thredds filespace.
-At IDRIS and TGCC please test it using command `thredds_cp`. On spirit, try `touch /thredds/ipsl/<username>`
+**On all centers** you have to make sure that you are allowed to write in the Thredds or dods filespace.
+At IDRIS and TGCC please test it using command `thredds_cp`. On spirit, try `touch /thredds/ipsl/<username>`. 
+On Obelix, try `touch /home/dods/orchidods`
 
 
 **At IDRIS** you must tell singularity where to find a relevant
@@ -88,7 +89,7 @@ metadata and cannot be processed by the C-ESM-EP
 
 In same section: 
 
--   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s). The parameter value should be a comma separated list of the full path of their directory outputs, up to the e.g. TS_MO part, **suffixed by the period to process**; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one.
+-   parameter `CesmepReferences` allows to set one or more reference simulation(s) and their periods. The simulation(s) must be IGCM_OUT simulation(s). The parameter value should be a comma separated list of the full path of their directory outputs, up to the e.g. TS_MO part, **suffixed by the period to process**; the 'DIR' part of the path (e.g. 'ATM', 'OCE'...) can be the wildcard '*'; see the [example](#example-of-configcard-full-content); you can also use keyword `default` to use default climatologies (and this is implicit if parameter `CesmepReferences` is missing). NEMO components does not yet support multiple references and will use only the first one. orchidee (lowercase) component does not yet support the `CesmepReferences` feature
 -   parameter `CesmepSlices` allows to set the number of time slices to show in atlas (it defaults to 8)
 -   parameter `CesmepPeriod` allows to set the time interval between each slice with the form \<nyears\>Y. 
 -   parameter `CesmepSlicesDuration` allows to set the duration of each slice with the form \<nyears\>Y. 
@@ -186,6 +187,7 @@ The reference C-ESM-EP code locations are :
 - at TGCC : `~igcmg/Tools/cesmep`
 - at IDRIS : `/gpfswork/rech/psl/commun/Tools/cesmep`
 - on spirit: `/net/nfs/tools/Users/SU/jservon/cesmep_installs/cesmep_for_libIGCM`
+- on obelix: `/home/orchideeshare/igcmg/Tools/cesmep/cesmep_for_libIGCM`
 
 ### C-ESM-EP 'comparison', 'components', and their parameters
 The C-ESM-EP 'comparison' can be chosen using config.card's Post
@@ -233,6 +235,7 @@ With:
 -   on Irene, `root=${CCCSCRATCHDIR}`
 -   on Jean-Zay, `root=$SCRATCH`
 -   on Spirit, `root=/scratchu/$user`
+-   on Obelix, `root=/home/scratch01/$user`
 
 You may change the cache location by editing file `$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's 
 description [here](#syntax-of-file-libigcm_postparam). However, this would disturb its automated cleaning 
@@ -291,7 +294,7 @@ Example:
 
   
     #D- Do we want to push the atlas to the http server for publishing it
-    #D- Default is True
+    #D- Default is True.
     CesmepPublish=True
 
   
@@ -326,7 +329,7 @@ If you have access, for somebody's simulation, to the configuration directory an
 * manually modify the three last lines of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to provide the `Root`, `Login` and `JobName` value which match the corresponding segments of location of the original simulation's output data. You will let untouched the similar values listed near the file top. See the comments at file end, which are also reproduced below.
 * and go on as explained above [using libIGCM_post.sh](#re-running-c-esm-ep-for-a-given-period)
 
-Alternatively, you can set adequately and export environment variables `DataPathRoot` and `DataPathLogin` before running ins_job
+Alternatively, you can set adequately and export environment variables `CesmepDataPathRoot` and `CesmepDataPathLogin` before running ins_job
 
 Excerpt of libIGCM_fixed_settings.py:
 
