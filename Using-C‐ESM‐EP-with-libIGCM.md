@@ -79,7 +79,7 @@ section Post of the config.card, which can be set to :
     else packed Outputs).  
 -   `SE`, `TS`, or `Pack`, for selecting explicitly an output type (and its
     time slices duration as CesmepPeriod); that output type **must** be
-    activated independently
+    activated independently for the simulation run (e.g. by setting PackFrequency); 
 -   `AtEnd` for running the atlas only at simulation end, from Output type
     data (this works also for TEST simulations with output on scratch)
 -   `FALSE` for deactivating any C-ESM-EP atlas (which is the default)
