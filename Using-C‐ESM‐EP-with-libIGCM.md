@@ -141,7 +141,7 @@ See [here](#example-of-configcard-full-content) for an example showing the full 
 ### How it works
 
 When installing a simulation using `ins_job`, the C-ESM-EP code (from a reference
-code version) is partially copied to `$SUBMIT_DIR/cesemp_lite/`, which becomes the
+code version) is partially copied to `$SUBMIT_DIR/cesmep_lite/`, which becomes the
 root C-ESM-EP directory for that simulation.
 
 The C-ESM-EP comparison that is ran by default is `run_comparison` and, in directory `cesmep_lite/`,
@@ -163,7 +163,7 @@ accordingly (after execution of `ins_job` and before the end of first simulation
 ### Outputs
 
 * The standard output of last C-ESM-EP launch is available in
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.out`
+`$SUBMIT_DIR/cesmep_lite/libIGCM_post.out`
 * The output for each
 component run is located, as for all C-ESM-EP runs, in the component
 directory
@@ -171,7 +171,7 @@ directory
 simulation, provided that value of CesmepPublish is True; e.g., if JobName is 'piCesmep5' on Irene, and CesmepAtlasPath is not set, atlas main index could be found at `https ://thredds-su.ipsl.fr/thredds/fileServer/tgcc_thredds/work/senesis/C-ESM-EP/IPSLCM6/DEVT/piControl/piCesmep5/Output/piCesmep5_run_comparison/AtlasExplorer/atlas_AtlasExplorer_piCesmep5_run_comparison.html` (this link is not active; you can have a look [here](https://thredds-su.ipsl.fr/thredds/fileServer/ipsl_thredds/jservon/C-ESM-EP/standard_comparison_jservon/C-ESM-EP_standard_comparison.html) at an example of C-ESM-EP atlas, for comparison `standard_comparison`, which however was not generated using libIGCM). If CesmepPublish is False, the atlas is only available on $WORKDIR/C-ESM-EP or /scratchu/$LOGNAME/C-ESM-EP (with a suffix similar to the URL last parts)
 
 The actual location value for your simulation can be found in the file quoted
-above, `$SUBMIT_DIR/cesemp_lite/libIGCM_post.out`
+above, `$SUBMIT_DIR/cesmep_lite/libIGCM_post.out`
 
 * You can receive mails for the completion of each new atlas slice by setting 
 `CesmepMail=TRUE` in config.card, and by providing your email adress (either in config.card
@@ -202,12 +202,12 @@ parameter `CesmepComparison`. Its default value is `run_comparison`, which inclu
 If `CesmepComparison` is a basename, the comparison 'components' are activated based on the simulation
 physical components; their list can be changed manually after running
 `ins_job` by editing file
-`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's description [here](#syntax-of-file-libigcm_postparam) 
+`$SUBMIT_DIR/cesmep_lite/libIGCM_post.param`. See file's description [here](#syntax-of-file-libigcm_postparam) 
 
 If `CesmepComparison` is not a basename, all its components are activated
 
 After running `ins_job`, you may change component parameters in component
-directories in `$SUBMIT_DIR/cesemp_lite/`. 
+directories in `$SUBMIT_DIR/cesmep_lite/`. 
 
 Additionally, you may also make changes to
 the `datasets_setup.py` source for customizing the datasets to use; for
@@ -241,7 +241,7 @@ With:
 -   on Spirit, `root=/scratchu/$user`
 -   on Obelix, `root=/home/scratch01/$user`
 
-You may change the cache location by editing file `$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`. See file's 
+You may change the cache location by editing file `$SUBMIT_DIR/cesmep_lite/libIGCM_post.param`. See file's 
 description [here](#syntax-of-file-libigcm_postparam). However, this would disturb its automated cleaning 
 by libIGCM house-keeping script(s). 
 
@@ -311,7 +311,7 @@ This is the script that libIGCM calls at the end of the type of post-processing 
 
 Parameters `begin` and `end` normally describe (in years) the data period which post-processing just occurred. The script diagnose which is the last time slice to show in atlas, namely the one which ends in the given period ([slice scheme here](#slices-example)); note that this slice may end before `end`. C-ESM-EP will show the requested number of slices, ending with that one. 
 
-You may change CesmepPeriod, CesempSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
+You may change CesmepPeriod, CesmepSlices and CesmepSlicesDuration in file `libIGCM_fixed_settings.py` of the comparison directory for finely driving the choice of slices shown. An alternate method is to modify the parameters in config.card, followed by a re-run of `ins_job` (see next paragraph)
 
 If you want to process only one C-ESM-EP component, you may pass its name as argument #3 
 
@@ -369,7 +369,7 @@ At TGCC, containers for running the C-ESM-EP are stored at `/ccc/work/cont003/ig
 The containers repository location is set in `cesmep_lite/setenv_C-ESM-EP.sh` by `PCOCC_CONFIG_PATH=/ccc/work/cont003/igcmg/igcmg/climaf_python_docker_archives/.config/pcocc`, which leads to file `repositories.yaml` there. You may change this config path for leading to another file `repositories.yaml` for using another repository.
 
 #### Syntax of file libIGCM_post.param
-This file (`$SUBMIT_DIR/cesemp_lite/libIGCM_post.param`) is read on each call of libIGCM_post.sh, so by default for each batch of output delivered by the simulation. Its content drives the corresponding C-ESM-EP run. Its fields are: 
+This file (`$SUBMIT_DIR/cesmep_lite/libIGCM_post.param`) is read on each call of libIGCM_post.sh, so by default for each batch of output delivered by the simulation. Its content drives the corresponding C-ESM-EP run. Its fields are: 
 * Cesmep code location
 * comparison name
 * simulation start date
