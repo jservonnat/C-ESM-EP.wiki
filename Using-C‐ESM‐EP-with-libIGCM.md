@@ -373,5 +373,8 @@ This file (`$SUBMIT_DIR/cesmep_lite/libIGCM_post.param`) is read on each call of
 * Cesmep code location
 * comparison name
 * simulation start date
+* period at which Cesmep is run (with ref to simulation start)
+* number of time slices to show in atlas
+* duration of each time slices (usually equal to period above, but it is to you)
 * cache location
 * components list
