@@ -335,6 +335,9 @@ If you have access, for somebody's simulation, to the configuration directory an
 
 Alternatively, you can set adequately and export environment variables `CesmepDataPathRoot` and `CesmepDataPathLogin` before running ins_job
 
+If your libIGCM instance has been initialized with the same project as used by the simulation, or if the config.card explicitly set either ARCHIVE or DataProject, you do not have to specify DataPathRoot in file libIGCM_fixed_settings.py, nor to export CesmepDataPathRoot before calling ins_job. Specifying a project to ins_job using argument -p however is not enough for Cesmep to find the correct data path root 
+
+
 Excerpt of libIGCM_fixed_settings.py:
 
     # Next lines will allow to build the simulation output data path. This 
