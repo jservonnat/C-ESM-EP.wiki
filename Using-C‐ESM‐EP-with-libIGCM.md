@@ -335,11 +335,11 @@ If you have access, for somebody's simulation, to the configuration directory an
     * if your libIGCM instance has been initialized with the same project as used by the simulation, you have nothing to do : `ins_job` will provide Cesmep with the right value
     * you can use config.card's variable `ARCHIVE` or `DataProject`
     * or export environment variable `CesmepDataPathRoot` before running `ins_job`
-    * or manually modifiy entry DataPathRoot near end of file cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job (see excerpt below) 
+    * or manually set entry `DataPathRoot` near end of file cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job (see excerpt below) 
 
   * for login (e.g. `p86caub`) :
     * export environment variable `CesmepDataPathLogin` before running `ins_job`
-    * or manually modifiy entry `DataPathLogin` near end of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job` (see excerpt below)
+    * or manually set entry `DataPathLogin` near end of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job` (see excerpt below)
 
 * run `ins_job`
 
