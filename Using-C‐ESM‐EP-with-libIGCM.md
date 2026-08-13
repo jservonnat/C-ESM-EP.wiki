@@ -331,15 +331,15 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it :
 * create a fake configuration dir where you copy the config.card, change it to add relevant [Cesmep parameters](#example-of-configcard-full-content)
 * before running `ins_job`, tell Cesmep about the location of simulation output data regarding root path  and login in one of the following ways :
-** for root path (e.g. `/ccc/store/cont003/gen0826`) : 
-*** if your libIGCM instance has been initialized with the same project as used by the simulation, you have nothing to do : `ins_job` will provide Cesmep with the right value
+  * for root path (e.g. `/ccc/store/cont003/gen0826`) : 
+    * if your libIGCM instance has been initialized with the same project as used by the simulation, you have nothing to do : `ins_job` will provide Cesmep with the right value
 you can use config.card's variable `ARCHIVE` or `DataProject`
-*** or export environment variable `CesmepDataPathRoot` before running `ins_job`
-*** or manually modifiy entry DataPathRoot near end of file cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job (see excerpt below) 
+    * or export environment variable `CesmepDataPathRoot` before running `ins_job`
+    * or manually modifiy entry DataPathRoot near end of file cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job (see excerpt below) 
 
-** for login (e.g. `p86caub`) :
-*** export environment variable `CesmepDataPathLogin` before running `ins_job`
-*** or manually modifiy entry `DataPathLogin` near end of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job` (see excerpt below)
+  * for login (e.g. `p86caub`) :
+    * export environment variable `CesmepDataPathLogin` before running `ins_job`
+    * or manually modifiy entry `DataPathLogin` near end of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job` (see excerpt below)
 
 * run `ins_job`
 
