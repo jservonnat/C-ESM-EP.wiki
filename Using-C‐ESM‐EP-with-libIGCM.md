@@ -329,14 +329,21 @@ You can install and run C-ESM-EP for a simulation which already ran, by :
 
 ### Using C-ESM-EP on somebody's simulation
 If you have access, for somebody's simulation, to the configuration directory and to the output data, you can run C-ESM-EP on it :
-* create a fake configuration dir where you copy the config.card, change it to add relevant [Cesmep parameters](#example-of-configcard-full-content) (and the JobName if you want), and run some `ins_job`. 
-* manually modify the three last lines of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py` in order to provide the `Root`, `Login` and `JobName` value which match the corresponding segments of location of the original simulation's output data. You will let untouched the similar values listed near the file top. See the comments at file end, which are also reproduced below.
-* and go on as explained above [using libIGCM_post.sh](#re-running-c-esm-ep-for-a-given-period)
+* create a fake configuration dir where you copy the config.card, change it to add relevant [Cesmep parameters](#example-of-configcard-full-content)
+* before running `ins_job`, tell Cesmep about the location of simulation output data regarding root path  and login in one of the following ways :
+** for root path (e.g. `/ccc/store/cont003/gen0826`) : 
+*** if your libIGCM instance has been initialized with the same project as used by the simulation, you have nothing to do : `ins_job` will provide Cesmep with the right value
+you can use config.card's variable `ARCHIVE` or `DataProject`
+*** or export environment variable `CesmepDataPathRoot` before running `ins_job`
+*** or manually modifiy entry DataPathRoot near end of file cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job (see excerpt below) 
 
-Alternatively, you can set adequately and export environment variables `CesmepDataPathRoot` and `CesmepDataPathLogin` before running ins_job
+** for login (e.g. `p86caub`) :
+*** export environment variable `CesmepDataPathLogin` before running `ins_job`
+*** or manually modifiy entry `DataPathLogin` near end of file `cesmep_lite/*_run_comparison/libIGCM_fixed_settings.py after running ins_job` (see excerpt below)
 
-If your libIGCM instance has been initialized with the same project as used by the simulation, or if the `config.card` explicitly set either `ARCHIVE` or `DataProject`, you do not have to specify `DataPathRoot` in file `libIGCM_fixed_settings.py`, nor to export `CesmepDataPathRoot` before calling `ins_job`. Specifying a project to `ins_job` using argument `-p` however is not enough for Cesmep to find the correct data path root 
+* run `ins_job`
 
+* and go on as explained above [using libIGCM_post.sh](https://github.com/jservonnat/C-ESM-EP/wiki/Using-C%E2%80%90ESM%E2%80%90EP-with-libIGCM#re-running-c-esm-ep-for-a-given-period)
 
 Excerpt of libIGCM_fixed_settings.py:
 
