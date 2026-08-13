@@ -157,7 +157,7 @@ with simulation start date and comply with values provided for parameters
 `CesmepSlices` and `CesmepPeriod` (see example above)
 
 The account used for C-ESM-EP jobs is the one used by libIGCM for the
-simulation. If you wish to change it, please edit file `cesmep_lite/settings.py` 
+simulation (including taking account argument `-p` on `ins_job`) . If you wish to change it, please edit file `cesmep_lite/settings.py` 
 accordingly (after execution of `ins_job` and before the end of first simulation period).
 
 ### Outputs
